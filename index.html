@@ -107,9 +107,9 @@ button:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
 <body>
 <canvas id="cf"></canvas>
 <header>
-  <div class="logo" onclick="show('home')" style="cursor:pointer"><img src="https://raw.githubusercontent.com/tantan885-sudo/magurl_ImageBD/refs/heads/main/nobg.png" alt="LemmaMed logo"><span>Lemma<b>Med</b><small>រៀនសរីរវិទ្យា EN · FR · ខ្មែរ</small></span></div>
+  <div class="logo" onclick="show('home')" style="cursor:pointer"><img src="https://raw.githubusercontent.com/tantan885-sudo/LemmaMed/refs/heads/main/1000036421.png" alt="LemmaMed logo"><span>Lemma<b>Med</b><small>រៀនសរីរវិទ្យា EN · FR · ខ្មែរ</small></span></div>
   <div class="stats">
-    <button class="pill profile-pill" onclick="openProfile()"><span class="profile-avatar" id="profileAvatarBtn">😊</span><span class="profile-name" id="profileNameBtn">អ្នករៀន</span></button>
+    <button class="pill profile-pill" onclick="openProfile()"><span class="profile-avatar" id="profileAvatarBtn">😺</span><span class="profile-name" id="profileNameBtn">អ្នករៀន</span></button>
     <button class="pill" onclick="toggleTheme()" id="themeBtn">🌙</button>
     <button class="pill" onclick="toggleMute()" id="mute">🔊</button>
     <button class="pill" onclick="openStreak()" title="មើលប្រតិទិន streak">🔥 <span id="sStreak">0</span></button>
@@ -143,33 +143,54 @@ button:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
 <div class="modal hide" id="heartsM"><div class="mbox"><div style="font-size:48px">🪷</div><h3 style="margin:0">អស់ផ្កាឈូកហើយ!</h3><p style="color:var(--mu);font-size:14px;margin:0">រំលឹកមេរៀន ហើយឆ្លើយសំណួរឱ្យត្រូវ ដើម្បីទទួលបានផ្កាឈូក ៥ ឡើងវិញ។</p><button class="btn g" onclick="startRecovery()">📘 រំលឹកមេរៀន</button></div></div>
 <div class="modal hide" id="vocabM" onclick="if(event.target===this)this.classList.add('hide')"><div class="mbox" style="text-align:left"><h3 style="margin:0">📖 បណ្ណាល័យពាក្យ (EN · FR · ខ្មែរ)</h3><div id="vocabWords"></div><button class="btn" onclick="$('vocabM').classList.add('hide')">បិទ</button></div></div>
 <div class="modal hide" id="streakM" onclick="if(event.target===this)this.classList.add('hide')"><div class="mbox"><h3 style="margin:0">🔥 ប្រតិទិន Day streak</h3><div style="color:var(--mu);font-size:13px">Streak កើននៅពេលអ្នកបញ្ចប់មេរៀនយ៉ាងហោចណាស់មួយក្នុងថ្ងៃនោះ។</div><div class="badge">Streak បច្ចុប្បន្ន៖ <span id="calendarStreak">0</span> ថ្ងៃ</div><div class="calendar-nav"><button class="pill" onclick="changeStreakMonth(-1)">‹</button><b id="calendarMonth"></b><button class="pill" onclick="changeStreakMonth(1)">›</button></div><div id="streakCalendar" class="streak-calendar"></div><button class="btn" onclick="$('streakM').classList.add('hide')">បិទ</button></div></div>
-<div class="modal hide" id="profileM" onclick="if(event.target===this)this.classList.add('hide')"><div class="mbox" style="text-align:left"><h3 style="margin:0;text-align:center">👤 ប្រវត្តិរូបរបស់ខ្ញុំ</h3><div class="profile-head"><div class="profile-big-avatar" id="profileAvatarPreview">😊</div><div style="flex:1"><label for="profileNameInput" style="font-weight:700">ឈ្មោះអ្នកប្រើ</label><input id="profileNameInput" class="profile-name-input" maxlength="24" placeholder="បញ្ចូលឈ្មោះរបស់អ្នក"></div></div><div><b>🎨 បង្កើតរូបតួអង្គផ្ទាល់ខ្លួន</b><div class="avatar-editor" style="margin-top:8px"><label>ពណ៌ស្បែក<select id="avatarSkin" onchange="updateCustomAvatar()"><option value="#f5c9a5">ស្បែកស្រាល</option><option value="#d99a70">ស្បែកមធ្យម</option><option value="#9b6045">ស្បែកត្នោត</option><option value="#633d32">ស្បែកខ្មៅ</option></select></label><label>ម៉ូដសក់<select id="avatarHairStyle" onchange="updateCustomAvatar()"><option value="short">សក់ខ្លី</option><option value="long">សក់វែង</option><option value="curly">សក់រួញ</option></select></label><label>ពណ៌សក់<select id="avatarHair" onchange="updateCustomAvatar()"><option value="#34251f">ត្នោតចាស់</option><option value="#171717">ខ្មៅ</option><option value="#8b5136">ត្នោត</option><option value="#d6a64f">ទង់ដែង</option><option value="#7c3aed">ស្វាយ</option><option value="#2563eb">ខៀវ</option></select></label><label>ពណ៌អាវ<select id="avatarShirt" onchange="updateCustomAvatar()"><option value="#0ea5e9">ខៀវ</option><option value="#22c55e">បៃតង</option><option value="#f43f5e">ផ្កាឈូក</option><option value="#8b5cf6">ស្វាយ</option><option value="#f59e0b">លឿង</option></select></label></div><input id="profilePhotoInput" class="hide" type="file" accept="image/*" onchange="uploadAvatar(this)"><button type="button" class="pill" style="margin-top:10px" onclick="$('profilePhotoInput').click()">📷 ប្រើរូបពីឧបករណ៍</button></div><button class="btn" onclick="saveProfile()">រក្សាទុកប្រវត្តិរូប</button><div class="sg"><div>ពិន្ទុ XP<b id="profileXp">0</b></div><div>មេរៀនបានបញ្ចប់<b id="profileLessons">0</b></div></div><h3 style="margin:4px 0 0">🏆 ពានរង្វាន់</h3><div class="achievement-list" id="achievementList"></div><button class="skip" onclick="$('profileM').classList.add('hide')">បិទ</button></div></div>
+<div class="modal hide" id="profileM" onclick="if(event.target===this)this.classList.add('hide')"><div class="mbox" style="text-align:left"><h3 style="margin:0;text-align:center">👤 ប្រវត្តិរូបរបស់ខ្ញុំ</h3><div class="profile-head"><div class="profile-big-avatar" id="profileAvatarPreview">😺</div><div style="flex:1"><label for="profileNameInput" style="font-weight:700">ឈ្មោះអ្នកប្រើ</label><input id="profileNameInput" class="profile-name-input" maxlength="24" placeholder="បញ្ចូលឈ្មោះរបស់អ្នក"></div></div><div><b>🎨 បង្កើតរូបតួអង្គផ្ទាល់ខ្លួន</b><div class="avatar-editor" style="margin-top:8px"><label>ពណ៌ស្បែក<select id="avatarSkin" onchange="updateCustomAvatar()"><option value="#f5c9a5">ស្បែកស្រាល</option><option value="#d99a70">ស្បែកមធ្យម</option><option value="#9b6045">ស្បែកត្នោត</option><option value="#633d32">ស្បែកខ្មៅ</option></select></label><label>ម៉ូដសក់<select id="avatarHairStyle" onchange="updateCustomAvatar()"><option value="short">សក់ខ្លី</option><option value="long">សក់វែង</option><option value="curly">សក់រួញ</option></select></label><label>ពណ៌សក់<select id="avatarHair" onchange="updateCustomAvatar()"><option value="#34251f">ត្នោតចាស់</option><option value="#171717">ខ្មៅ</option><option value="#8b5136">ត្នោត</option><option value="#d6a64f">ទង់ដែង</option><option value="#7c3aed">ស្វាយ</option><option value="#2563eb">ខៀវ</option></select></label><label>ពណ៌អាវ<select id="avatarShirt" onchange="updateCustomAvatar()"><option value="#0ea5e9">ខៀវ</option><option value="#22c55e">បៃតង</option><option value="#f43f5e">ផ្កាឈូក</option><option value="#8b5cf6">ស្វាយ</option><option value="#f59e0b">លឿង</option></select></label></div><input id="profilePhotoInput" class="hide" type="file" accept="image/*" onchange="uploadAvatar(this)"><button type="button" class="pill" style="margin-top:10px" onclick="$('profilePhotoInput').click()">📷 ប្រើរូបពីឧបករណ៍</button></div><button class="btn" onclick="saveProfile()">រក្សាទុកប្រវត្តិរូប</button><div class="sg"><div>ពិន្ទុ XP<b id="profileXp">0</b></div><div>មេរៀនបានបញ្ចប់<b id="profileLessons">0</b></div></div><h3 style="margin:4px 0 0">🏆 ពានរង្វាន់</h3><div class="achievement-list" id="achievementList"></div><button class="skip" onclick="$('profileM').classList.add('hide')">បិទ</button></div></div>
 <script>
 /* ============ BACKEND: មេរៀនទាញពីឯកសារ JSON (lessons/manifest.json) ============ */
 // ទុកទទេ = ទាញពីថត ./lessons/ ក្នុង repo/GitHub Pages តែមួយ។ ឬដាក់លីង raw GitHub ដូចជា 'https://raw.githubusercontent.com/USER/REPO/refs/heads/main/lessons/'
-const LESSON_BASE='';
+const LESSON_BASE='https://raw.githubusercontent.com/tantan885-sudo/LemmaMed/refs/heads/main/';
 const D={};            // D['C1'] = [lessons of Chapter 1]
 const CH_META={};      // CH_META['C1'] = {number,title,km,objectives,source}
 function convertChapter(d){const c=d.chapter;return d.lessons.map(l=>({id:l.id,unitNumber:c.number,unitTitle:c.title,ref:'Chapter '+c.number,title:l.title,sub:l.sub||'',icon:l.icon||'📖',steps:l.steps}))}
 const LV=()=>Object.keys(CH_META).sort((a,b)=>CH_META[a].number-CH_META[b].number).map(k=>[k,CH_META[k].number,CH_META[k].km||CH_META[k].title]);
+const LESSON_CACHE_KEY='lemmamed_lessons_v1';
+let lessonsLoading=true;
+function addChapter(d){
+ if(!d||!d.chapter||!Number.isFinite(d.chapter.number)||!Array.isArray(d.lessons)||!d.lessons.every(l=>l&&Array.isArray(l.steps)))return false;
+ const k='C'+d.chapter.number;CH_META[k]=d.chapter;D[k]=convertChapter(d);
+ D[k].forEach(u=>{if(!S.done.includes(u.id)&&(S.unitProgress[u.id]||0)>=100)S.unitProgress[u.id]=0});
+ return true;
+}
+function refreshLessons(){if(!$('home').classList.contains('hide'))renderPath()}
 async function loadLessons(){
- $('path').innerHTML='<p style="text-align:center;color:var(--mu)">កំពុងទាញមេរៀន…</p>';
  const base=LESSON_BASE||'lessons/';
+ let cached={};
+ try{const c=JSON.parse(localStorage.getItem(LESSON_CACHE_KEY)||'null');if(c&&c.base===base&&c.chapters&&typeof c.chapters==='object')cached=c.chapters}catch(e){}
+ Object.values(cached).forEach(addChapter);
+ if(Object.keys(D).length&&!D[S.level])S.level=LV()[0][0];
+ refreshLessons();
  try{
   const r=await fetch(base+'manifest.json',{cache:'no-cache'});
   if(!r.ok)throw new Error('manifest');
   const m=await r.json();
-  const files=await Promise.all((m.chapters||[]).map(async f=>{try{const x=await fetch(base+f,{cache:'no-cache'});if(!x.ok)throw new Error(f);return await x.json()}catch(e){return null}}));
-  files.filter(d=>d&&d.chapter&&Array.isArray(d.lessons)).forEach(d=>{const k='C'+d.chapter.number;CH_META[k]=d.chapter;D[k]=convertChapter(d)});
+  if(!Array.isArray(m.chapters))throw new Error('manifest');
+  const files=m.chapters.filter(f=>typeof f==='string');
+  await Promise.all(files.map(async f=>{
+   try{
+    const x=await fetch(base+f,{cache:'no-cache'});if(!x.ok)throw new Error(f);
+    const d=await x.json();if(addChapter(d)){cached[f]=d;refreshLessons()}
+   }catch(e){}
+  }));
+  try{localStorage.setItem(LESSON_CACHE_KEY,JSON.stringify({base,chapters:cached}))}catch(e){}
  }catch(e){}
- if(!Object.keys(D).length){toast('មិនអាចទាញមេរៀនបានទេ សូមពិនិត្យអ៊ីនធឺណិត ឬបើកតាម GitHub Pages / local server');return}
- if(!D[S.level])S.level=LV()[0][0];
- Object.values(D).flat().forEach(u=>{if(!S.done.includes(u.id)&&(S.unitProgress[u.id]||0)>=100)S.unitProgress[u.id]=0});
+ lessonsLoading=false;
+ if(!Object.keys(D).length)toast('មិនអាចទាញមេរៀនបានទេ សូមពិនិត្យអ៊ីនធឺណិត!');
+ else if(!D[S.level])S.level=LV()[0][0];
+ refreshLessons();
 }
 
 /* ============ FRONTEND ============ */
 const KEY='lemmamed_v1';
-const def=()=>({streak:0,lastLessonDate:'',completedDays:[],xp:0,hearts:5,muted:false,theme:'light',level:'C1',done:[],unitProgress:{},last:'',reminderEnabled:false,reminderTime:'19:00',reminderSentDate:'',profile:{name:'អ្នករៀន',avatar:'😊'}});
+const def=()=>({streak:0,lastLessonDate:'',completedDays:[],xp:0,hearts:5,muted:false,theme:'light',level:'C1',done:[],unitProgress:{},last:'',reminderEnabled:false,reminderTime:'19:00',reminderSentDate:'',profile:{name:'អ្នករៀន',avatar:'😺'}});
 let S=def(),U=null,idx=0,sel=null,placed=[],mSel={fr:null,km:null},mDone=0,right=0,asked=0;
 let recovery=false,recovered=false,recoveryReturn=null;
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
@@ -177,7 +198,7 @@ S.done=Array.isArray(S.done)?S.done:[];
 S.unitProgress=S.unitProgress&&typeof S.unitProgress==='object'?S.unitProgress:{};
 S.profile=S.profile&&typeof S.profile==='object'?S.profile:{};
 S.profile.name=typeof S.profile.name==='string'&&S.profile.name.trim()?S.profile.name.trim():'អ្នករៀន';
-S.profile.avatar=typeof S.profile.avatar==='string'?S.profile.avatar:'😊';
+S.profile.avatar=typeof S.profile.avatar==='string'&&S.profile.avatar&&S.profile.avatar!=='😊'?S.profile.avatar:'😺';
 S.completedDays=Array.isArray(S.completedDays)?S.completedDays:[];
 S.lastLessonDate=typeof S.lastLessonDate==='string'?S.lastLessonDate:'';
 if(!S.lastLessonDate)S.streak=0;
@@ -213,13 +234,12 @@ function applyTheme(){$('themeBtn').textContent=S.theme==='dark'?'☀️':'🌙'
 function toggleTheme(){S.theme=S.theme==='dark'?'light':'dark';applyTheme();save()}
 function toggleMute(){S.muted=!S.muted;$('mute').textContent=S.muted?'🔇':'🔊';save()}
 
-function setAvatar(el,value){el.replaceChildren();if(typeof value==='string'&&value.startsWith('data:image/')){const img=document.createElement('img');img.src=value;img.alt='avatar';el.appendChild(img)}else el.textContent=value||'😊'}
+function setAvatar(el,value){el.replaceChildren();if(typeof value==='string'&&value.startsWith('data:image/')){const img=document.createElement('img');img.src=value;img.alt='avatar';el.appendChild(img)}else el.textContent=value||'😺'}
 function stats(){$('sStreak').textContent=S.streak;$('sHearts').textContent=S.hearts;$('lHearts').textContent=S.hearts;$('mute').textContent=S.muted?'🔇':'🔊';setAvatar($('profileAvatarBtn'),S.profile.avatar);$('profileNameBtn').textContent=S.profile.name;applyTheme()}
 let avatarConfig={skin:'#f5c9a5',hair:'#34251f',hairStyle:'short',shirt:'#0ea5e9'};
 function renderAvatarEditor(){
  const c=S.profile.avatarConfig||{};avatarConfig={...avatarConfig,...c};
  ['Skin','Hair','HairStyle','Shirt'].forEach(k=>{const el=$('avatar'+k),key=k[0].toLowerCase()+k.slice(1);if(el&&[...el.options].some(o=>o.value===avatarConfig[key]))el.value=avatarConfig[key]});
- if(!String(profileAvatar).startsWith('data:image/'))updateCustomAvatar();
 }
 function updateCustomAvatar(){
  avatarConfig={skin:$('avatarSkin').value,hair:$('avatarHair').value,hairStyle:$('avatarHairStyle').value,shirt:$('avatarShirt').value};
@@ -279,6 +299,12 @@ function renderStreakCalendar(){
 }
 function openStreak(){beep('click');streakMonth=new Date();renderStreakCalendar();$('streakM').classList.remove('hide')}
 function changeStreakMonth(delta){streakMonth=new Date(streakMonth.getFullYear(),streakMonth.getMonth()+delta,1);renderStreakCalendar()}
+function resetExpiredStreak(){
+ if(!S.streak||!/^\d{4}-\d{2}-\d{2}$/.test(S.lastLessonDate))return;
+ const [y,m,d]=dateKey(new Date()).split('-').map(Number),[ly,lm,ld]=S.lastLessonDate.split('-').map(Number);
+ const daysSince=Math.floor((Date.UTC(y,m-1,d)-Date.UTC(ly,lm-1,ld))/86400000);
+ if(daysSince>=4){S.streak=0;save();stats();if(!$('streakM').classList.contains('hide'))renderStreakCalendar()}
+}
 function recordLessonDay(){
  const today=dateKey(new Date());
  if(!S.completedDays.includes(today))S.completedDays.push(today);
@@ -312,7 +338,7 @@ function renderPath(){renderGoal();
  const us=D[S.level]||[],off=[0,40,65,40,0,-40,-65,-40];
  $('path').innerHTML=us.map((u,i)=>{const done=S.done.includes(u.id),open=(i===0||S.done.includes(us[i-1].id))&&u.steps.length;
   const b=done?`<button class="dot done" onclick="start('${u.id}')">✓</button>`:open?`<button class="dot cur" onclick="start('${u.id}')">${esc(u.icon)}</button>`:`<button class="dot lock" disabled>🔒</button>`;
-  return `<div class="node" style="transform:translateX(${off[i%8]}px)">${b}<div class="lbl"><span class="ref">${esc(u.ref)}</span><h4>${esc(u.title)}</h4>${u.steps.length?esc(u.sub):'មេរៀននឹងមកដល់ឆាប់ៗ'}</div></div>`}).join('')}
+  return `<div class="node" style="transform:translateX(${off[i%8]}px)">${b}<div class="lbl"><span class="ref">${esc(u.ref)}</span><h4>${esc(u.title)}</h4>${u.steps.length?esc(u.sub):'មេរៀននឹងមកដល់ឆាប់ៗ'}</div></div>`}).join('')||`<p style="text-align:center;color:var(--mu)">${lessonsLoading?'កំពុងទាញមេរៀន…':'មិនទាន់មានមេរៀនទេ'}</p>`}
 
 function start(id){beep('click');const u=Object.values(D).flat().find(x=>x.id===id);if(!u||!u.steps.length)return;if(S.hearts<=0){$('heartsM').classList.remove('hide');return}
  S.lastUnit=u.id;save();U={id:u.id,steps:buildSession(u)};idx=0;right=0;asked=0;combo=0;show('lesson');render()}
@@ -365,6 +391,12 @@ function practice(){
  if(!st.length)return;U={id:'practice',steps:st.slice(0,16).map(s=>Object.assign({},s))};idx=0;right=0;asked=0;combo=0;show('lesson');render()}
 function afterRender(st){if(st.auto&&st.say)setTimeout(()=>speak(st.say,1,st.sayLang),350)}
 function setBtn(on,txt){const c=$('check');c.className='btn '+(on?'g':'off');if(txt)c.textContent=txt}
+document.addEventListener('keydown',e=>{
+ if((e.ctrlKey||e.metaKey)&&!e.altKey&&e.key.toLowerCase()==='u'){
+  e.preventDefault();
+  toast('មិនអាចប្រើផ្លូវកាត់នេះបានទេ');
+ }
+},true);
 document.addEventListener('keydown',e=>{
  if(!$('streakCelebration').classList.contains('hide'))return;
  if((e.code==='Space'||e.key===' ')&&!$('summary').classList.contains('hide')){e.preventDefault();show('home');return}
@@ -446,12 +478,14 @@ function confetti(){const c=$('cf'),x=c.getContext('2d');c.width=innerWidth;c.he
  const P=Array.from({length:90},()=>({x:Math.random()*c.width,y:-Math.random()*c.height,c:['#38bdf8','#22c55e','#f59e0b','#ec4899','#a855f7'][Math.random()*5|0],s:Math.random()*7+4,v:Math.random()*4+2,h:Math.random()*2-1}));
  let f=0;(function a(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.y+=p.v;p.x+=p.h;x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.s,0,7);x.fill()});if(++f<150)requestAnimationFrame(a);else x.clearRect(0,0,c.width,c.height)})()}
 
+resetExpiredStreak();
 renderReminder();
 checkReminder();
-setInterval(checkReminder,30000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){renderReminder();checkReminder()}});
-window.addEventListener('focus',checkReminder);
-loadLessons().then(()=>show('home'));
+setInterval(()=>{resetExpiredStreak();checkReminder()},30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){resetExpiredStreak();renderReminder();checkReminder()}});
+window.addEventListener('focus',()=>{resetExpiredStreak();checkReminder()});
+show('home');
+loadLessons();
 </script>
 </body>
 </html>
