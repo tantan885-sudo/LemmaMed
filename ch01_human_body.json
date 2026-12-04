@@ -1,0 +1,3543 @@
+{
+ "chapter": {
+  "number": 1,
+  "title": "The Human Body: An Orientation",
+  "km": "រាងកាយមនុស្ស៖ ការណែនាំ",
+  "objectives": [
+   "Define anatomy and physiology and explain how they are related",
+   "Name the six levels of structural organization and the 11 organ systems",
+   "List the necessary life functions and survival needs",
+   "Use anatomical position, directional, regional, plane and cavity terms",
+   "Define homeostasis and negative / positive feedback"
+  ],
+  "source": "Marieb & Keller, Essentials of Human Anatomy & Physiology, 12th ed. (Global Edition), Chapter 1, pp. 26–49"
+ },
+ "lessons": [
+  {
+   "id": "c1_l1",
+   "title": "An Overview of Anatomy and Physiology",
+   "icon": "🔬",
+   "sub": "pp. 27–28",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Chapter 1 preview: What, How & Why",
+     "blocks": [
+      {
+       "h": "What"
+      },
+      {
+       "p": "Anatomy is the study of the structure, or physical form, of the body."
+      },
+      {
+       "h": "How"
+      },
+      {
+       "p": "The function, or physiology, of each body part and the body as a whole is dependent on the anatomy of those parts; in other words, structure determines function."
+      },
+      {
+       "h": "Why"
+      },
+      {
+       "p": "This text will help you learn structures and functions so you can understand the role of individual organs and body systems and how they interact to support life."
+      }
+     ]
+    },
+    {
+     "t": "read",
+     "title": "An Overview of Anatomy and Physiology",
+     "blocks": [
+      {
+       "li": [
+        "Define anatomy and physiology.",
+        "Explain how anatomy and physiology are related."
+       ]
+      },
+      {
+       "p": "Most of us are naturally curious about our bodies; we want to know what makes us tick. Infants can keep themselves happy for a long time staring at their own hands or pulling their mother’s nose. Older children wonder where food goes when they swallow it, and some believe that they will grow a watermelon in their belly if they swallow the seeds. Adults become upset when their hearts pound, when they have uncontrollable hot flashes, or when they cannot keep their weight down. Anatomy and physiology, subdivisions of biology, explore many of these topics as they describe how our bodies are put together and how they work."
+      },
+      {
+       "h": "Anatomy"
+      },
+      {
+       "p": "Anatomy (ah-nat′o-me) is the study of the structure and shape of the body and its parts and their relationships to one another. Whenever we look at our own body or study large body structures such as the heart or bones, we are observing gross anatomy; that is, we are studying large, easily observable structures. Indeed, the term anatomy, derived from the Greek words meaning to cut (tomy) apart (ana), is related most closely to gross anatomical studies because in such studies, preserved animals or their organs are dissected (cut up) to be examined. Microscopic anatomy, in contrast, is the study of body structures that are too small to be seen with the naked eye. The cells and tissues of the body can only be seen through a microscope."
+      },
+      {
+       "h": "Physiology"
+      },
+      {
+       "p": "Physiology (fiz″e-ol′o-je) is the study of how the body and its parts work or function ( physio = nature; ology = the study of). Like anatomy, physiology has many subdivisions. For example, neurophysiology explains the workings of the nervous system, and cardiac physiology studies the function of the heart."
+      },
+      {
+       "h": "Relationship between Anatomy and Physiology"
+      },
+      {
+       "p": "Anatomy and physiology are always inseparable. The parts of your body form a well-organized unit, and each of those parts has a job to do to make the body operate as a whole. Structure determines what functions can take place. For example, the lungs are not muscular chambers like the heart and so cannot pump blood through the body, but because the walls of their air sacs are very thin, they can exchange gases and provide oxygen to the body. We stress the intimate relationship between anatomy and physiology throughout this text to make your learning meaningful."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Anatomy",
+       "fr": "Anatomie",
+       "km": "កាយវិភាគសាស្ត្រ"
+      },
+      {
+       "en": "Physiology",
+       "fr": "Physiologie",
+       "km": "សរីរវិទ្យា"
+      },
+      {
+       "en": "Biology",
+       "fr": "Biologie",
+       "km": "ជីវវិទ្យា"
+      },
+      {
+       "en": "Gross anatomy",
+       "fr": "Anatomie macroscopique",
+       "km": "កាយវិភាគសាស្ត្រមើលដោយភ្នែកទទេ"
+      },
+      {
+       "en": "Microscopic anatomy",
+       "fr": "Anatomie microscopique",
+       "km": "កាយវិភាគសាស្ត្រមីក្រូទស្សន៍"
+      },
+      {
+       "en": "Dissection",
+       "fr": "Dissection",
+       "km": "ការវះកាត់ពិនិត្យសាកសព"
+      },
+      {
+       "en": "Neurophysiology",
+       "fr": "Neurophysiologie",
+       "km": "សរីរវិទ្យាប្រព័ន្ធប្រសាទ"
+      },
+      {
+       "en": "Cardiac physiology",
+       "fr": "Physiologie cardiaque",
+       "km": "សរីរវិទ្យាបេះដូង"
+      },
+      {
+       "en": "Structure",
+       "fr": "Structure",
+       "km": "រចនាសម្ព័ន្ធ"
+      },
+      {
+       "en": "Function",
+       "fr": "Fonction",
+       "km": "មុខងារ"
+      }
+     ]
+    },
+    {
+     "t": "read",
+     "title": "ConceptLink",
+     "blocks": [
+      {
+       "p": "ConCeptLink Throughout this text, Concept Links will highlight links between concepts and/or organ systems. Keep in mind that although discussions of the systems are separated into chapters for detailed study, the overall goal of this text is for you not only to gain an understanding of each individual system, but also to learn how the body systems interact to sustain life."
+      }
+     ]
+    },
+    {
+     "t": "open",
+     "q": "Why would you have a hard time learning and understanding physiology if you did not also understand anatomy?",
+     "a": "Anatomy and physiology are related. A given function can occur only if the corresponding structure allows it.",
+     "src": "book"
+    },
+    {
+     "t": "tf",
+     "q": "Kidney function, bone growth, and beating of the heart are all topics of anatomy.",
+     "a": false,
+     "tip": "False. They are all topics of physiology."
+    },
+    {
+     "t": "mcq",
+     "q": "Anatomy is the study of…",
+     "opts": [
+      "how the body works",
+      "the structure and shape of the body and its parts",
+      "chemical reactions only",
+      "diseases only"
+     ],
+     "c": 1,
+     "tip": "Anatomy = structure and shape; physiology = function."
+    },
+    {
+     "t": "mcq",
+     "q": "Why can the lungs exchange gases but not pump blood?",
+     "opts": [
+      "Their air-sac walls are very thin and they are not muscular chambers",
+      "They are bigger than the heart",
+      "They contain bone",
+      "They are inside the abdomen"
+     ],
+     "c": 0,
+     "tip": "Structure determines function."
+    }
+   ]
+  },
+  {
+   "id": "c1_l2",
+   "title": "Levels of Structural Organization",
+   "icon": "🧱",
+   "sub": "pp. 28–29",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Levels of Structural Organization",
+     "blocks": [
+      {
+       "li": [
+        "Name the six levels of structural organization that make up the human body, and explain how they are related.",
+        "Name the organ systems of the body, and briefly state the major functions of each system.",
+        "Identify and classify by organ system all organs discussed."
+       ]
+      },
+      {
+       "h": "From Atoms to Organisms"
+      },
+      {
+       "p": "The human body exhibits many levels of structural complexity (Figure 1.1). The simplest level of the structural ladder is the chemical level (covered in Chapter 2). At this level, atoms, tiny building blocks of matter, combine to form molecules such as water, sugar, and proteins, like those that make up our muscles. Molecules, in turn, associate in specific ways to form microscopic cells, the smallest units of all living things. (We will examine the cellular level in Chapter 3.) All cells have some common structures and functions, but individual cells vary widely in size, shape, and their particular roles in the body. The simplest living creatures are composed of single cells, but in complex organisms such as trees or human beings, the structural ladder continues on to the tissue level. Tissues consist of groups of similar cells that have a common function. There are four basic tissue types, and each plays a definite but different role in the body. (We discuss tissues in Chapter 3.) An organ is a structure composed of two or more tissue types that performs a specific function for the body. At the organ level of organization, extremely complex functions become possible. For example, the small intestine, which digests and absorbs food, is composed of all four tissue types. An organ system is a group of organs that work together to accomplish a common purpose. For example, the heart and blood vessels of the cardiovascular system circulate blood continuously to carry nutrients and oxygen to all body cells. In all, 11 organ systems make up the living human being, or the organism, which represents the highest level of structural organization, the organismal level. The organismal level is the sum total of all structural levels working together to keep us alive. are shown in Figure 1.2 on pp. 31–32. Refer to the figure as you read through the following descriptions of the organ systems."
+      },
+      {
+       "cap": "Figure 1.1 Levels of structural organization. In this diagram, components of the cardiovascular system are used to illustrate the levels of structural organization in a human being. 1 Chemical level: atoms combine to form molecules. 2 Cellular level: cells are made up of molecules (e.g., smooth muscle cell). 3 Tissue level: tissues consist of similar types of cells (e.g., smooth muscle tissue, epithelial tissue). 4 Organ level: organs are made up of different types of tissues (e.g., heart, blood vessels). 5 Organ system level: organ systems consist of different organs that work together closely (cardiovascular system). 6 Organismal level: human organisms are made up of many organ systems."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Chemical level",
+       "fr": "Niveau chimique",
+       "km": "កម្រិតគីមី"
+      },
+      {
+       "en": "Atom",
+       "fr": "Atome",
+       "km": "អាតូម"
+      },
+      {
+       "en": "Molecule",
+       "fr": "Molécule",
+       "km": "ម៉ូលេគុល"
+      },
+      {
+       "en": "Cellular level",
+       "fr": "Niveau cellulaire",
+       "km": "កម្រិតកោសិកា"
+      },
+      {
+       "en": "Cell",
+       "fr": "Cellule",
+       "km": "កោសិកា"
+      },
+      {
+       "en": "Tissue level",
+       "fr": "Niveau tissulaire",
+       "km": "កម្រិតជាលិកា"
+      },
+      {
+       "en": "Tissue",
+       "fr": "Tissu",
+       "km": "ជាលិកា"
+      },
+      {
+       "en": "Organ level",
+       "fr": "Niveau des organes",
+       "km": "កម្រិតសរីរាង្គ"
+      },
+      {
+       "en": "Organ",
+       "fr": "Organe",
+       "km": "សរីរាង្គ"
+      },
+      {
+       "en": "Organ system level",
+       "fr": "Niveau des appareils et systèmes",
+       "km": "កម្រិតប្រព័ន្ធសរីរាង្គ"
+      },
+      {
+       "en": "Organ system",
+       "fr": "Appareil / système",
+       "km": "ប្រព័ន្ធសរីរាង្គ"
+      },
+      {
+       "en": "Organismal level",
+       "fr": "Niveau de l'organisme",
+       "km": "កម្រិតសារពាង្គកាយ"
+      },
+      {
+       "en": "Organism",
+       "fr": "Organisme",
+       "km": "សារពាង្គកាយ"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Order the levels from simplest to most complex",
+     "items": [
+      "Chemical",
+      "Cellular",
+      "Tissue",
+      "Organ",
+      "Organ system",
+      "Organismal"
+     ],
+     "tip": "Chemical → cellular → tissue → organ → organ system → organismal."
+    },
+    {
+     "t": "mcq",
+     "q": "How many organ systems make up the living human being?",
+     "opts": [
+      "6",
+      "9",
+      "11",
+      "12"
+     ],
+     "c": 2,
+     "tip": "11 organ systems."
+    },
+    {
+     "t": "mcq",
+     "q": "Which level is the stomach? Which is a glucose molecule?",
+     "opts": [
+      "Stomach: organ; glucose: chemical",
+      "Stomach: tissue; glucose: cellular",
+      "Stomach: organ system; glucose: organ",
+      "Stomach: cellular; glucose: chemical"
+     ],
+     "c": 0,
+     "tip": "Stomach = organ level; glucose = chemical level."
+    },
+    {
+     "t": "mcq",
+     "q": "The small intestine is composed of…",
+     "opts": [
+      "epithelial tissue only",
+      "all four tissue types",
+      "muscle tissue only",
+      "no tissues"
+     ],
+     "c": 1,
+     "tip": "It digests and absorbs food and contains all four tissue types."
+    }
+   ]
+  },
+  {
+   "id": "c1_l3",
+   "title": "Organ Systems (1): Integumentary → Cardiovascular",
+   "icon": "🫀",
+   "sub": "pp. 29–32",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Organ system overview (1)",
+     "blocks": [
+      {
+       "p": "Organ system overview — refer to Figure 1.2 on pp. 31–32."
+      },
+      {
+       "h": "Integumentary system"
+      },
+      {
+       "p": "The integumentary (in-teg″u-men′tar-e) system is the external covering of the body, or the skin, including the hair and fingernails (Figure 1.2a). It waterproofs the body and cushions and protects the deeper tissues from injury. With the help of sunlight, it produces vitamin D. It also excretes salts in perspiration and helps regulate body temperature. Sensory receptors located in the skin alert us to what is happening at the body surface."
+      },
+      {
+       "h": "Skeletal system"
+      },
+      {
+       "p": "The skeletal system consists of bones, cartilages, and joints (Figure 1.2b). It supports the body and provides a framework that the skeletal muscles use to cause movement. It also has protective functions (for example, the skull encloses and protects the brain), and the cavities of the skeleton are the sites where blood cells are formed. The hard substance of bones acts as a storehouse for minerals."
+      },
+      {
+       "h": "Muscular system"
+      },
+      {
+       "p": "The muscles of the body have only one function— to contract, or shorten. When this happens, movement occurs. The mobility of the body as a whole reflects the activity of skeletal muscles, the large, fleshy muscles attached to bones (Figure 1.2c). When these contract, you are able to stand erect, walk, jump, grasp, throw a ball, or smile. The skeletal muscles form the muscular system. These muscles are distinct from the muscles of the heart and of other hollow organs, which move fluids (such as blood or urine) or other substances (such as food) along definite pathways within the body."
+      },
+      {
+       "h": "Nervous system"
+      },
+      {
+       "p": "The nervous system is the body’s fast-acting control system. It consists of the brain, spinal cord, nerves, and sensory receptors (Figure 1.2d). The body must be able to respond to stimuli coming from outside the body (such as light, sound, or changes in temperature) and from inside the body (such as decreases in oxygen or stretching of tissue). The sensory receptors detect changes in temperature, pressure, or light, and send messages (via electrical signals called nerve impulses) to the central nervous system (brain and spinal cord) so that it is constantly informed about what is going on. The central nervous system then assesses this information and responds by activating the appropriate body effectors (muscles or glands, which are organs that produce secretions)."
+      },
+      {
+       "h": "Endocrine system"
+      },
+      {
+       "p": "Like the nervous system, the endocrine (en′do-krin) system controls body activities, but it acts much more slowly. Endocrine glands produce chemical molecules called hormones and release them into the blood to travel to relatively distant target organs. The endocrine glands include the pituitary, thyroid, parathyroids, adrenals, thymus, pancreas, pineal, ovaries (in the female), and testes (in the male) (Figure 1.2e). The endocrine glands are not connected anatomically in the same way that the parts of other organ systems are. What they have in common is that they all secrete hormones, which regulate other structures. The body functions controlled by hormones are many and varied, involving every cell in the body. Growth, reproduction, and the use of nutrients by cells are all controlled (at least in part) by hormones."
+      },
+      {
+       "h": "Cardiovascular system"
+      },
+      {
+       "p": "The primary organs of the cardiovascular system are the heart and blood vessels (Figure 1.2f). Using blood as a carrier, the cardiovascular system delivers oxygen, nutrients, hormones, and other substances to, and picks up wastes such as carbon dioxide from, cells near sites of exchange. White blood cells and chemicals in the blood help to protect the body from such foreign invaders as bacteria, viruses, and tumor cells. The heart propels blood out of its chambers into blood vessels to be transported to all body tissues."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Figure 1.2 (a–f): Functions summary",
+     "head": [
+      "System",
+      "Français",
+      "Organs shown",
+      "Function"
+     ],
+     "rows": [
+      [
+       "Integumentary",
+       "Tégumentaire",
+       "Hair, skin, fingernails",
+       "Forms the external body covering; protects deeper tissue from injury; synthesizes vitamin D; location of sensory receptors (pain, pressure, etc.) and sweat and oil glands."
+      ],
+      [
+       "Skeletal",
+       "Squelettique",
+       "Bones, cartilages, joint",
+       "Protects and supports body organs; provides a framework the muscles use to cause movement; blood cells are formed within bones; stores minerals."
+      ],
+      [
+       "Muscular",
+       "Musculaire",
+       "Skeletal muscles",
+       "Allows manipulation of the environment, locomotion, and facial expression; maintains posture; produces heat."
+      ],
+      [
+       "Nervous",
+       "Nerveux",
+       "Brain, spinal cord, nerves, sensory receptor",
+       "Fast-acting control system of the body; responds to internal and external changes by activating appropriate muscles and glands."
+      ],
+      [
+       "Endocrine",
+       "Endocrinien",
+       "Pineal, pituitary, thyroid (parathyroids on posterior aspect), thymus, adrenals, pancreas, testis (male), ovary (female)",
+       "Glands secrete hormones that regulate processes such as growth, reproduction, and nutrient use by body cells."
+      ],
+      [
+       "Cardiovascular",
+       "Cardiovasculaire",
+       "Heart, blood vessels",
+       "Blood vessels transport blood, which carries oxygen, nutrients, hormones, carbon dioxide, wastes, etc.; the heart pumps blood."
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Integumentary system",
+       "fr": "Système tégumentaire",
+       "km": "ប្រព័ន្ធស្បែក"
+      },
+      {
+       "en": "Skeletal system",
+       "fr": "Système squelettique",
+       "km": "ប្រព័ន្ធឆ្អឹង"
+      },
+      {
+       "en": "Muscular system",
+       "fr": "Système musculaire",
+       "km": "ប្រព័ន្ធសាច់ដុំ"
+      },
+      {
+       "en": "Nervous system",
+       "fr": "Système nerveux",
+       "km": "ប្រព័ន្ធប្រសាទ"
+      },
+      {
+       "en": "Endocrine system",
+       "fr": "Système endocrinien",
+       "km": "ប្រព័ន្ធអង់ដូគ្រីន"
+      },
+      {
+       "en": "Cardiovascular system",
+       "fr": "Système cardiovasculaire",
+       "km": "ប្រព័ន្ធឈាមរត់"
+      },
+      {
+       "en": "Skin",
+       "fr": "Peau",
+       "km": "ស្បែក"
+      },
+      {
+       "en": "Hair",
+       "fr": "Cheveux / poils",
+       "km": "សក់ / រោម"
+      },
+      {
+       "en": "Fingernails",
+       "fr": "Ongles",
+       "km": "ក្រចកដៃ"
+      },
+      {
+       "en": "Bone",
+       "fr": "Os",
+       "km": "ឆ្អឹង"
+      },
+      {
+       "en": "Cartilage",
+       "fr": "Cartilage",
+       "km": "ឆ្អឹងខ្ចី"
+      },
+      {
+       "en": "Joint",
+       "fr": "Articulation",
+       "km": "សន្លាក់"
+      },
+      {
+       "en": "Skeletal muscle",
+       "fr": "Muscle squelettique",
+       "km": "សាច់ដុំគ្រោងឆ្អឹង"
+      },
+      {
+       "en": "Brain",
+       "fr": "Cerveau",
+       "km": "ខួរក្បាល"
+      },
+      {
+       "en": "Spinal cord",
+       "fr": "Moelle épinière",
+       "km": "ខួរឆ្អឹងខ្នង"
+      },
+      {
+       "en": "Nerve",
+       "fr": "Nerf",
+       "km": "សរសៃប្រសាទ"
+      },
+      {
+       "en": "Sensory receptor",
+       "fr": "Récepteur sensoriel",
+       "km": "ឧបករណ៍ទទួលអារម្មណ៍"
+      },
+      {
+       "en": "Nerve impulse",
+       "fr": "Influx nerveux",
+       "km": "សញ្ញាប្រសាទ"
+      },
+      {
+       "en": "Effector",
+       "fr": "Effecteur",
+       "km": "អវយវៈឆ្លើយតប"
+      },
+      {
+       "en": "Hormone",
+       "fr": "Hormone",
+       "km": "អ័រម៉ូន"
+      },
+      {
+       "en": "Pituitary gland",
+       "fr": "Hypophyse",
+       "km": "ក្រពេញភីទុយអ៊ីតារី"
+      },
+      {
+       "en": "Thyroid gland",
+       "fr": "Glande thyroïde",
+       "km": "ក្រពេញទីរ៉ូអ៊ីត"
+      },
+      {
+       "en": "Parathyroid glands",
+       "fr": "Glandes parathyroïdes",
+       "km": "ក្រពេញប៉ារ៉ាទីរ៉ូអ៊ីត"
+      },
+      {
+       "en": "Adrenal glands",
+       "fr": "Glandes surrénales",
+       "km": "ក្រពេញលើតម្រងនោម"
+      },
+      {
+       "en": "Thymus",
+       "fr": "Thymus",
+       "km": "ក្រពេញទីមូស"
+      },
+      {
+       "en": "Pancreas",
+       "fr": "Pancréas",
+       "km": "លំពែង"
+      },
+      {
+       "en": "Pineal gland",
+       "fr": "Glande pinéale (épiphyse)",
+       "km": "ក្រពេញភីនាល"
+      },
+      {
+       "en": "Ovary",
+       "fr": "Ovaire",
+       "km": "អូវែរ"
+      },
+      {
+       "en": "Testis",
+       "fr": "Testicule",
+       "km": "ពងស្វាស"
+      },
+      {
+       "en": "Heart",
+       "fr": "Cœur",
+       "km": "បេះដូង"
+      },
+      {
+       "en": "Blood vessel",
+       "fr": "Vaisseau sanguin",
+       "km": "សរសៃឈាម"
+      },
+      {
+       "en": "Blood",
+       "fr": "Sang",
+       "km": "ឈាម"
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Match the system to its main role",
+     "pairs": [
+      [
+       "Integumentary",
+       "Waterproofs and protects; makes vitamin D"
+      ],
+      [
+       "Skeletal",
+       "Framework and mineral storage"
+      ],
+      [
+       "Muscular",
+       "Contracts to produce movement"
+      ],
+      [
+       "Nervous",
+       "Fast-acting control system"
+      ],
+      [
+       "Endocrine",
+       "Hormones regulate other structures"
+      ],
+      [
+       "Cardiovascular",
+       "Heart pumps blood to deliver O₂ and nutrients"
+      ]
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which system controls body activities, but acts much more slowly than the nervous system?",
+     "opts": [
+      "Muscular",
+      "Endocrine",
+      "Skeletal",
+      "Integumentary"
+     ],
+     "c": 1,
+     "tip": "Endocrine glands release hormones into the blood to reach distant target organs."
+    },
+    {
+     "t": "mcq",
+     "q": "What is the only function of muscles of the body?",
+     "opts": [
+      "To contract (shorten)",
+      "To make blood",
+      "To store minerals",
+      "To digest food"
+     ],
+     "c": 0,
+     "tip": "When muscles contract, movement occurs."
+    },
+    {
+     "t": "mcq",
+     "q": "With the help of sunlight, which system produces vitamin D?",
+     "opts": [
+      "Integumentary",
+      "Digestive",
+      "Urinary",
+      "Lymphatic"
+     ],
+     "c": 0,
+     "tip": "The skin (integumentary system)."
+    }
+   ]
+  },
+  {
+   "id": "c1_l4",
+   "title": "Organ Systems (2): Lymphatic → Reproductive",
+   "icon": "🫁",
+   "sub": "pp. 32–33",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Organ system overview (2)",
+     "blocks": [
+      {
+       "h": "Lymphatic system"
+      },
+      {
+       "p": "The role of the lymphatic system complements that of the cardiovascular system. Its organs include lymphatic vessels, lymph nodes, and other lymphoid organs such as the spleen and tonsils (Figure 1.2g). When fluid is leaked into tissues from the blood, lymphatic vessels return it to the bloodstream so that there is enough blood to continuously circulate through the body. The lymph nodes and other lymphoid organs help to cleanse the blood and house white blood cells involved in immunity."
+      },
+      {
+       "h": "Respiratory system"
+      },
+      {
+       "p": "The job of the respiratory system is to keep the body supplied with oxygen and to remove carbon dioxide. The respiratory system consists of the nasal passages, pharynx, larynx, trachea, bronchi, and lungs (Figure 1.2h). Within the lungs are tiny air sacs. Gases are exchanged with the blood through the thin walls of these air sacs."
+      },
+      {
+       "h": "Digestive system"
+      },
+      {
+       "p": "The digestive system is basically a tube running through the body from mouth to anus. The organs of the digestive system include the oral cavity (mouth), esophagus, stomach, small and large intestines, and rectum plus a number of accessory organs (liver, salivary glands, pancreas, and others) (Figure 1.2i). Their role is to break down food and deliver the resulting nutrients to the blood for dispersal to body cells. The breakdown activities that begin in the mouth are completed in the small intestine. From that point on, the major function of the digestive system is to reabsorb water. The undigested food that remains in the tract leaves the body through the anus as feces. The liver is considered a digestive organ because the bile it produces helps to break down fats. The pancreas, which delivers digestive enzymes to the small intestine, has both endocrine and digestive functions."
+      },
+      {
+       "h": "Urinary system"
+      },
+      {
+       "p": "A normal part of healthy body function is the production of waste by-products, which must be disposed of. One type of waste contains nitrogen (examples are urea and uric acid), which results when the body cells break down proteins and nucleic acids, which are genetic information molecules. The urinary system removes the nitrogen-containing wastes from the blood and flushes them from the body in urine. This system, often called the excretory system, is composed of the kidneys, ureters, bladder, and urethra (Figure 1.2j). Other important functions of this system include maintaining the body’s water and salt (electrolyte) balance, regulating the acid-base balance of the blood, and helping to regulate normal blood pressure."
+      },
+      {
+       "h": "Reproductive system"
+      },
+      {
+       "p": "The role of the reproductive system is to produce offspring. The male testes produce sperm. Other male reproductive system structures are the scrotum, penis, accessory glands, and the duct system, which carries sperm to the outside of the body (Figure 1.2k). The female ovaries produce eggs, or ova; the female duct system consists of the uterine tubes, uterus, and vagina (Figure 1.2l). The uterus provides the site for the development of the fetus (immature infant) once fertilization has occurred."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Figure 1.2 (g–l): Functions summary",
+     "head": [
+      "System",
+      "Français",
+      "Organs shown",
+      "Function"
+     ],
+     "rows": [
+      [
+       "Lymphatic",
+       "Lymphatique",
+       "Lymph nodes, lymphatic vessels",
+       "Picks up fluid leaked from blood vessels and returns it to blood; disposes of debris in the lymphatic stream; houses white blood cells involved in immunity."
+      ],
+      [
+       "Respiratory",
+       "Respiratoire",
+       "Nasal cavity, pharynx, larynx, trachea, bronchi, lungs",
+       "Keeps blood constantly supplied with oxygen and removes carbon dioxide; the gaseous exchanges occur through the walls of the air sacs of the lungs."
+      ],
+      [
+       "Digestive",
+       "Digestif",
+       "Oral cavity, esophagus, stomach, small intestine, large intestine, rectum",
+       "Breaks food down into absorbable nutrients that enter the blood for distribution to body cells; indigestible foodstuffs are eliminated as feces."
+      ],
+      [
+       "Urinary",
+       "Urinaire",
+       "Kidney, ureter, urinary bladder, urethra",
+       "Eliminates nitrogen-containing wastes from the body; regulates water, electrolyte, and acid-base balance of the blood."
+      ],
+      [
+       "Reproductive (male / female)",
+       "Reproducteur",
+       "Male: seminal vesicles, penis, prostate gland, testis, scrotum. Female: mammary glands (in breasts), uterine tube, ovary, uterus, vagina",
+       "Overall function of the reproductive system is production of offspring. Testes produce sperm and male sex hormone; ducts and glands aid in delivery of viable sperm to the female reproductive tract. Ovaries produce eggs and female sex hormones; remaining structures serve as sites for fertilization and development of the fetus. Mammary glands of female breasts produce milk to nourish the newborn."
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Lymphatic system",
+       "fr": "Système lymphatique",
+       "km": "ប្រព័ន្ធឡាំហ្វាទិច"
+      },
+      {
+       "en": "Respiratory system",
+       "fr": "Système respiratoire",
+       "km": "ប្រព័ន្ធផ្លូវដង្ហើម"
+      },
+      {
+       "en": "Digestive system",
+       "fr": "Système digestif",
+       "km": "ប្រព័ន្ធរំលាយអាហារ"
+      },
+      {
+       "en": "Urinary system",
+       "fr": "Système urinaire",
+       "km": "ប្រព័ន្ធទឹកនោម"
+      },
+      {
+       "en": "Reproductive system",
+       "fr": "Système reproducteur",
+       "km": "ប្រព័ន្ធបន្តពូជ"
+      },
+      {
+       "en": "Lymph node",
+       "fr": "Ganglion lymphatique",
+       "km": "កូនកណ្តុរ"
+      },
+      {
+       "en": "Lymphatic vessel",
+       "fr": "Vaisseau lymphatique",
+       "km": "សរសៃឡាំហ្វាទិច"
+      },
+      {
+       "en": "Spleen",
+       "fr": "Rate",
+       "km": "ស្ព្លីន"
+      },
+      {
+       "en": "Tonsils",
+       "fr": "Amygdales",
+       "km": "ក្រពេញអាមីដាល់"
+      },
+      {
+       "en": "Nasal cavity",
+       "fr": "Cavité nasale",
+       "km": "ប្រហោងច្រមុះ"
+      },
+      {
+       "en": "Pharynx",
+       "fr": "Pharynx",
+       "km": "បំពង់ក (ផារិង)"
+      },
+      {
+       "en": "Larynx",
+       "fr": "Larynx",
+       "km": "ឡារីង"
+      },
+      {
+       "en": "Trachea",
+       "fr": "Trachée",
+       "km": "បំពង់ខ្យល់"
+      },
+      {
+       "en": "Bronchi",
+       "fr": "Bronches",
+       "km": "ទងសួត"
+      },
+      {
+       "en": "Lungs",
+       "fr": "Poumons",
+       "km": "សួត"
+      },
+      {
+       "en": "Oral cavity",
+       "fr": "Cavité buccale",
+       "km": "មាត់"
+      },
+      {
+       "en": "Esophagus",
+       "fr": "Œsophage",
+       "km": "បំពង់អាហារ"
+      },
+      {
+       "en": "Stomach",
+       "fr": "Estomac",
+       "km": "ក្រពះ"
+      },
+      {
+       "en": "Small intestine",
+       "fr": "Intestin grêle",
+       "km": "ពោះវៀនតូច"
+      },
+      {
+       "en": "Large intestine",
+       "fr": "Gros intestin (côlon)",
+       "km": "ពោះវៀនធំ"
+      },
+      {
+       "en": "Rectum",
+       "fr": "Rectum",
+       "km": "រ៉ិចទុំ (ពោះវៀនចុងក្រោយ)"
+      },
+      {
+       "en": "Liver",
+       "fr": "Foie",
+       "km": "ថ្លើម"
+      },
+      {
+       "en": "Bile",
+       "fr": "Bile",
+       "km": "ទឹកប្រមាត់"
+      },
+      {
+       "en": "Digestive enzymes",
+       "fr": "Enzymes digestives",
+       "km": "អង់ស៊ីមរំលាយអាហារ"
+      },
+      {
+       "en": "Kidney",
+       "fr": "Rein",
+       "km": "តម្រងនោម (ក្រលៀន)"
+      },
+      {
+       "en": "Ureter",
+       "fr": "Uretère",
+       "km": "បំពង់បង្ហួរនោមពីតម្រងនោម"
+      },
+      {
+       "en": "Urinary bladder",
+       "fr": "Vessie",
+       "km": "ប្លោកនោម"
+      },
+      {
+       "en": "Urethra",
+       "fr": "Urètre",
+       "km": "បំពង់បង្ហួរនោម"
+      },
+      {
+       "en": "Urea",
+       "fr": "Urée",
+       "km": "អ៊ុយរេ"
+      },
+      {
+       "en": "Uric acid",
+       "fr": "Acide urique",
+       "km": "អាស៊ីតអ៊ុយរិក"
+      },
+      {
+       "en": "Sperm",
+       "fr": "Spermatozoïde",
+       "km": "មេជីវិតឈ្មោល"
+      },
+      {
+       "en": "Egg (ovum)",
+       "fr": "Ovule",
+       "km": "ពងអូវុល"
+      },
+      {
+       "en": "Uterus",
+       "fr": "Utérus",
+       "km": "ស្បូន"
+      },
+      {
+       "en": "Uterine tube",
+       "fr": "Trompe utérine",
+       "km": "បំពង់ស្បូន"
+      },
+      {
+       "en": "Vagina",
+       "fr": "Vagin",
+       "km": "ទ្វារមាស"
+      },
+      {
+       "en": "Fetus",
+       "fr": "Fœtus",
+       "km": "ទារកក្នុងផ្ទៃ"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which system includes the trachea, lungs, nasal cavity, and bronchi?",
+     "opts": [
+      "Digestive",
+      "Respiratory",
+      "Lymphatic",
+      "Urinary"
+     ],
+     "c": 1,
+     "tip": "These organs are part of the respiratory system."
+    },
+    {
+     "t": "mcq",
+     "q": "Which system removes wastes and helps regulate blood pressure?",
+     "opts": [
+      "Urinary",
+      "Muscular",
+      "Endocrine",
+      "Skeletal"
+     ],
+     "c": 0,
+     "tip": "The urinary system rids the body of waste and helps regulate blood pressure."
+    },
+    {
+     "t": "mcq",
+     "q": "The liver is considered a digestive organ because its bile…",
+     "opts": [
+      "breaks down fats",
+      "makes hormones",
+      "filters air",
+      "stores calcium"
+     ],
+     "c": 0,
+     "tip": "Bile helps break down fats."
+    },
+    {
+     "t": "match",
+     "title": "Match organ and system",
+     "pairs": [
+      [
+       "Spleen",
+       "Lymphatic"
+      ],
+      [
+       "Esophagus",
+       "Digestive"
+      ],
+      [
+       "Ureter",
+       "Urinary"
+      ],
+      [
+       "Uterine tube",
+       "Reproductive"
+      ],
+      [
+       "Bronchi",
+       "Respiratory"
+      ]
+     ]
+    },
+    {
+     "t": "open",
+     "q": "At which level of structural organization is the stomach? At which level is a glucose molecule?",
+     "a": "The stomach exhibits the organ level of structural organization. Glucose is at the chemical level.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which organ system includes the trachea, lungs, nasal cavity, and bronchi?",
+     "a": "These organs are part of the respiratory system.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which system functions to remove wastes and help regulate blood pressure?",
+     "a": "The urinary system rids the body of waste and helps regulate blood pressure.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Name the 11 organ systems.",
+     "a": "Integumentary, skeletal, muscular, nervous, endocrine, cardiovascular, lymphatic, respiratory, digestive, urinary, and reproductive systems.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c1_l5",
+   "title": "Maintaining Life: Necessary Life Functions",
+   "icon": "♻️",
+   "sub": "pp. 33–35",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Necessary Life Functions",
+     "blocks": [
+      {
+       "li": [
+        "List eight functions that humans must perform to maintain life.",
+        "List the five survival needs of the human body."
+       ]
+      },
+      {
+       "h": "Necessary life functions"
+      },
+      {
+       "p": "Now that we have introduced the structural levels composing the human body, a question naturally follows: What does this highly organized human body do? Like all complex animals, human beings maintain their boundaries, move, respond to environmental changes, take in and digest nutrients, carry out metabolism, dispose of wastes, reproduce themselves, and grow. Organ systems do not work in isolation; instead, they work together to promote the well-being of the entire body (Figure 1.3). Because this theme is emphasized throughout this text, it is worthwhile to identify the most important organ systems contributing to each of the necessary life functions. Also, as you study this figure, you may want to refer to the more detailed descriptions of the organ systems just provided (pp. 29–33 and in Figure 1.2)."
+      },
+      {
+       "h": "Maintaining boundaries"
+      },
+      {
+       "p": "Every living organism must be able to maintain its boundaries so that its “inside” remains distinct from its “outside.” Every cell of the human body is surrounded by an external membrane that separates its contents from the outside interstitial fluid (fluid between cells) and allows entry of needed substances while generally preventing entry of potentially damaging or unnecessary substances. The body as a whole is also enclosed by the integumentary system, or skin. The integumentary system protects internal organs from drying out (which would be fatal), from pathogens, and from the damaging effects of heat, sunlight, and an unbelievable number of chemical substances in the external environment."
+      },
+      {
+       "h": "Movement"
+      },
+      {
+       "p": "Movement includes all the activities promoted by the muscular system, such as propelling ourselves from one place to another (by walking, swimming, and so forth) and manipulating the external environment with our fingers. The skeletal system provides the bones that the muscles pull on as they work. Movement also occurs when substances such as blood, foodstuffs, and urine are propelled through the internal organs of the cardiovascular, digestive, and urinary systems, respectively."
+      },
+      {
+       "h": "Responsiveness"
+      },
+      {
+       "p": "Responsiveness, or irritability, is the ability to sense changes (stimuli) in the environment and then to react to them. For example, if you accidentally touch a hot pan, you involuntarily pull your hand away from the painful stimulus (the pan). You do not need to think about it—it just happens! Likewise, when the amount of carbon dioxide in your blood rises to a dangerously high level, your breathing rate speeds up to blow off the excess carbon dioxide. Because nerve cells are highly irritable and can communicate rapidly with each other via electrical impulses, the nervous system bears the major responsibility for responsiveness. However, all body cells are responsive to some extent."
+      },
+      {
+       "h": "Digestion"
+      },
+      {
+       "p": "Digestion is the process of breaking down ingested food into simple molecules that can then be absorbed into the blood. The nutrient-rich blood is then distributed to all body cells by the cardiovascular system, where body cells use these simple molecules for energy and raw materials."
+      },
+      {
+       "h": "Metabolism"
+      },
+      {
+       "p": "Metabolism is a broad term that refers to all chemical reactions that occur within the body and all of its cells. It includes breaking down complex substances into simpler building blocks (as in digestion), making larger structures from smaller ones, and using nutrients and oxygen to produce molecules of adenosine triphosphate (ATP), the energy-rich molecules that power cellular activities. Metabolism depends on the digestive and respiratory systems to make nutrients and oxygen available to the blood and on the cardiovascular system to distribute these needed substances throughout the body. Metabolism is regulated chiefly by hormones secreted by the glands of the endocrine system."
+      },
+      {
+       "h": "Excretion"
+      },
+      {
+       "p": "Excretion is the process of removing excreta (ek-skre′tah), or wastes, from the body. Several organ systems participate in excretion. For example, the digestive system rids the body of indigestible food residues in feces, the urinary system disposes of nitrogen-containing metabolic wastes in urine, and the skin disposes of various waste products as components of sweat."
+      },
+      {
+       "h": "Reproduction"
+      },
+      {
+       "p": "Reproduction, the production of offspring, can occur on the cellular or organismal level. In cellular reproduction, the original cell divides, producing two identical daughter cells that may then be used for body growth or repair. Reproduction of the human organism is the task of the organs of the reproductive system, which produce sperm and eggs. When a sperm unites with an egg, a fertilized egg forms, which then develops into a baby within the mother’s body. The function of the reproductive system is regulated very precisely by hormones of the endocrine system."
+      },
+      {
+       "h": "Growth"
+      },
+      {
+       "p": "Growth can be an increase in cell size or an increase in body size that is usually accomplished by an increase in the number of cells. For growth to occur, cell-constructing activities must occur at a faster rate than cell-destroying ones. Hormones released by the endocrine system play a major role in directing growth."
+      },
+      {
+       "cap": "Figure 1.3 Examples of interrelationships among organ systems that illustrate life functions. Digestive system: takes in nutrients, digests them (part of metabolism), and excretes unabsorbed matter (feces). Respiratory system: takes in oxygen, which is required for metabolism, and excretes carbon dioxide. Cardiovascular system: via the blood, distributes oxygen and nutrients to all body cells and delivers wastes and carbon dioxide to disposal organs. Urinary system: excretes nitrogen-containing wastes and excess ions. Integumentary system: protects the body as a whole from the external environment by maintaining boundaries. Nutrients and wastes pass between blood and cells via the interstitial fluid. Feces are excreted; urine is excreted."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Boundaries",
+       "fr": "Limites (barrière)",
+       "km": "ព្រំដែន"
+      },
+      {
+       "en": "Interstitial fluid",
+       "fr": "Liquide interstitiel",
+       "km": "សារធាតុរាវរវាងកោសិកា"
+      },
+      {
+       "en": "Pathogen",
+       "fr": "Agent pathogène",
+       "km": "មេរោគបង្កជំងឺ"
+      },
+      {
+       "en": "Movement",
+       "fr": "Mouvement",
+       "km": "ចលនា"
+      },
+      {
+       "en": "Responsiveness (irritability)",
+       "fr": "Réactivité (irritabilité)",
+       "km": "ភាពឆ្លើយតប"
+      },
+      {
+       "en": "Stimulus (stimuli)",
+       "fr": "Stimulus (stimuli)",
+       "km": "កត្តាជំរុញ"
+      },
+      {
+       "en": "Digestion",
+       "fr": "Digestion",
+       "km": "ការរំលាយអាហារ"
+      },
+      {
+       "en": "Metabolism",
+       "fr": "Métabolisme",
+       "km": "ការបំប្លែងសារធាតុ (មេតាបូលីស)"
+      },
+      {
+       "en": "ATP (adenosine triphosphate)",
+       "fr": "ATP (adénosine triphosphate)",
+       "km": "អេធីភី (ថាមពលកោសិកា)"
+      },
+      {
+       "en": "Excretion",
+       "fr": "Excrétion",
+       "km": "ការបញ្ចេញកាក"
+      },
+      {
+       "en": "Excreta (wastes)",
+       "fr": "Déchets (excreta)",
+       "km": "កាកសំណល់"
+      },
+      {
+       "en": "Feces",
+       "fr": "Fèces (selles)",
+       "km": "លាមក"
+      },
+      {
+       "en": "Urine",
+       "fr": "Urine",
+       "km": "ទឹកនោម"
+      },
+      {
+       "en": "Sweat",
+       "fr": "Sueur",
+       "km": "ញើស"
+      },
+      {
+       "en": "Reproduction",
+       "fr": "Reproduction",
+       "km": "ការបន្តពូជ"
+      },
+      {
+       "en": "Fertilized egg",
+       "fr": "Œuf fécondé",
+       "km": "ពងបង្កកំណើត"
+      },
+      {
+       "en": "Growth",
+       "fr": "Croissance",
+       "km": "ការលូតលាស់"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which are the eight necessary life functions? (choose the set)",
+     "opts": [
+      "Maintain boundaries, move, respond, digest, metabolize, excrete, reproduce, grow",
+      "Breathe, sleep, think, eat, drink, run, speak, see",
+      "Anatomy, physiology, dissection, imaging, planes, regions, cavities, feedback",
+      "Atoms, molecules, cells, tissues, organs, systems, organism, species"
+     ],
+     "c": 0,
+     "tip": "The text lists these eight life functions."
+    },
+    {
+     "t": "mcq",
+     "q": "Which system bears the major responsibility for responsiveness?",
+     "opts": [
+      "Nervous",
+      "Skeletal",
+      "Urinary",
+      "Integumentary"
+     ],
+     "c": 0,
+     "tip": "Nerve cells are highly irritable and communicate rapidly via electrical impulses."
+    },
+    {
+     "t": "mcq",
+     "q": "Metabolism is regulated chiefly by…",
+     "opts": [
+      "hormones of the endocrine system",
+      "bones",
+      "the skin",
+      "the kidneys"
+     ],
+     "c": 0,
+     "tip": "Hormones secreted by endocrine glands."
+    },
+    {
+     "t": "mcq",
+     "q": "In cellular reproduction, the original cell…",
+     "opts": [
+      "divides into two identical daughter cells",
+      "disappears",
+      "becomes a sperm",
+      "turns into bone"
+     ],
+     "c": 0,
+     "tip": "Daughter cells may be used for growth or repair."
+    },
+    {
+     "t": "open",
+     "q": "In addition to being able to metabolize, grow, digest food, and excrete wastes, what other functions must an organism perform if it is to survive?",
+     "a": "Survival also depends on the ability to maintain one’s boundaries, to move, to respond to stimuli, and to reproduce.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c1_l6",
+   "title": "Maintaining Life: Survival Needs",
+   "icon": "💧",
+   "sub": "pp. 35–38",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Survival Needs",
+     "blocks": [
+      {
+       "h": "Survival needs"
+      },
+      {
+       "p": "The goal of nearly all body systems is to maintain life. However, life is extraordinarily fragile and requires that several factors be available. These factors, which we will call survival needs, include nutrients (food), oxygen, water, and appropriate temperature and atmospheric pressure."
+      },
+      {
+       "p": "Nutrients, which the body takes in through food, contain the chemicals used for energy and cell building. Carbohydrates are the major energy-providing fuel for body cells. Proteins and, to a lesser extent, fats are essential for building cell structures. Fats also cushion body organs and provide reserve fuel. Minerals and vitamins are required for the chemical reactions that go on in cells and for oxygen transport in the blood."
+      },
+      {
+       "p": "All the nutrients in the world are useless unless oxygen is also available. Because the chemical reactions that release energy from foods require oxygen, human cells can survive for only a few minutes without it. It is made available to the blood and body cells by the cooperative efforts of the respiratory and cardiovascular systems."
+      },
+      {
+       "p": "Water accounts for 60 to 80 percent of body weight, depending on the age of the individual. It is the single most abundant chemical substance in the body and provides the fluid base for body secretions and excretions. We obtain water chiefly from ingested foods or liquids, and we lose it by evaporation from the lungs and skin and in body excretions. If chemical reactions are to continue at life-sustaining levels, normal body temperature must be maintained. If body temperature drops below 37°C (98.6°F), metabolic reactions become slower and slower and finally stop. If body temperature is too high, chemical reactions proceed too rapidly, and body proteins begin to break down. At either extreme, death occurs. Most body heat is generated by the activity of the skeletal muscles and dissipated via blood circulating close to the skin surface or by the evaporation of sweat."
+      },
+      {
+       "p": "The force exerted on the surface of the body by the weight of air is referred to as atmospheric pressure. Breathing and the exchange of oxygen and carbon dioxide in the lungs depend on 1 appropriate atmospheric pressure. At high altitudes, where the air is thin and atmospheric pressure is lower, gas exchange may be too slow to support cellular metabolism."
+      },
+      {
+       "p": "The mere presence of these survival factors is not sufficient to maintain life. They must be present in appropriate amounts as well; excesses and deficits may be equally harmful. For example, the food ingested must be of high quality and in proper amounts; otherwise, nutritional disease, obesity, or starvation is likely."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Survival needs",
+       "fr": "Besoins vitaux",
+       "km": "តម្រូវការរស់រាន"
+      },
+      {
+       "en": "Nutrients",
+       "fr": "Nutriments",
+       "km": "សារធាតុចិញ្ចឹម"
+      },
+      {
+       "en": "Carbohydrates",
+       "fr": "Glucides",
+       "km": "កាបូអ៊ីដ្រាត"
+      },
+      {
+       "en": "Proteins",
+       "fr": "Protéines",
+       "km": "ប្រូតេអ៊ីន"
+      },
+      {
+       "en": "Fats",
+       "fr": "Lipides (graisses)",
+       "km": "ខ្លាញ់"
+      },
+      {
+       "en": "Minerals",
+       "fr": "Minéraux",
+       "km": "សារធាតុរ៉ែ"
+      },
+      {
+       "en": "Vitamins",
+       "fr": "Vitamines",
+       "km": "វីតាមីន"
+      },
+      {
+       "en": "Oxygen",
+       "fr": "Oxygène",
+       "km": "អុកស៊ីសែន"
+      },
+      {
+       "en": "Water",
+       "fr": "Eau",
+       "km": "ទឹក"
+      },
+      {
+       "en": "Normal body temperature",
+       "fr": "Température corporelle normale",
+       "km": "សីតុណ្ហភាពរាងកាយធម្មតា"
+      },
+      {
+       "en": "Atmospheric pressure",
+       "fr": "Pression atmosphérique",
+       "km": "សម្ពាធបរិយាកាស"
+      },
+      {
+       "en": "Starvation",
+       "fr": "Inanition (famine)",
+       "km": "ការអត់អាហារ"
+      },
+      {
+       "en": "Obesity",
+       "fr": "Obésité",
+       "km": "ភាពធាត់"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which nutrient is the major energy-providing fuel for body cells?",
+     "opts": [
+      "Carbohydrates",
+      "Minerals",
+      "Vitamins",
+      "Water"
+     ],
+     "c": 0,
+     "tip": "Carbohydrates are the major fuel; proteins and, to a lesser extent, fats build cell structures."
+    },
+    {
+     "t": "mcq",
+     "q": "Water accounts for what share of body weight?",
+     "opts": [
+      "10–20%",
+      "30–40%",
+      "60–80%",
+      "90–95%"
+     ],
+     "c": 2,
+     "tip": "60 to 80 percent, depending on age."
+    },
+    {
+     "t": "mcq",
+     "q": "Below what body temperature do metabolic reactions become slower and slower and finally stop?",
+     "opts": [
+      "37°C (98.6°F)",
+      "25°C",
+      "45°C",
+      "10°C"
+     ],
+     "c": 0,
+     "tip": "If body temperature drops below 37°C (98.6°F) metabolic reactions slow."
+    },
+    {
+     "t": "mcq",
+     "q": "Why can human cells survive only a few minutes without oxygen?",
+     "opts": [
+      "Reactions that release energy from food require oxygen",
+      "Oxygen is stored in bones",
+      "Oxygen makes water",
+      "Cells do not need it"
+     ],
+     "c": 0,
+     "tip": "The chemical reactions that release energy from foods require oxygen."
+    },
+    {
+     "t": "open",
+     "q": "Oxygen is a survival need. Why is it so important? In which life function does oxygen participate directly?",
+     "a": "Oxygen is required for the chemical reactions that release energy from food and form ATP. Metabolism is the life function in which oxygen directly participates.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c1_l7",
+   "title": "A Closer Look: Medical Imaging",
+   "icon": "🩻",
+   "sub": "pp. 36–37",
+   "steps": [
+    {
+     "t": "read",
+     "title": "A Closer Look: Medical Imaging — Illuminating the Body",
+     "blocks": [
+      {
+       "p": "Imaging procedures are important diagnostic tools that are either minimally invasive or not invasive at all. By bombarding the body with different forms of energy, medical imaging techniques can reveal the structure of internal organs, show blood flow in real time, and even determine the density of bone. Until about 50 years ago, the magical but murky X ray was the only means of peering into a living body without performing surgery. The X-ray film is a shadowy negative image of internal structures produced by directing electromagnetic waves of very short wavelength at the body. X rays are best used to visualize hard, bony structures and locate abnormally dense structures (tumors, tuberculosis nodules) in the lungs and breasts."
+      },
+      {
+       "p": "Two examples of low-dose X-ray procedures are mammography and bone densitometry. A mammogram is used to identify changes in breast tissue, including dense masses or calcifications. A mammogram is performed by compressing the breast in a special X-ray machine because thinner tissue results in a better image; see photo (a). Bone densitometry detects the amount of calcium and minerals stored in bone and is the major diagnostic test for osteoporosis; see photo (b)."
+      },
+      {
+       "p": "The 1950s saw the birth of ultrasound imaging (ultrasonography), which has some distinct advantages over other imaging techniques. The equipment employs high-frequency sound waves (ultrasound) as its energy source. Unlike X rays, ultrasound has no known harmful effects on living tissues. The body is probed with pulses of sound waves, which cause echoes when reflected and scattered by body tissues. The echoes are analyzed by computer to construct visual images of body organs, much like sonar is used to map the ocean floor. Because of its safety, ultrasound is the imaging technique of choice for determining fetal age and position and locating the placenta; see photo (c). Because sound waves have very low penetrating power and are rapidly scattered in air, sonography does not visualize air-filled structures (the lungs) or those surrounded by bone (the brain and spinal cord) well."
+      },
+      {
+       "p": "Though nuclear medicine, which uses radioisotopes to scan the body, was developed in the 1950s, it was not until the 1970s that a powerful technique for visualizing metabolic activities, PET, was introduced. The 1970s also introduced CT, an X-ray–based scanning technique, and MRI scanning techniques, which use powerful magnets."
+      },
+      {
+       "p": "Positron emission tomography (PET) requires an injection of short-lived radioisotopes that have been tagged to biological molecules (such as glucose) in order to view metabolic processes. The patient is positioned in the PET scanner, and as the radioisotopes are absorbed by the most active brain cells, high-energy gamma rays are produced. A computer analyzes the gamma emissions and produces a picture of the brain’s biochemical activity in vivid colors. PET’s greatest clinical value has been its ability to provide insights into brain activity in people affected by mental illness, Alzheimer’s disease, and epilepsy."
+      },
+      {
+       "p": "Currently PET can reveal signs of trouble in people with undiagnosed Alzheimer’s disease (AD) because regions of beta-amyloid accumulation (a defining characteristic of AD) show up in brilliant red and yellow when that molecule is tagged. By tagging glucose, we can observe that brain tissue in areas of impairment or areas with Alzheimer’s plaques use far less glucose compared to normal brain tissue as shown in photo (d)."
+      },
+      {
+       "p": "Perhaps the best known of these newer imaging devices is computed tomography (cT), a refined version of X ray that eliminates the confusion resulting from images of overlapping structures. A CT scanner takes “pictures” of a thin slice of the body, about as thick as a dime. Different tissues absorb the radiation in varying amounts. The device’s computer translates this information into a detailed, cross-sectional picture of the body region scanned; see photo (e). CT scans are at the forefront in evaluating most problems that affect the brain and abdomen, and their clarity has all but eliminated exploratory surgery. Special ultrafast CT scanners have produced a technique called dynamic spatial reconstruction (Dsr), which provides three-dimensional images of body organs from any angle. It also allows organ movements and changes in internal volumes to be observed at normal speed, in slow motion, and at a specific moment in time. The greatest value of DSR has been to visualize the heart beating and blood flowing through blood vessels. This allows medical personnel to assess heart defects, constricted blood vessels, and the status of coronary bypass grafts."
+      },
+      {
+       "p": "A different technique is magnetic resonance imaging (MrI), which uses magnetic fields up to 60,000 times stronger than Earth’s to pry information from body tissues. The patient lies in a tubelike chamber within a huge magnet. Hydrogen molecules spin like tops in the magnetic field, and their energy is enhanced by the presence of radio waves. When the radio waves are turned off, energy is released and translated by a computer into a visual image (see Figure 1.5, p. 42). MRI is immensely popular because it can do many things a CT scan cannot. Dense structures do not show up in MRI, so bones of the skull and/or vertebral column do not impair the view of soft tissues, such as the brain or intervertebral discs, the cartilage pads between vertebrae. MRI is also particularly good at detecting signs of degenerative disease such as multiple sclerosis plaques, which do not show up well in CT scans but are dazzlingly clear in MRI scans."
+      },
+      {
+       "p": "A variation of MRI called functional magnetic resonance imaging (fMrI) allows tracking of blood flow into the brain in real time. Before 1992, PET was the only way to match brain activity to disease. With no need for injections of radioisotopes, fMRI provides a less invasive alternative. Despite its advantages, the powerful magnets of the MRI can pose risks. For example, metal objects, such as implanted pacemakers and loose tooth fillings, can be “sucked” through the body. Also, the long-term health risks of exposure to strong magnetic fields are not clear."
+      },
+      {
+       "p": "As you can see, modern medical science enlists remarkable diagnostic tools. CT and PET scans account for about 25 percent of all imaging. Ultrasonography, because of its safety and low cost, is the most widespread. However, conventional X rays remain the workhorse of diagnostic imaging and still account for more than half of all medical imaging."
+      },
+      {
+       "cap": "Photos: (a) Mammogram showing breast cancer. (b) Bone densitometry scan showing osteoporosis in the small yellow box on the neck of the femur. (c) Sonogram of a fetus. (d) A PET scan demonstrates glucose metabolism in a normal brain (left). Glucose metabolism is decreased in a brain with mild cognitive impairment (middle), and glucose is metabolized at an even lower level in a brain with Alzheimer’s plaques (right). (e) CT scan showing brain tumors (indicated by black arrows)."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "X ray (radiography)",
+       "fr": "Radiographie (rayons X)",
+       "km": "កាំរស្មីអ៊ិច"
+      },
+      {
+       "en": "Mammography",
+       "fr": "Mammographie",
+       "km": "ការថតសុដន់"
+      },
+      {
+       "en": "Bone densitometry",
+       "fr": "Ostéodensitométrie",
+       "km": "ការវាស់ដង់ស៊ីតេឆ្អឹង"
+      },
+      {
+       "en": "Osteoporosis",
+       "fr": "Ostéoporose",
+       "km": "ជំងឺពុកឆ្អឹង"
+      },
+      {
+       "en": "Ultrasound (sonography)",
+       "fr": "Échographie",
+       "km": "អ៊ុលត្រាសោន"
+      },
+      {
+       "en": "Nuclear medicine",
+       "fr": "Médecine nucléaire",
+       "km": "វេជ្ជសាស្ត្រនុយក្លេអ៊ែរ"
+      },
+      {
+       "en": "Radioisotope",
+       "fr": "Radio-isotope",
+       "km": "រ៉ាឌីយ៉ូអ៊ីសូតូប"
+      },
+      {
+       "en": "PET (positron emission tomography)",
+       "fr": "TEP (tomographie par émission de positons)",
+       "km": "ភីអ៊ីធី"
+      },
+      {
+       "en": "CT (computed tomography)",
+       "fr": "TDM (tomodensitométrie, scanner)",
+       "km": "ស៊ីធី (ស្កែនឆ្លុះកាត់)"
+      },
+      {
+       "en": "DSR (dynamic spatial reconstruction)",
+       "fr": "Reconstruction spatiale dynamique",
+       "km": "ឌីអេសអ៊ែរ"
+      },
+      {
+       "en": "MRI (magnetic resonance imaging)",
+       "fr": "IRM (imagerie par résonance magnétique)",
+       "km": "អេមអ៊ែរអាយ"
+      },
+      {
+       "en": "fMRI (functional MRI)",
+       "fr": "IRMf (IRM fonctionnelle)",
+       "km": "អេមអ៊ែរអាយមុខងារ"
+      },
+      {
+       "en": "Tumor",
+       "fr": "Tumeur",
+       "km": "ដុំសាច់"
+      },
+      {
+       "en": "Alzheimer’s disease",
+       "fr": "Maladie d’Alzheimer",
+       "km": "ជំងឺអាល់ហ្សៃមើរ"
+      },
+      {
+       "en": "Multiple sclerosis",
+       "fr": "Sclérose en plaques",
+       "km": "ជំងឺស្គីរ៉ូស៊ីសច្រើនកន្លែង"
+      },
+      {
+       "en": "Epilepsy",
+       "fr": "Épilepsie",
+       "km": "ជំងឺឆ្កួតជ្រូក (រោគប្រកាច់)"
+      },
+      {
+       "en": "Placenta",
+       "fr": "Placenta",
+       "km": "សុក"
+      },
+      {
+       "en": "Pacemaker",
+       "fr": "Stimulateur cardiaque (pacemaker)",
+       "km": "ឧបករណ៍ជំនួយចង្វាក់បេះដូង"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which imaging technique is the choice for determining fetal age and position?",
+     "opts": [
+      "Ultrasound",
+      "PET",
+      "MRI",
+      "Bone densitometry"
+     ],
+     "c": 0,
+     "tip": "Because of its safety — no known harmful effects on living tissues."
+    },
+    {
+     "t": "mcq",
+     "q": "Which technique best visualizes metabolic activity (e.g., glucose use in the brain)?",
+     "opts": [
+      "PET",
+      "Mammography",
+      "Conventional X ray",
+      "Sonography"
+     ],
+     "c": 0,
+     "tip": "PET uses radioisotopes tagged to molecules such as glucose."
+    },
+    {
+     "t": "mcq",
+     "q": "Which technique uses magnetic fields up to 60,000 times stronger than Earth’s?",
+     "opts": [
+      "MRI",
+      "CT",
+      "Ultrasound",
+      "X ray"
+     ],
+     "c": 0,
+     "tip": "MRI; dense structures like bone do not impair soft-tissue views."
+    },
+    {
+     "t": "mcq",
+     "q": "Conventional X rays still account for what share of medical imaging?",
+     "opts": [
+      "More than half",
+      "About 5%",
+      "Exactly 25%",
+      "None"
+     ],
+     "c": 0,
+     "tip": "X rays remain the workhorse of diagnostic imaging."
+    },
+    {
+     "t": "match",
+     "title": "Match technique and best use",
+     "pairs": [
+      [
+       "Bone densitometry",
+       "Diagnosing osteoporosis"
+      ],
+      [
+       "Ultrasound",
+       "Fetal age and placenta"
+      ],
+      [
+       "CT",
+       "Brain and abdomen problems"
+      ],
+      [
+       "MRI",
+       "Soft tissue; MS plaques"
+      ],
+      [
+       "fMRI",
+       "Blood flow in the brain in real time"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1_l8",
+   "title": "The Language of Anatomy: Position & Directions",
+   "icon": "🧭",
+   "sub": "pp. 36–39",
+   "steps": [
+    {
+     "t": "read",
+     "title": "The Language of Anatomy",
+     "blocks": [
+      {
+       "li": [
+        "Verbally describe or demonstrate the anatomical position.",
+        "Use proper anatomical terminology to describe body directions, surfaces, and body planes.",
+        "Locate the major body cavities, and list the chief organs in each cavity."
+       ]
+      },
+      {
+       "p": "Learning about the body is exciting, but it can get harder to maintain our interest when we are faced with all the new terminology of anatomy and physiology. Let’s face it: You can’t just pick up an anatomy and physiology book and read it as if it were a novel. Unfortunately, confusion is inevitable without specialized terminology. For example, if you are looking at a ball, “above” always means the area over the top of the ball. Other directional terms can also be used consistently because the ball is a sphere. All sides and surfaces are equal. The human body, of course, has many protrusions and bends. Thus, the question becomes: Above what? To prevent misunderstanding, anatomists use a set of terms that allow body structures to be located and identified clearly with just a few words. We present and explain this language of anatomy next."
+      },
+      {
+       "h": "Anatomical position"
+      },
+      {
+       "p": "To accurately describe body parts and position, we must have an initial reference point and use directional terms. To avoid confusion, we always assume that the body is in a standard position called anatomical position. It is important to understand this position because most body terminology used in this text refers to this body positioning regardless of the position the body happens to be in. In the anatomical position, the body is erect with the feet parallel and the arms hanging at the sides with the palms facing forward. Stand up now, and assume the anatomical position. Notice that it is similar to “standing at attention” but is less comfortable because the palms are held unnaturally forward (with thumbs pointing away from the body) rather than hanging cupped toward the thighs."
+      },
+      {
+       "h": "Directional terms"
+      },
+      {
+       "p": "Directional terms allow medical personnel and anatomists to explain exactly where one body structure is in relation to another. For example, we can describe the relationship between the ears and the nose informally by saying, “The ears are located on each side of the head to the right and left of the nose.” In anatomical terminology, this condenses to, “The ears are lateral to the nose.” Using anatomical terminology saves words and, once learned, is much clearer. Commonly used directional terms are defined and illustrated in Table 1.1. Although most of these terms are also used in everyday conversation, keep in mind that their anatomical meanings are very precise. Before continuing, check your understanding of what you have read in the table. Give the relationship between the following body parts using the correct anatomical terms. The wrist is _____________ to the hand. The breastbone is _____________ to the spine. The brain is _____________ to the spinal cord. The thumb is _____________ to the fingers. (Be careful here. Remember the anatomical position.)"
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 1.1 Orientation and Directional Terms",
+     "head": [
+      "Term",
+      "Français",
+      "Definition",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Superior (cranial or cephalic)",
+       "Supérieur (crânial, céphalique)",
+       "Toward the head end or upper part of a structure or the body; above",
+       "The forehead is superior to the nose."
+      ],
+      [
+       "Inferior (caudal)*",
+       "Inférieur (caudal)",
+       "Away from the head end or toward the lower part of a structure or the body; below",
+       "The navel is inferior to the breastbone."
+      ],
+      [
+       "Anterior (ventral)†",
+       "Antérieur (ventral)",
+       "Toward or at the front of the body; in front of",
+       "The breastbone is anterior to the spine."
+      ],
+      [
+       "Posterior (dorsal)†",
+       "Postérieur (dorsal)",
+       "Toward or at the backside of the body; behind",
+       "The heart is posterior to the breastbone."
+      ],
+      [
+       "Medial",
+       "Médial",
+       "Toward or at the midline of the body; on the inner side of",
+       "The heart is medial to the arm."
+      ],
+      [
+       "Lateral",
+       "Latéral",
+       "Away from the midline of the body; on the outer side of",
+       "The arms are lateral to the chest."
+      ],
+      [
+       "Intermediate",
+       "Intermédiaire",
+       "Between a more medial and a more lateral structure",
+       "The collarbone is intermediate between the breastbone and the shoulder."
+      ],
+      [
+       "Proximal",
+       "Proximal",
+       "Close to the origin of the body part or the point of attachment of a limb to the body trunk",
+       "The elbow is proximal to the wrist (meaning that the elbow is closer to the shoulder or attachment point of the arm than the wrist is)."
+      ],
+      [
+       "Distal",
+       "Distal",
+       "Farther from the origin of a body part or the point of attachment of a limb to the body trunk",
+       "The knee is distal to the thigh."
+      ],
+      [
+       "Superficial (external)",
+       "Superficiel (externe)",
+       "Toward or at the body surface",
+       "The skin is superficial to the skeleton."
+      ],
+      [
+       "Deep (internal)",
+       "Profond (interne)",
+       "Away from the body surface; more internal",
+       "The lungs are deep to the rib cage."
+      ]
+     ],
+     "note": "*The term caudal, literally “toward the tail,” is synonymous with inferior only to the inferior end of the spine. †Anterior and ventral are synonymous in humans, but not in four-legged animals. Ventral refers to an animal’s “belly,” making it the inferior surface. Likewise, posterior and dorsal surfaces are the same in humans, but dorsal refers to an animal’s back, making it the superior surface."
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Anatomical position",
+       "fr": "Position anatomique",
+       "km": "ទីតាំងកាយវិភាគសាស្ត្រ"
+      },
+      {
+       "en": "Directional terms",
+       "fr": "Termes de direction",
+       "km": "ពាក្យបញ្ជាក់ទិសដៅ"
+      },
+      {
+       "en": "Superior (cranial, cephalic)",
+       "fr": "Supérieur (crânial, céphalique)",
+       "km": "ខាងលើ (ឆ្ពោះទៅក្បាល)"
+      },
+      {
+       "en": "Inferior (caudal)",
+       "fr": "Inférieur (caudal)",
+       "km": "ខាងក្រោម (ឆ្ពោះទៅកន្ទុយ)"
+      },
+      {
+       "en": "Anterior (ventral)",
+       "fr": "Antérieur (ventral)",
+       "km": "ខាងមុខ"
+      },
+      {
+       "en": "Posterior (dorsal)",
+       "fr": "Postérieur (dorsal)",
+       "km": "ខាងក្រោយ"
+      },
+      {
+       "en": "Medial",
+       "fr": "Médial",
+       "km": "ខាងក្នុង (ឆ្ពោះទៅខ្សែកណ្តាល)"
+      },
+      {
+       "en": "Lateral",
+       "fr": "Latéral",
+       "km": "ខាងក្រៅ (ឆ្ងាយពីខ្សែកណ្តាល)"
+      },
+      {
+       "en": "Intermediate",
+       "fr": "Intermédiaire",
+       "km": "ចន្លោះកណ្តាល"
+      },
+      {
+       "en": "Proximal",
+       "fr": "Proximal",
+       "km": "ជិតគល់"
+      },
+      {
+       "en": "Distal",
+       "fr": "Distal",
+       "km": "ឆ្ងាយពីគល់"
+      },
+      {
+       "en": "Superficial (external)",
+       "fr": "Superficiel (externe)",
+       "km": "ផ្ទៃក្រៅ"
+      },
+      {
+       "en": "Deep (internal)",
+       "fr": "Profond (interne)",
+       "km": "ជម្រៅ (ខាងក្នុង)"
+      },
+      {
+       "en": "Midline",
+       "fr": "Ligne médiane",
+       "km": "ខ្សែកណ្តាលរាងកាយ"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The wrist is ______ to the hand.",
+     "opts": [
+      "proximal",
+      "distal",
+      "lateral",
+      "superficial"
+     ],
+     "c": 0,
+     "tip": "The wrist is closer to the point of attachment (proximal)."
+    },
+    {
+     "t": "mcq",
+     "q": "The breastbone is ______ to the spine.",
+     "opts": [
+      "posterior",
+      "anterior",
+      "medial",
+      "deep"
+     ],
+     "c": 1,
+     "tip": "The sternum is at the front of the body."
+    },
+    {
+     "t": "mcq",
+     "q": "The brain is ______ to the spinal cord.",
+     "opts": [
+      "inferior",
+      "superior",
+      "lateral",
+      "distal"
+     ],
+     "c": 1,
+     "tip": "The brain is toward the head end."
+    },
+    {
+     "t": "mcq",
+     "q": "In anatomical position, the thumb is ______ to the fingers.",
+     "opts": [
+      "medial",
+      "lateral",
+      "proximal",
+      "deep"
+     ],
+     "c": 1,
+     "tip": "Palms face forward, so the thumb points away from the body: lateral."
+    },
+    {
+     "t": "mcq",
+     "q": "The skin is ______ to the skeleton.",
+     "opts": [
+      "deep",
+      "superficial",
+      "medial",
+      "caudal"
+     ],
+     "c": 1,
+     "tip": "Toward the body surface = superficial."
+    },
+    {
+     "t": "mcq",
+     "q": "Which pair are synonyms in humans?",
+     "opts": [
+      "Anterior and ventral",
+      "Superior and posterior",
+      "Medial and lateral",
+      "Proximal and deep"
+     ],
+     "c": 0,
+     "tip": "Anterior and ventral (and posterior and dorsal) are synonymous in humans."
+    },
+    {
+     "t": "open",
+     "q": "What is the anatomical position, and why is it important that an anatomy student understand it?",
+     "a": "The anatomical position is a standard position that serves as a reference point in descriptions of the body and its structures. In this position, the body is standing erect, feet are parallel, arms hang at the sides, and palms face forward. It’s important to understand it because most descriptions of the body using anatomical terminology refer to body regions as if the body is in the anatomical position regardless of its actual position.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c1_l9",
+   "title": "Regional Terms: Surface Landmarks",
+   "icon": "📍",
+   "sub": "pp. 38–41",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Regional Terms",
+     "blocks": [
+      {
+       "h": "Regional terms"
+      },
+      {
+       "p": "There are many visible landmarks on the surface of the body. Once you know their proper anatomical names, you can be specific in referring to different regions of the body. Anterior Body Landmarks Look at Figure 1.4a to find the following body regions. Once you have identified all the anterior body landmarks, cover the labels that describe what the structures are. Then go through the list again, pointing out these areas on your own body."
+      },
+      {
+       "h": "Posterior body landmarks (Figure 1.4b)"
+      },
+      {
+       "p": "Identify the following body regions in Figure 1.4b, and then locate them on yourself without referring to this text."
+      },
+      {
+       "cap": "Figure 1.4 The anatomical position and regional terms. This figure shows terms used to designate specific body areas. (a) Anterior view. (b) Posterior view. The heels are raised slightly to show the inferior plantar surface (sole) of the foot, which is actually on the inferior surface of the body."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "title": "Anterior body landmarks (English · Français · ខ្មែរ)",
+     "items": [
+      {
+       "en": "Abdominal",
+       "pr": "ab-dom′i-nal",
+       "def": "anterior body trunk inferior to ribs",
+       "fr": "Abdominale",
+       "km": "ពោះ"
+      },
+      {
+       "en": "Acromial",
+       "pr": "ah-kro′me-ul",
+       "def": "point of shoulder",
+       "fr": "Acromiale",
+       "km": "ចុងស្មា"
+      },
+      {
+       "en": "Antebrachial",
+       "pr": "an″te-bra′ke-al",
+       "def": "forearm",
+       "fr": "Antébrachiale",
+       "km": "កំភួនដៃ"
+      },
+      {
+       "en": "Antecubital",
+       "pr": "an″te-ku′bi-tal",
+       "def": "anterior surface of elbow",
+       "fr": "Antécubitale (pli du coude)",
+       "km": "ផ្នែកមុខកែងដៃ"
+      },
+      {
+       "en": "Axillary",
+       "pr": "ak′si-lar″e",
+       "def": "armpit",
+       "fr": "Axillaire",
+       "km": "ក្លៀក"
+      },
+      {
+       "en": "Brachial",
+       "pr": "bra′ke-al",
+       "def": "arm",
+       "fr": "Brachiale",
+       "km": "ដើមដៃ"
+      },
+      {
+       "en": "Buccal",
+       "pr": "buk′al",
+       "def": "cheek area",
+       "fr": "Buccale",
+       "km": "ថ្ពាល់"
+      },
+      {
+       "en": "Carpal",
+       "pr": "kar′pal",
+       "def": "wrist",
+       "fr": "Carpienne",
+       "km": "កដៃ"
+      },
+      {
+       "en": "Cervical",
+       "pr": "ser′vi-kal",
+       "def": "neck region",
+       "fr": "Cervicale",
+       "km": "ក"
+      },
+      {
+       "en": "Coxal",
+       "pr": "kok′sal",
+       "def": "hip",
+       "fr": "Coxale",
+       "km": "ត្រគាក"
+      },
+      {
+       "en": "Crural",
+       "pr": "kroo′ral",
+       "def": "anterior leg; the shin.",
+       "fr": "Crurale",
+       "km": "ជើងផ្នែកខាងមុខ"
+      },
+      {
+       "en": "Deltoid",
+       "pr": "del′toyd",
+       "def": "curve of shoulder formed by large deltoid muscle",
+       "fr": "Deltoïdienne",
+       "km": "ស្មា (សាច់ដុំដែលតូអ៊ីត)"
+      },
+      {
+       "en": "Digital",
+       "pr": "dij′i-tal",
+       "def": "fingers, toes",
+       "fr": "Digitale",
+       "km": "ម្រាម"
+      },
+      {
+       "en": "Femoral",
+       "pr": "fem′or-al",
+       "def": "thigh (applies to both anterior and posterior)",
+       "fr": "Fémorale",
+       "km": "ភ្លៅ"
+      },
+      {
+       "en": "Fibular",
+       "pr": "fib′u-lar",
+       "def": "lateral part of leg",
+       "fr": "Fibulaire (péronière)",
+       "km": "ជើងផ្នែកចំហៀង"
+      },
+      {
+       "en": "Frontal",
+       "pr": "frun′tal",
+       "def": "forehead",
+       "fr": "Frontale",
+       "km": "ថ្ងាស"
+      },
+      {
+       "en": "Inguinal",
+       "pr": "in′gwi-nal",
+       "def": "area where thigh meets body trunk; groin",
+       "fr": "Inguinale (aine)",
+       "km": "ត្រង់ជួបគ្នារវាងភ្លៅនិងពោះ"
+      },
+      {
+       "en": "Mental",
+       "pr": "men′tul",
+       "def": "chin",
+       "fr": "Mentonnière",
+       "km": "ចង្កា"
+      },
+      {
+       "en": "Nasal",
+       "pr": "na′zul",
+       "def": "nose area",
+       "fr": "Nasale",
+       "km": "ច្រមុះ"
+      },
+      {
+       "en": "Oral",
+       "pr": "o′ral",
+       "def": "mouth",
+       "fr": "Orale",
+       "km": "មាត់"
+      },
+      {
+       "en": "Orbital",
+       "pr": "or′bi-tal",
+       "def": "eye area",
+       "fr": "Orbitaire",
+       "km": "ភ្នែក"
+      },
+      {
+       "en": "Patellar",
+       "pr": "pah-tel′er",
+       "def": "anterior knee",
+       "fr": "Patellaire (rotulienne)",
+       "km": "ក្បាលជង្គង់"
+      },
+      {
+       "en": "Pectoral",
+       "pr": "pek′to-ral",
+       "def": "relating to, or occurring in or on, the chest",
+       "fr": "Pectorale",
+       "km": "ទ្រូង"
+      },
+      {
+       "en": "Pelvic",
+       "pr": "pel′vik",
+       "def": "area overlying the pelvis anteriorly",
+       "fr": "Pelvienne",
+       "km": "អាងត្រគាក"
+      },
+      {
+       "en": "Pubic",
+       "pr": "pyu′bik",
+       "def": "genital region",
+       "fr": "Pubienne",
+       "km": "ប្រដាប់បន្តពូជ"
+      },
+      {
+       "en": "Sternal",
+       "pr": "ster′nul",
+       "def": "breastbone area",
+       "fr": "Sternale",
+       "km": "ឆ្អឹងទ្រូង"
+      },
+      {
+       "en": "Tarsal",
+       "pr": "tar′sal",
+       "def": "ankle region",
+       "fr": "Tarsienne",
+       "km": "កជើង"
+      },
+      {
+       "en": "Thoracic",
+       "pr": "tho-ras′ik",
+       "def": "area between the neck and abdomen, supported by the ribs, sternum and costal cartilages; chest",
+       "fr": "Thoracique",
+       "km": "ទ្រូង"
+      },
+      {
+       "en": "Umbilical",
+       "pr": "um-bil′i-kal",
+       "def": "navel",
+       "fr": "Ombilicale",
+       "km": "ផ្ចិត"
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "title": "Posterior body landmarks (English · Français · ខ្មែរ)",
+     "items": [
+      {
+       "en": "Calcaneal",
+       "pr": "kal-ka′ne-ul",
+       "def": "heel of foot",
+       "fr": "Calcanéenne",
+       "km": "កែងជើង"
+      },
+      {
+       "en": "Cephalic",
+       "pr": "seh-fa′lik",
+       "def": "head",
+       "fr": "Céphalique",
+       "km": "ក្បាល"
+      },
+      {
+       "en": "Femoral",
+       "pr": "fem′or-al",
+       "def": "thigh",
+       "fr": "Fémorale",
+       "km": "ភ្លៅ"
+      },
+      {
+       "en": "Gluteal",
+       "pr": "gloo′te-al",
+       "def": "buttock",
+       "fr": "Glutéale (fessière)",
+       "km": "គូទ"
+      },
+      {
+       "en": "Lumbar",
+       "pr": "lum′bar",
+       "def": "area of back between ribs and hips; the loin",
+       "fr": "Lombaire",
+       "km": "ចង្កេះ"
+      },
+      {
+       "en": "Occipital",
+       "pr": "ok-sip′i-tal",
+       "def": "posterior surface of head or base of skull",
+       "fr": "Occipitale",
+       "km": "ក្រោយក្បាល"
+      },
+      {
+       "en": "Olecranal",
+       "pr": "ol-eh-kra′nel",
+       "def": "posterior surface of elbow",
+       "fr": "Olécrânienne",
+       "km": "កែងដៃផ្នែកក្រោយ"
+      },
+      {
+       "en": "Popliteal",
+       "pr": "pop-lit′e-al",
+       "def": "posterior knee area",
+       "fr": "Poplitée",
+       "km": "ក្រោយជង្គង់"
+      },
+      {
+       "en": "Sacral",
+       "pr": "sa′krul",
+       "def": "area between hips at base of spine",
+       "fr": "Sacrée (sacrale)",
+       "km": "ឆ្អឹងកាត់ (ចុងឆ្អឹងខ្នង)"
+      },
+      {
+       "en": "Scapular",
+       "pr": "skap′u-lar",
+       "def": "shoulder blade region",
+       "fr": "Scapulaire",
+       "km": "ឆ្អឹងស្មា"
+      },
+      {
+       "en": "Sural",
+       "pr": "soo′ral",
+       "def": "the posterior surface of leg; the calf",
+       "fr": "Surale (mollet)",
+       "km": "កំភួនជើង"
+      },
+      {
+       "en": "Vertebral",
+       "pr": "ver′t e-bral",
+       "def": "area of spinal column",
+       "fr": "Vertébrale",
+       "km": "ឆ្អឹងខ្នង"
+      },
+      {
+       "en": "Plantar",
+       "def": "the sole of the foot, actually on the inferior body surface; illustrated with the posterior landmarks (see Figure 1.4b)",
+       "fr": "Plantaire",
+       "km": "បាតជើង"
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Figure 1.4: regions by body area (labels)",
+     "head": [
+      "Area",
+      "Regions labeled"
+     ],
+     "rows": [
+      [
+       "Cephalic (head)",
+       "Frontal, orbital, nasal, buccal, oral, mental; occipital (back of head, posterior view)"
+      ],
+      [
+       "Cervical",
+       "Neck"
+      ],
+      [
+       "Thorax",
+       "Thoracic, sternal, axillary, pectoral"
+      ],
+      [
+       "Abdomen",
+       "Abdominal, umbilical"
+      ],
+      [
+       "Pelvic region",
+       "Pelvic, inguinal (groin), pubic (genital)"
+      ],
+      [
+       "Back (dorsum)",
+       "Scapular, vertebral, lumbar, sacral, gluteal"
+      ],
+      [
+       "Upper limb",
+       "Acromial, deltoid, brachial (arm), antecubital, olecranal, antebrachial (forearm), carpal (wrist), manus (hand), digital"
+      ],
+      [
+       "Lower limb",
+       "Coxal (hip), femoral (thigh), patellar, popliteal, crural (leg), sural (calf), fibular, pedal (foot), tarsal (ankle), calcaneal, digital, plantar"
+      ]
+     ]
+    },
+    {
+     "t": "open",
+     "q": "Study Figure 1.4. Where would you hurt if you (1) pulled a groin muscle or (2) cracked a bone in your olecranal area?",
+     "a": "(1) Your inguinal region. (2) Your posterior elbow region.",
+     "src": "book"
+    },
+    {
+     "t": "match",
+     "title": "Common name ↔ anatomical term",
+     "pairs": [
+      [
+       "Buttocks",
+       "Gluteal"
+      ],
+      [
+       "Back",
+       "Dorsal"
+      ],
+      [
+       "Heel",
+       "Calcaneal"
+      ],
+      [
+       "Front of elbow",
+       "Antecubital"
+      ],
+      [
+       "Toes",
+       "Digital"
+      ],
+      [
+       "Groin",
+       "Inguinal"
+      ],
+      [
+       "Forehead",
+       "Frontal"
+      ],
+      [
+       "Calf",
+       "Sural"
+      ],
+      [
+       "Sole of foot",
+       "Plantar"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Region ↔ location",
+     "pairs": [
+      [
+       "Acromial",
+       "Point of shoulder"
+      ],
+      [
+       "Axillary",
+       "Armpit"
+      ],
+      [
+       "Popliteal",
+       "Posterior knee area"
+      ],
+      [
+       "Crural",
+       "Anterior leg; the shin"
+      ],
+      [
+       "Scapular",
+       "Shoulder blade region"
+      ],
+      [
+       "Carpal",
+       "Wrist"
+      ],
+      [
+       "Tarsal",
+       "Ankle region"
+      ]
+     ]
+    },
+    {
+     "t": "open",
+     "q": "The axillary and the acromial areas are both in the general area of the shoulder. To what specific body area does each of these terms apply?",
+     "a": "The axillary region is the armpit. The acromial region is the point of the shoulder.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Use anatomical language to describe the location of a cut to the back of your left forearm.",
+     "a": "Left posterior antebrachial region.",
+     "src": "book"
+    },
+    {
+     "t": "mcq",
+     "q": "Which term means the area of the back between the ribs and hips (the loin)?",
+     "opts": [
+      "Lumbar",
+      "Sacral",
+      "Vertebral",
+      "Occipital"
+     ],
+     "c": 0,
+     "tip": "Lumbar."
+    }
+   ]
+  },
+  {
+   "id": "c1_l10",
+   "title": "Body Planes and Sections",
+   "icon": "✂️",
+   "sub": "p. 41",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Body Planes and Sections",
+     "blocks": [
+      {
+       "h": "Body planes and sections"
+      },
+      {
+       "p": "When preparing to look at the internal structures of the body, medical students make a section, or cut. When the section is made through the body wall or through an organ, it is made along an imaginary line called a plane. Because the body is three-dimensional, we can refer to three types of planes or sections that lie at right angles to one another (Figure 1.5). A sagittal (saj′i-tal) section is a cut along the lengthwise, or longitudinal, plane of the body, dividing the body into right and left parts. If the cut is down the median plane of the body and the right and left parts are equal in size, it is called a median (midsagittal) section. All other sagittal sections are parasagittal sections (para = near). A frontal section is a cut along a lengthwise plane that divides the body (or an organ) into anterior and posterior parts. It is also called a coronal (ko-ro9nal, “crown”) section. A transverse section is a cut along a horizontal plane, dividing the body or organ into superior and inferior parts. It is also called a cross section. Sectioning a body or one of its organs along different planes often results in very different views. For example, a transverse section of the body trunk at the level of the kidneys would show kidney structure in cross section very nicely; a frontal section of the body trunk would show a different view of kidney anatomy; and a midsagittal section would miss the kidneys completely. Information on body organ positioning can be gained by taking magnetic resonance imaging (MRI) scans along different body planes (see Figure 1.5). MRI scans are described further in “A Closer Look” (pp. 36–37)."
+      },
+      {
+       "cap": "Figure 1.5 The planes of the body—median, frontal, and transverse—with corresponding MRI scans. Note that the planes are shown on a body in the anatomical position. (a) Median (midsagittal); (b) Frontal (coronal) plane; (c) Transverse plane. Labeled in the scans: vertebral column, right lung, heart, left lung, liver, aorta, pancreas, spleen, rectum, intestines, stomach, subcutaneous fat layer, spinal cord."
+      },
+      {
+       "qa": [
+        "Which section type would separate the two eyes?",
+        "A midsagittal section would separate the two eyes."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Plane",
+       "fr": "Plan",
+       "km": "ប្លង់"
+      },
+      {
+       "en": "Section (cut)",
+       "fr": "Coupe",
+       "km": "ផ្នែកកាត់"
+      },
+      {
+       "en": "Sagittal section",
+       "fr": "Coupe sagittale",
+       "km": "ផ្នែកកាត់តាមបណ្តោយ (សាហ្ស៊ីតាល់)"
+      },
+      {
+       "en": "Median (midsagittal) section",
+       "fr": "Coupe sagittale médiane",
+       "km": "ផ្នែកកាត់ត្រង់កណ្តាល"
+      },
+      {
+       "en": "Parasagittal section",
+       "fr": "Coupe parasagittale",
+       "km": "ផ្នែកកាត់ក្បែរកណ្តាល"
+      },
+      {
+       "en": "Frontal (coronal) section",
+       "fr": "Coupe frontale (coronale)",
+       "km": "ផ្នែកកាត់ខាងមុខ-ក្រោយ (ខូរ៉ូណាល់)"
+      },
+      {
+       "en": "Transverse (cross) section",
+       "fr": "Coupe transversale (horizontale)",
+       "km": "ផ្នែកកាត់ផ្តេក"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which cut divides the body into right and left parts?",
+     "opts": [
+      "Sagittal",
+      "Frontal",
+      "Transverse",
+      "Dorsal"
+     ],
+     "c": 0,
+     "tip": "Sagittal section = right and left."
+    },
+    {
+     "t": "mcq",
+     "q": "Which cut divides the body into anterior and posterior parts?",
+     "opts": [
+      "Frontal (coronal)",
+      "Sagittal",
+      "Transverse",
+      "Parasagittal"
+     ],
+     "c": 0,
+     "tip": "Frontal = coronal section."
+    },
+    {
+     "t": "mcq",
+     "q": "Which cut divides the body into superior and inferior parts?",
+     "opts": [
+      "Transverse (cross)",
+      "Median",
+      "Frontal",
+      "Sagittal"
+     ],
+     "c": 0,
+     "tip": "Transverse = horizontal plane."
+    },
+    {
+     "t": "mcq",
+     "q": "A midsagittal section would ______ the kidneys.",
+     "opts": [
+      "miss completely",
+      "show both in cross section",
+      "show only the left",
+      "show only the right"
+     ],
+     "c": 0,
+     "tip": "A midsagittal section would miss the kidneys completely; a transverse section at their level shows them in cross section."
+    },
+    {
+     "t": "open",
+     "q": "If you were dissecting a cadaver and wanted to separate the thoracic cavity from the abdominal cavity, which type of section would you make?",
+     "a": "To separate the thoracic and abdominal cavities, you would make a transverse section (cross section).",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c1_l11",
+   "title": "Body Cavities",
+   "icon": "🫙",
+   "sub": "pp. 41–45",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Body Cavities",
+     "blocks": [
+      {
+       "h": "Body cavities"
+      },
+      {
+       "p": "Anatomy and physiology typically describe two sets of internal body cavities, called the dorsal and ventral body cavities, that provide different degrees of protection to the organs within them (Figure 1.6). Because these cavities differ in their mode of embryological development and in their lining membranes, many anatomy reference books do not identify the dorsal, or neural, body cavity as an internal body cavity. However, the idea of two major sets of internal body cavities is a useful learning concept, so we will continue to use it here."
+      },
+      {
+       "h": "Dorsal body cavity"
+      },
+      {
+       "p": "The dorsal body cavity has two subdivisions, which are continuous with each other. The cranial cavity is the space inside the bony skull. The brain is well protected because it occupies the cranial cavity. The spinal cavity extends from the cranial cavity to the end of the spinal cord. The spinal cord, which is a continuation of the brain, is protected by the bony vertebrae, which surround the spinal cavity and form the spine."
+      },
+      {
+       "h": "Ventral body cavity"
+      },
+      {
+       "p": "The ventral body cavity is much larger than the dorsal cavity. It contains all the structures within the chest and abdomen, that is, the visceral organs in those regions. Like the dorsal cavity, the ventral body cavity is subdivided. The superior thoracic cavity is separated from the rest of the ventral cavity by a dome-shaped muscle, the diaphragm (di′ahfram). The organs in the thoracic cavity (lungs, heart, and others) are protected by the rib cage. A central region called the mediastinum (me″de-as-ti′num) separates the lungs into right and left cavities in the thoracic cavity. The mediastinum itself houses the heart, trachea, and several other visceral organs. The cavity inferior to the diaphragm is the abdominopelvic (ab-dom″i-no-pel′vik) cavity. Some prefer to subdivide it into a superior abdominal cavity containing the stomach, liver, intestines, and other organs, and an inferior pelvic cavity containing the reproductive organs, bladder, and rectum. However, there is no actual physical structure dividing the abdominopelvic cavity. The pelvic cavity is not immediately inferior to the abdominal cavity, but rather tips away from the abdominal cavity in the posterior direction (see Figure 1.6). When the body is subjected to physical trauma (as often happens in an automobile accident, for example), the most vulnerable abdominopelvic organs are those within the abdominal cavity. The reason is that the abdominal cavity walls are formed only of trunk muscles and are not reinforced by bone. The pelvic organs receive some protection from the bony pelvis in which they reside. Because the abdominopelvic cavity is quite large and contains many organs, it helps to divide it up into smaller areas for study. A scheme commonly used by medical personnel divides the abdominopelvic cavity into four more or less equal regions called quadrants. The quadrants are named according to their relative locations with respect to anatomical position—that is, right upper quadrant (RUQ), right lower quadrant (RLQ), left upper quadrant (LUQ), and left lower quadrant (LLQ) (Figure 1.7)."
+      },
+      {
+       "cap": "Figure 1.6 Body cavities. Notice the angular relationship between the abdominal and pelvic cavities. Labeled: cranial cavity, spinal cavity (dorsal body cavity); thoracic cavity, diaphragm, abdominal cavity, pelvic cavity (together the abdominopelvic cavity; ventral body cavity)."
+      },
+      {
+       "p": "Another system, used mainly by anatomists, divides the abdominopelvic cavity into nine separate regions by four planes (Figure 1.8a). As you locate these regions, notice the organs they contain (Figure 1.8b)."
+      },
+      {
+       "li": [
+        "The umbilical region is the centermost region, deep to and surrounding the umbilicus (navel).",
+        "The epigastric (ep″i-gas′trik) region is located superior to the umbilical region (epi = upon, above; gastric = stomach).",
+        "The hypogastric (pubic) region is inferior to the umbilical region (hypo = below).",
+        "The right iliac (inguinal) region and left iliac (inguinal) region are lateral to the hypogastric region (iliac = superior part of the hip bone).",
+        "The right lumbar region and left lumbar region lie lateral to the umbilical region ( lumbus = loins) and spinal column between the bottom ribs and the hip bones; see Figure 1.4b).",
+        "The right hypochondriac (hi″po-kon′dre-ak) region and left hypochondriac region flank the epigastric region and contain the lower ribs (chondro = cartilage)."
+       ]
+      },
+      {
+       "h": "Other body cavities"
+      },
+      {
+       "p": "In addition to the large closed body cavities, there are several smaller body cavities. Most are in the head and open to the body exterior."
+      },
+      {
+       "li": [
+        "Oral cavity and digestive cavity. The oral cavity, or the mouth, contains the teeth and tongue. This cavity is part of and continuous with the digestive organs, which open to the exterior at the anus.",
+        "Nasal cavity. Located within and posterior to the nose, the nasal cavity is part of the respiratory system.",
+        "Orbital cavities. The orbital cavities (orbits) in the skull house the eyes and present them in an anterior position.",
+        "Middle ear cavities. The middle ear cavities carved into the skull lie just medial to the eardrums. These cavities contain tiny bones that transmit sound vibrations to the hearing receptors in the inner ears."
+       ]
+      },
+      {
+       "cap": "Figure 1.7 The four abdominopelvic quadrants. In this scheme used by medical personnel, the abdominopelvic cavity is divided into four quadrants by two planes: right upper quadrant (RUQ), right lower quadrant (RLQ), left upper quadrant (LUQ), left lower quadrant (LLQ). Figure 1.8 The nine abdominopelvic regions. The abdominopelvic cavity is divided into nine regions by four planes in this scheme used mostly by anatomists. In (a), the superior transverse plane is just superior to the ribs; the inferior transverse plane is just superior to the hip bones; and the parasagittal planes lie just medial to the nipples. (b) Anterior view of the nine regions showing the superficial organs: liver, large intestine, small intestine, appendix, diaphragm, stomach, large intestine, urinary bladder."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Dorsal body cavity",
+       "fr": "Cavité dorsale",
+       "km": "ប្រហោងខាងក្រោយ"
+      },
+      {
+       "en": "Cranial cavity",
+       "fr": "Cavité crânienne",
+       "km": "ប្រហោងលលាដ៍ក្បាល"
+      },
+      {
+       "en": "Spinal cavity",
+       "fr": "Canal rachidien (cavité vertébrale)",
+       "km": "ប្រហោងឆ្អឹងខ្នង"
+      },
+      {
+       "en": "Vertebrae",
+       "fr": "Vertèbres",
+       "km": "ឆ្អឹងកង"
+      },
+      {
+       "en": "Ventral body cavity",
+       "fr": "Cavité ventrale",
+       "km": "ប្រហោងខាងមុខ"
+      },
+      {
+       "en": "Visceral organs (viscera)",
+       "fr": "Organes viscéraux (viscères)",
+       "km": "សរីរាង្គខាងក្នុង"
+      },
+      {
+       "en": "Thoracic cavity",
+       "fr": "Cavité thoracique",
+       "km": "ប្រហោងទ្រូង"
+      },
+      {
+       "en": "Rib cage",
+       "fr": "Cage thoracique",
+       "km": "ទ្រូងឆ្អឹងជំនី"
+      },
+      {
+       "en": "Diaphragm",
+       "fr": "Diaphragme",
+       "km": "ដាយហ្វ្រាម (សាច់ដុំបែងចែកទ្រូង-ពោះ)"
+      },
+      {
+       "en": "Mediastinum",
+       "fr": "Médiastin",
+       "km": "មេឌីអាស្ទីនុម (ចន្លោះកណ្តាលទ្រូង)"
+      },
+      {
+       "en": "Abdominopelvic cavity",
+       "fr": "Cavité abdomino-pelvienne",
+       "km": "ប្រហោងពោះ-អាងត្រគាក"
+      },
+      {
+       "en": "Abdominal cavity",
+       "fr": "Cavité abdominale",
+       "km": "ប្រហោងពោះ"
+      },
+      {
+       "en": "Pelvic cavity",
+       "fr": "Cavité pelvienne",
+       "km": "ប្រហោងអាងត្រគាក"
+      },
+      {
+       "en": "Quadrant",
+       "fr": "Quadrant",
+       "km": "ត្រីមាស (ផ្នែកមួយក្នុងបួន)"
+      },
+      {
+       "en": "Right upper quadrant (RUQ)",
+       "fr": "Quadrant supérieur droit",
+       "km": "ត្រីមាសលើខាងស្តាំ"
+      },
+      {
+       "en": "Right lower quadrant (RLQ)",
+       "fr": "Quadrant inférieur droit",
+       "km": "ត្រីមាសក្រោមខាងស្តាំ"
+      },
+      {
+       "en": "Left upper quadrant (LUQ)",
+       "fr": "Quadrant supérieur gauche",
+       "km": "ត្រីមាសលើខាងឆ្វេង"
+      },
+      {
+       "en": "Left lower quadrant (LLQ)",
+       "fr": "Quadrant inférieur gauche",
+       "km": "ត្រីមាសក្រោមខាងឆ្វេង"
+      },
+      {
+       "en": "Umbilical region",
+       "fr": "Région ombilicale",
+       "km": "តំបន់ផ្ចិត"
+      },
+      {
+       "en": "Epigastric region",
+       "fr": "Région épigastrique",
+       "km": "តំបន់លើក្រពះ"
+      },
+      {
+       "en": "Hypogastric (pubic) region",
+       "fr": "Région hypogastrique (pubienne)",
+       "km": "តំបន់ក្រោមផ្ចិត"
+      },
+      {
+       "en": "Iliac (inguinal) region",
+       "fr": "Région iliaque (fosse iliaque)",
+       "km": "តំបន់ត្រគាកខាងក្នុង"
+      },
+      {
+       "en": "Lumbar region",
+       "fr": "Région lombaire (flanc)",
+       "km": "តំបន់ចង្កេះ"
+      },
+      {
+       "en": "Hypochondriac region",
+       "fr": "Région hypochondriaque (hypochondre)",
+       "km": "តំបន់ក្រោមឆ្អឹងជំនី"
+      },
+      {
+       "en": "Oral cavity",
+       "fr": "Cavité buccale",
+       "km": "ប្រហោងមាត់"
+      },
+      {
+       "en": "Nasal cavity",
+       "fr": "Cavité nasale",
+       "km": "ប្រហោងច្រមុះ"
+      },
+      {
+       "en": "Orbital cavities",
+       "fr": "Cavités orbitaires (orbites)",
+       "km": "ប្រហោងភ្នែក"
+      },
+      {
+       "en": "Middle ear cavities",
+       "fr": "Cavités de l’oreille moyenne",
+       "km": "ប្រហោងត្រចៀកកណ្តាល"
+      },
+      {
+       "en": "Appendix",
+       "fr": "Appendice",
+       "km": "ខ្នែងពោះវៀន"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The cavity that contains the brain is the…",
+     "opts": [
+      "cranial cavity",
+      "spinal cavity",
+      "thoracic cavity",
+      "pelvic cavity"
+     ],
+     "c": 0,
+     "tip": "The brain is protected in the cranial cavity."
+    },
+    {
+     "t": "mcq",
+     "q": "A dome-shaped muscle separates the thoracic cavity from the rest of the ventral cavity. It is the…",
+     "opts": [
+      "diaphragm",
+      "mediastinum",
+      "pelvis",
+      "septum"
+     ],
+     "c": 0,
+     "tip": "The diaphragm."
+    },
+    {
+     "t": "mcq",
+     "q": "A spinal tap would insert a needle into which cavity?",
+     "opts": [
+      "Dorsal",
+      "Ventral",
+      "Thoracic",
+      "Pelvic"
+     ],
+     "c": 0,
+     "tip": "The spinal cavity is part of the dorsal body cavity."
+    },
+    {
+     "t": "mcq",
+     "q": "Why are abdominal organs the most vulnerable to trauma?",
+     "opts": [
+      "Abdominal walls are formed only of trunk muscles, not reinforced by bone",
+      "They are in the dorsal cavity",
+      "They lie inside the rib cage",
+      "They are very small"
+     ],
+     "c": 0,
+     "tip": "The pelvic organs get some protection from the bony pelvis."
+    },
+    {
+     "t": "multi",
+     "q": "Which of the following are subdivisions (regions) of the abdominopelvic cavity?",
+     "opts": [
+      "Thoracic",
+      "Epigastric",
+      "Hypogastric",
+      "Right hypochondriac",
+      "Spinal"
+     ],
+     "cs": [
+      1,
+      2,
+      3
+     ],
+     "tip": "Epigastric, hypogastric and right hypochondriac regions."
+    },
+    {
+     "t": "mcq",
+     "q": "Which quadrant would an appendicitis pain typically fall in?",
+     "opts": [
+      "Right lower quadrant (RLQ)",
+      "Left upper quadrant (LUQ)",
+      "Left lower quadrant (LLQ)",
+      "Right upper quadrant (RUQ)"
+     ],
+     "c": 0,
+     "tip": "Joe’s severe pain in the lower right quadrant: he might have appendicitis."
+    },
+    {
+     "t": "open",
+     "q": "Which of the following organs are in the abdominopelvic cavity: spinal cord, small intestine, uterus, heart?",
+     "a": "Of these organs, the small intestine and uterus are in the abdominopelvic cavity.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Joe went to the emergency room, where he complained of severe pains in the lower right quadrant of his abdomen. What might be his problem?",
+     "a": "Joe might have appendicitis.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c1_l12",
+   "title": "Homeostasis",
+   "icon": "⚖️",
+   "sub": "pp. 44–46",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Homeostasis",
+     "blocks": [
+      {
+       "li": [
+        "Define homeostasis, and explain its importance.",
+        "Define negative feedback, and describe its role in maintaining homeostasis and normal body function."
+       ]
+      },
+      {
+       "p": "When you really think about the fact that your body contains trillions of cells in nearly constant activity, and that remarkably little usually goes wrong with it, you begin to appreciate what a marvelous organism your body really is. The word homeostasis (ho″meo-sta′sis) describes the body’s ability to maintain relatively stable internal conditions even though the outside world is continuously changing. Although the literal translation of homeostasis is “unchanging” (homeo = the same; stasis = standing still), the term does not really mean an unchanging state. Instead, it indicates a dynamic state of equilibrium, or a balance in which internal conditions change and vary but always within relatively narrow limits. In general, the body demonstrates homeostasis when its needs are being adequately met and it is functioning smoothly. Virtually every organ system plays a role in maintaining the constancy of the internal environment. Adequate blood levels of vital nutrients must be continuously present, and heart activity and blood pressure must be constantly monitored and adjusted so that the blood is propelled with adequate force to reach all body tissues. Additionally, wastes must not be allowed to accumulate, and body temperature must be precisely controlled. Communication within the body is essential for homeostasis and is accomplished chiefly by the nervous and endocrine systems, which use electrical signals delivered by nerves or bloodborne hormones, respectively, as information carriers. The details of how these two regulating systems operate are the subjects of later chapters, but we explain the basic characteristics of the neural and hormonal control systems that promote homeostasis here."
+      },
+      {
+       "h": "Components of homeostatic control systems"
+      },
+      {
+       "p": "Regardless of the factor or event being regulated (this is called the variable), all homeostatic control mechanisms have at least three components: a receptor, control center, and effector (Figure 1.9). The receptor is a type of sensor that monitors and responds to changes in the environment. It responds to such changes, called stimuli, by sending information (input) to the second component, the control center. Information flows from the receptor to the control center along the afferent pathway. (It may help to remember that information traveling along the afferent pathway approaches the control center.) The control center determines the level (set point) at which a variable is to be maintained. This component analyzes the information it receives and then determines the appropriate response or course of action. The third component, the effector, provides the means for the control center’s response (output) to the stimulus. Information flows from the control center to the effector along the efferent pathway. (Efferent information exits from the control center.) The results of the response then feed back to influence the stimulus (the original change), either by reducing the amount of change (negative feedback), so that the whole control mechanism is shut off; or by increasing the amount of change (positive feedback), so that the reaction continues at an even faster rate."
+      },
+      {
+       "h": "Feedback mechanisms"
+      },
+      {
+       "p": "Most homeostatic control mechanisms are negative feedback mechanisms, as indicated in Figure 1.9. In such systems, the net effect of the response to the stimulus is to either shut off the original stimulus or reduce its intensity. A good example of a nonbiological negative feedback system is a home heating system connected to a thermostat. In this situation, the thermostat contains both the receptor and the control center. If the thermostat is set at 20°C (68°F), the heating system (effector) will be triggered ON when the house temperature drops below that setting. As the furnace produces heat, the air is warmed. When the temperature reaches 20°C or slightly higher, the thermostat sends a signal to shut off the furnace. Your body “thermostat” operates in a similar way to regulate body temperature. Other negative feedback mechanisms regulate heart rate, blood pressure, breathing rate, the release of hormones, and blood levels of glucose (blood sugar), oxygen, carbon dioxide, and minerals. Positive feedback mechanisms are rare in the body because they tend to increase the original disturbance (stimulus) and to push the variable farther from its original value. Typically these mechanisms control infrequent events that occur explosively and do not require continuous adjustments. Blood clotting and the birth of a baby are the most familiar examples of positive feedback mechanisms."
+      },
+      {
+       "h": "Homeostatic Imbalance 1.1"
+      },
+      {
+       "p": "Homeostasis is so important that most disease can be regarded as being the result of its disturbance, a condition called homeostatic imbalance. As we age, our body organs become less efficient, and our internal conditions become less and less stable. These events place us at an increasing risk for illness and produce the changes we associate with aging. We provide examples of homeostatic imbalance throughout this text to enhance your understanding of normal physiological mechanisms."
+      },
+      {
+       "cap": "Figure 1.9 The elements of a homeostatic control system. Interaction between the receptor, control center, and effector is essential for normal operation of the system. 1 Stimulus produces change in variable (imbalance of the variable in homeostasis). 2 Receptor detects change. 3 Input: information is sent along afferent pathway to control center. 4 Output: information is sent along efferent pathway to effector. 5 Response of effector feeds back to reduce the effect of stimulus and returns variable to homeostatic level."
+      },
+      {
+       "qa": [
+        "If this control system were regulating room temperature, what apparatus would be the effector?",
+        "The heat-generating furnace or oil burner."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Homeostasis",
+       "fr": "Homéostasie",
+       "km": "ស្ថេរភាពខាងក្នុង (ហូមីអូស្តាស៊ីស)"
+      },
+      {
+       "en": "Dynamic equilibrium",
+       "fr": "Équilibre dynamique",
+       "km": "លំនឹងថាមវន្ត"
+      },
+      {
+       "en": "Variable",
+       "fr": "Variable",
+       "km": "អថេរ"
+      },
+      {
+       "en": "Receptor",
+       "fr": "Récepteur",
+       "km": "ឧបករណ៍ទទួល"
+      },
+      {
+       "en": "Stimulus",
+       "fr": "Stimulus",
+       "km": "កត្តាជំរុញ"
+      },
+      {
+       "en": "Afferent pathway",
+       "fr": "Voie afférente",
+       "km": "ផ្លូវចូល (ទៅកាន់មជ្ឈមណ្ឌល)"
+      },
+      {
+       "en": "Control center",
+       "fr": "Centre de contrôle (intégrateur)",
+       "km": "មជ្ឈមណ្ឌលគ្រប់គ្រង"
+      },
+      {
+       "en": "Set point",
+       "fr": "Point de consigne",
+       "km": "តម្លៃគោលដៅ"
+      },
+      {
+       "en": "Efferent pathway",
+       "fr": "Voie efférente",
+       "km": "ផ្លូវចេញ (ពីមជ្ឈមណ្ឌល)"
+      },
+      {
+       "en": "Effector",
+       "fr": "Effecteur",
+       "km": "ឧបករណ៍ឆ្លើយតប"
+      },
+      {
+       "en": "Negative feedback",
+       "fr": "Rétroaction négative (feedback négatif)",
+       "km": "មតិត្រឡប់អវិជ្ជមាន"
+      },
+      {
+       "en": "Positive feedback",
+       "fr": "Rétroaction positive (feedback positif)",
+       "km": "មតិត្រឡប់វិជ្ជមាន"
+      },
+      {
+       "en": "Blood clotting",
+       "fr": "Coagulation du sang",
+       "km": "ការកកឈាម"
+      },
+      {
+       "en": "Childbirth",
+       "fr": "Accouchement",
+       "km": "ការសម្រាលកូន"
+      },
+      {
+       "en": "Homeostatic imbalance",
+       "fr": "Déséquilibre homéostatique",
+       "km": "ភាពមិនស្ថិរភាពនៃស្ថេរភាព"
+      },
+      {
+       "en": "Blood glucose",
+       "fr": "Glycémie",
+       "km": "ជាតិស្ករក្នុងឈាម"
+      },
+      {
+       "en": "Blood pressure",
+       "fr": "Pression artérielle",
+       "km": "សម្ពាធឈាម"
+      },
+      {
+       "en": "Heart rate",
+       "fr": "Fréquence cardiaque",
+       "km": "ចង្វាក់បេះដូង"
+      },
+      {
+       "en": "Body temperature",
+       "fr": "Température corporelle",
+       "km": "សីតុណ្ហភាពរាងកាយ"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Put the steps of a negative feedback loop in order",
+     "items": [
+      "Stimulus changes the variable",
+      "Receptor detects the change",
+      "Input via afferent pathway to control center",
+      "Output via efferent pathway to effector",
+      "Effector’s response reduces the stimulus"
+     ],
+     "tip": "Stimulus → receptor → afferent → control center → efferent → effector → response."
+    },
+    {
+     "t": "mcq",
+     "q": "In a home heating system with a thermostat, what is the effector?",
+     "opts": [
+      "The furnace",
+      "The thermostat",
+      "The house",
+      "The air"
+     ],
+     "c": 0,
+     "tip": "The thermostat contains the receptor and control center; the furnace is the effector."
+    },
+    {
+     "t": "mcq",
+     "q": "Information flowing from the receptor to the control center travels along the…",
+     "opts": [
+      "afferent pathway",
+      "efferent pathway",
+      "effector pathway",
+      "set point"
+     ],
+     "c": 0,
+     "tip": "Afferent = approaches the control center; efferent = exits."
+    },
+    {
+     "t": "mcq",
+     "q": "Which is an example of positive feedback?",
+     "opts": [
+      "Blood clotting and birth of a baby",
+      "Body temperature regulation",
+      "Heart rate regulation",
+      "Blood pressure regulation"
+     ],
+     "c": 0,
+     "tip": "Positive feedback is rare and controls infrequent, explosive events."
+    },
+    {
+     "t": "mcq",
+     "q": "Homeostasis means…",
+     "opts": [
+      "a dynamic equilibrium within narrow limits",
+      "completely unchanging conditions",
+      "only blood sugar control",
+      "only temperature control"
+     ],
+     "c": 0,
+     "tip": "Internal conditions vary but always within relatively narrow limits."
+    },
+    {
+     "t": "tf",
+     "q": "Most homeostatic control mechanisms are positive feedback mechanisms.",
+     "a": false,
+     "tip": "Most are negative feedback mechanisms."
+    },
+    {
+     "t": "open",
+     "q": "When we say that the body demonstrates homeostasis, do we mean that conditions in the body are unchanging? Explain your answer.",
+     "a": "No. We mean that they vary within a narrow and regulated range.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "When we begin to become dehydrated, we usually get thirsty, which causes us to drink liquids. Is the thirst sensation part of a negative or a positive feedback control system? Defend your choice.",
+     "a": "Thirst is part of a negative feedback system. Thirst prods us to drink fluids (the response), which in turn causes the thirst sensation to decrease and end. Were it a positive feedback mechanism, we would become even more thirsty (the stimulus for drinking would increase).",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c1_l13",
+   "title": "Chapter 1 Summary",
+   "icon": "📝",
+   "sub": "pp. 46–48",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Summary",
+     "blocks": [
+      {
+       "h": "An Overview of Anatomy and Physiology (pp. 27–28)"
+      },
+      {
+       "p": "1. Anatomy is the study of structure. Observation is used to see the sizes, shapes, and relationships of body parts."
+      },
+      {
+       "p": "2. Physiology is the study of how a structure (which may be a cell, an organ, or an organ system) functions or works."
+      },
+      {
+       "p": "3. Structure determines what functions can occur; therefore, if the structure changes, the function must also change."
+      },
+      {
+       "h": "Levels of structural Organization (pp. 28–33)"
+      },
+      {
+       "p": "1. There are six levels of structural organization. Atoms (at the chemical level) combine, forming the unit of life, the cell. Cells are grouped into tissues, which in turn are arranged in specific ways to form organs. An organ system is a group of organs that performs a specific function for the body (which no other organ system can do). Together, all of the organ systems form the organism, or living body."
+      },
+      {
+       "p": "2. Eleven organ systems make up the human body: the integumentary, skeletal, muscular, nervous, endocrine, cardiovascular, lymphatic, respiratory, digestive, urinary, and reproductive systems. (For a description of the organ systems naming the major organs and functions, see pp. 29–33)."
+      },
+      {
+       "h": "Maintaining Life (pp. 33–36)"
+      },
+      {
+       "p": "1. To sustain life, an organism must be able to maintain its boundaries, move, respond to stimuli, digest nutrients and excrete wastes, carry on metabolism, reproduce itself, and grow."
+      },
+      {
+       "p": "2. Survival needs include food, oxygen, water, appropriate temperature, and normal atmospheric pressure. Extremes of any of these factors can be harmful."
+      },
+      {
+       "h": "The Language of Anatomy (pp. 36–45)"
+      },
+      {
+       "p": "1. Anatomical terminology is relative and assumes that the body is in the anatomical position (standing erect, with palms facing forward)."
+      },
+      {
+       "p": "2. Directional terms"
+      },
+      {
+       "p": "a. Superior (cranial, cephalic): above something else, toward the head."
+      },
+      {
+       "p": "b. Inferior (caudal): below something else, toward the tail."
+      },
+      {
+       "p": "c. Anterior (ventral): toward the front of the body or structure."
+      },
+      {
+       "p": "d. Posterior (dorsal): toward the rear or back of the body or structure."
+      },
+      {
+       "p": "e. Medial: toward the midline of the body."
+      },
+      {
+       "p": "f. Lateral: away from the midline of the body."
+      },
+      {
+       "p": "g. Proximal: closer to the point of attachment."
+      },
+      {
+       "p": "h. Distal: farther from the point of attachment."
+      },
+      {
+       "p": "i. Superficial (external): at or close to the body surface."
+      },
+      {
+       "p": "j. Deep (internal): below or away from the body surface."
+      },
+      {
+       "p": "3. Regional terms. Visible landmarks on the body surface may be used to specifically refer to a body part or area. (See pp. 38–39 for terms referring to anterior and posterior surface anatomy.)"
+      },
+      {
+       "p": "4. Body planes and sections"
+      },
+      {
+       "p": "a. Sagittal section: separates the body longitudinally into right and left parts."
+      },
+      {
+       "p": "b. Frontal (coronal) section: separates the body on a longitudinal plane into anterior and posterior parts."
+      },
+      {
+       "p": "c. Transverse (cross) section: separates the body on a horizontal plane into superior and inferior parts."
+      },
+      {
+       "p": "5. Body cavities"
+      },
+      {
+       "p": "a. Dorsal: well protected by bone; has two subdivisions."
+      },
+      {
+       "p": "(1) Cranial: contains the brain."
+      },
+      {
+       "p": "(2) Spinal: contains the spinal cord."
+      },
+      {
+       "p": "b. Ventral: less protected than dorsal cavity; has two subdivisions."
+      },
+      {
+       "p": "(1) Thoracic: The superior cavity that extends inferiorly to the diaphragm; contains heart and lungs, which are protected by the rib cage."
+      },
+      {
+       "p": "(2) Abdominopelvic: The cavity inferior to the diaphragm that contains the digestive, urinary, and reproductive organs. The abdominal portion is vulnerable because it is protected only by the trunk muscles. The pelvic portion is somewhat protected by the bony pelvis. The abdominopelvic cavity is often divided into four quadrants or nine regions (see Figures 1.8 and 1.9)."
+      },
+      {
+       "p": "c. Smaller body cavities include the oral, nasal, orbital, and middle ear cavities. All are open to the outside of the body except the middle ear cavity."
+      },
+      {
+       "h": "Homeostasis (pp. 45–46)"
+      },
+      {
+       "p": "1. Body functions interact to maintain homeostasis, or a relatively stable internal environment within the body. Homeostasis is necessary for survival and good health; its loss results in illness."
+      },
+      {
+       "p": "2. All homeostatic control mechanisms have three components: (1) a receptor that responds to  environmental changes (stimuli) and (2) a control center that assesses those changes and produces a response by activating (3) the effector."
+      },
+      {
+       "p": "3. Most homeostatic control systems are negative feedback systems, which act to reduce or stop the initial stimulus. Some are positive feedback systems, which act to increase the initial stimulus, as in the case of blood clotting."
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Directional term ↔ meaning (summary)",
+     "pairs": [
+      [
+       "Superior",
+       "Above, toward the head"
+      ],
+      [
+       "Inferior",
+       "Below, toward the tail"
+      ],
+      [
+       "Anterior",
+       "Toward the front"
+      ],
+      [
+       "Posterior",
+       "Toward the back"
+      ],
+      [
+       "Medial",
+       "Toward the midline"
+      ],
+      [
+       "Lateral",
+       "Away from the midline"
+      ],
+      [
+       "Proximal",
+       "Closer to the point of attachment"
+      ],
+      [
+       "Distal",
+       "Farther from the point of attachment"
+      ],
+      [
+       "Superficial",
+       "At or close to the body surface"
+      ],
+      [
+       "Deep",
+       "Away from the body surface"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Cavity ↔ contents",
+     "pairs": [
+      [
+       "Cranial",
+       "Brain"
+      ],
+      [
+       "Spinal",
+       "Spinal cord"
+      ],
+      [
+       "Thoracic",
+       "Heart and lungs"
+      ],
+      [
+       "Abdominopelvic",
+       "Digestive, urinary and reproductive organs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1_l14",
+   "title": "Review Questions",
+   "icon": "✅",
+   "sub": "pp. 48–49",
+   "steps": [
+    {
+     "t": "mcq",
+     "q": "Q1. Consider the following levels: (1) chemical; (2) tissue; (3) organ; (4) cellular; (5) organismal; (6) systemic. Which of the following choices has the levels listed in order of increasing complexity?",
+     "opts": [
+      "1, 2, 3, 4, 5, 6",
+      "1, 4, 2, 5, 3, 6",
+      "3, 1, 2, 4, 6, 5",
+      "1, 4, 2, 3, 6, 5",
+      "4, 1, 3, 2, 6, 5"
+     ],
+     "c": 3,
+     "tip": "Chemical (1) → cellular (4) → tissue (2) → organ (3) → systemic (6) → organismal (5)."
+    },
+    {
+     "t": "multi",
+     "q": "Q2. Which of the following is (are) essential for the maintenance of life? (More than one choice may apply.)",
+     "opts": [
+      "Reproduction",
+      "Effectors",
+      "Growth",
+      "Irritability",
+      "Excretion"
+     ],
+     "cs": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "tip": "Reproduction, growth, irritability and excretion."
+    },
+    {
+     "t": "mcq",
+     "q": "Q3a. The heart is located ______ to the diaphragm.",
+     "opts": [
+      "superior",
+      "inferior",
+      "anterior",
+      "medial"
+     ],
+     "c": 0,
+     "tip": ""
+    },
+    {
+     "t": "mcq",
+     "q": "Q3b. The muscles are ______ to the bone.",
+     "opts": [
+      "superficial",
+      "deep",
+      "distal",
+      "medial"
+     ],
+     "c": 0,
+     "tip": ""
+    },
+    {
+     "t": "mcq",
+     "q": "Q3c. The shoulder is ______ to the elbow.",
+     "opts": [
+      "proximal",
+      "distal",
+      "lateral",
+      "posterior"
+     ],
+     "c": 0,
+     "tip": ""
+    },
+    {
+     "t": "mcq",
+     "q": "Q3d. In anatomical position, the thumb is ______ to the index finger.",
+     "opts": [
+      "lateral",
+      "medial",
+      "superior",
+      "deep"
+     ],
+     "c": 0,
+     "tip": ""
+    },
+    {
+     "t": "mcq",
+     "q": "Q3e. The vertebral region is ______ to the scapular region.",
+     "opts": [
+      "medial",
+      "lateral",
+      "superior",
+      "anterior"
+     ],
+     "c": 0,
+     "tip": ""
+    },
+    {
+     "t": "mcq",
+     "q": "Q3f. The gluteal region is located on the ______ surface of the body.",
+     "opts": [
+      "posterior",
+      "anterior",
+      "superior",
+      "distal"
+     ],
+     "c": 0,
+     "tip": ""
+    },
+    {
+     "t": "match",
+     "title": "Q4. Common name (column A) ↔ anatomical term (column B)",
+     "pairs": [
+      [
+       "1. Buttocks",
+       "e. Gluteal"
+      ],
+      [
+       "2. Back",
+       "c. Dorsal"
+      ],
+      [
+       "3. Heel",
+       "i. Calcaneal"
+      ],
+      [
+       "4. Front of elbow",
+       "f. Antecubital"
+      ],
+      [
+       "5. Toes",
+       "h. Digital"
+      ],
+      [
+       "6. Groin",
+       "a. Inguinal"
+      ],
+      [
+       "7. Forehead",
+       "b. Frontal"
+      ],
+      [
+       "8. Calf",
+       "d. Sural"
+      ],
+      [
+       "9. Sole of foot",
+       "g. Plantar"
+      ]
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Q5. Anatomical terms that apply to the backside of the body in the anatomical position include…",
+     "opts": [
+      "ventral and anterior",
+      "back and rear",
+      "posterior and dorsal",
+      "head and lateral"
+     ],
+     "c": 2,
+     "tip": "Posterior and dorsal."
+    },
+    {
+     "t": "mcq",
+     "q": "Q6. A neurosurgeon orders a spinal tap for a patient. Into what body cavity will the needle be inserted?",
+     "opts": [
+      "Ventral",
+      "Thoracic",
+      "Dorsal",
+      "Cranial",
+      "Pelvic"
+     ],
+     "c": 2,
+     "tip": "Dorsal."
+    },
+    {
+     "t": "multi",
+     "q": "Q7. Which of the following body regions are subdivisions of the abdominopelvic cavity?",
+     "opts": [
+      "Thoracic",
+      "Epigastric",
+      "Hypogastric",
+      "Right hypochondriac",
+      "Spinal"
+     ],
+     "cs": [
+      1,
+      2,
+      3
+     ],
+     "tip": "b, c, d."
+    },
+    {
+     "t": "multi",
+     "q": "Q8. Which of the following is (are) regulated by a negative feedback mechanism?",
+     "opts": [
+      "Blood pressure",
+      "Blood clotting",
+      "Levels of blood sugar",
+      "Release of hormones",
+      "Heart rate"
+     ],
+     "cs": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "tip": "a, c, d, e. Blood clotting is a positive feedback mechanism."
+    },
+    {
+     "t": "open",
+     "q": "Q9. Define anatomy and physiology.",
+     "a": "Anatomy is the study of the structure and shape of the body and its parts and their relationships to one another. Physiology is the study of how the body and its parts work or function.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Q10. List the 11 organ systems of the body, briefly describe the function of each, and then name two organs in each system.",
+     "a": "Integumentary: protects, makes vitamin D, helps regulate temperature (skin, hair). Skeletal: support, framework for movement, blood-cell formation, mineral storage (bones, joints). Muscular: movement, posture, heat (skeletal muscles). Nervous: fast-acting control (brain, spinal cord). Endocrine: hormones regulate growth, reproduction, nutrient use (pituitary, thyroid). Cardiovascular: transport of O₂, nutrients, wastes (heart, blood vessels). Lymphatic: returns leaked fluid, immunity (lymph nodes, spleen). Respiratory: supplies O₂, removes CO₂ (lungs, trachea). Digestive: breaks down food, absorbs nutrients (stomach, small intestine). Urinary: removes nitrogen-containing wastes, water/electrolyte/acid-base balance (kidneys, bladder). Reproductive: produces offspring (testes/ovaries, uterus).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q11. Many body structures are symmetrical. Are the kidneys symmetrical? What about the stomach?",
+     "a": "The kidneys are paired, one on each side of the body, so they are symmetrical; the stomach is a single organ located mainly on the left side, so it is not symmetrical.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q12. What regions of the body do the following body landmarks refer to—acromial, crural, inguinal, popliteal, and sural?",
+     "a": "Acromial: point of the shoulder. Crural: anterior leg (the shin). Inguinal: where the thigh meets the body trunk (the groin). Popliteal: posterior knee area. Sural: posterior surface of the leg (the calf).",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Q13. Which of the following organ systems—digestive, respiratory, reproductive, circulatory, urinary, or muscular—are found in both subdivisions of the ventral body cavity? Which are found in the thoracic cavity only? In the abdominopelvic cavity only?",
+     "a": "Thoracic cavity: respiratory (lungs) and the heart of the circulatory (cardiovascular) system. Abdominopelvic cavity: digestive, urinary and reproductive organs. Circulatory vessels pass through both subdivisions. (Skeletal muscles are not organs inside the cavities.)",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q14. Explain the meaning of homeostasis as applied to the living organism.",
+     "a": "Homeostasis is the body’s ability to maintain relatively stable internal conditions even though the outside world is continuously changing: a dynamic state of equilibrium within narrow limits.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Q15. What is the consequence of loss of homeostasis, or homeostatic imbalance?",
+     "a": "Most disease can be regarded as the result of disturbed homeostasis (homeostatic imbalance). With aging, organs become less efficient and internal conditions less stable, increasing the risk of illness.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c1_l15",
+   "title": "Critical Thinking & Clinical Application",
+   "icon": "🩺",
+   "sub": "p. 49",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Critical Thinking and Clinical Application Questions",
+     "blocks": [
+      {
+       "p": "Answer each case below, then reveal the sample answer. (Sample answers are AI-drafted from the chapter text; verify with your instructor.)"
+      }
+     ]
+    },
+    {
+     "t": "open",
+     "q": "Q16. A diagnostic radiographer told John that she was going to take an image of his calcaneal region. What part of his body was she referring to? Later, a nurse told him that she was going to give him an injection containing pain killers in his gluteal region. Did he take off his shirt or his pants to get the injection? When John next saw a physiotherapist, the therapist noticed John had tenderness and swelling in the tarsal region. What part of his body was tender and swollen?",
+     "a": "Calcaneal = heel of the foot. Gluteal = buttock, so he removed (or lowered) his pants. Tarsal = ankle region.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q17. Jennifer fell off her motorcycle and tore a nerve in her axillary region. She also tore ligaments in her cervical and scapular regions and broke the only bone of her right brachial region. Explain where each of her injuries is located.",
+     "a": "Axillary = armpit; cervical = neck region; scapular = shoulder blade region; brachial = arm (right arm, between shoulder and elbow).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q18. Students of an anatomy class are preparing to dissect a body to reach the heart. In which cavity is the heart located, and how can they gain access to it?",
+     "a": "The heart is in the thoracic cavity (in the mediastinum) of the ventral body cavity. Access requires going through the anterior chest wall protected by the rib cage.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q19. Parathyroid hormone (PTH) is secreted in response to a drop in the calcium level in the blood. The secretion of PTH is regulated by a negative feedback mechanism. What can you expect to happen to the calcium blood level as increased amounts of PTH are secreted, and why?",
+     "a": "Blood calcium rises back toward normal. In negative feedback, the response (higher calcium) reduces the original stimulus (low calcium), so PTH secretion then decreases.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q20. Mr. Harvey, a computer programmer, has been complaining about numbness and pain in his right hand. His physician diagnosed carpal tunnel syndrome and prescribed a splint. Where will Mr. Harvey apply the splint? Be sure to use correct anatomical terminology in your answer.",
+     "a": "On the right carpal region (wrist), proximal to the hand and distal to the antebrachial region (forearm).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q21. Dan “threw out his back” after lifting heavy furniture and complained of pain radiating down the back of his right leg. Use anatomical terminology to describe the body regions where the injury occurred and where Dan experienced pain. Which imaging technique would you prescribe to diagnose a spinal problem? Explain your choice.",
+     "a": "Injury: lumbar (and possibly sacral) region of the back. Pain: right posterior femoral (thigh) and sural (calf) regions, posterior to the knee (popliteal). MRI is a good choice: dense bone does not impair the view of soft tissues such as intervertebral discs.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q22. Tom likes to discuss medical matters with his doctor. Since Tom has fever quite often, he wants to know what might happen if a person’s body temperature deviates grossly from the normal. What would be the doctor’s response?",
+     "a": "If body temperature drops below 37°C (98.6°F), metabolic reactions become slower and slower and finally stop. If it is too high, chemical reactions proceed too rapidly and body proteins begin to break down. At either extreme, death occurs.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q23. How is the concept of homeostasis (or its loss) related to disease and aging? Provide examples to support your reasoning.",
+     "a": "Most disease results from disturbed homeostasis (homeostatic imbalance). With aging, body organs become less efficient and internal conditions less stable, raising the risk of illness. Examples are throughout the text (e.g., failure of temperature, blood pressure or blood sugar control).",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
