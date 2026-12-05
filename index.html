@@ -122,6 +122,7 @@ button:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
     <div class="banner">📘 <b>កម្រងមេរៀនសរីរវិទ្យា (Marieb · Essentials of Human Anatomy &amp; Physiology)</b><br>រៀនខ្លីៗបែបអន្តរកម្ម ជាមួយពាក្យបច្ចេកទេសវេជ្ជសាស្ត្រ English · Français · ខ្មែរ។ ដំណើរការរបស់អ្នកត្រូវបានរក្សាទុកក្នុងឧបករណ៍នេះ។</div>
     <div class="reminder"><label for="reminderTime">⏰ ម៉ោងរំលឹករៀន</label><input id="reminderTime" type="time" value="19:00" onchange="changeReminderTime()"><button class="pill" id="reminderBtn" type="button" onclick="toggleReminder()">បើកការរំលឹក</button><small id="reminderStatus" aria-live="polite"></small><small>ការរំលឹកដំណើរការពេលទំព័រនេះនៅបើក និងកម្មវិធីរុករកអនុញ្ញាតការជូនដំណឹង។</small></div>
     <div style="text-align:right"><a class="pill" href="https://t.me/MED230306" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none">Support Team🤙🏼</a> <button class="pill" onclick="practice()">🎯 ហាត់ឡើងវិញ</button> <button class="pill" onclick="openVocab()">📖 បណ្ណាល័យពាក្យ</button> <button class="pill" onclick="resetAll()">↺ ចាប់ផ្តើមថ្មី</button></div>
+    <div id="lessonStatus" class="banner hide" role="status"><span id="lessonStatusText"></span> <button class="pill" type="button" onclick="loadLessons()">↻ ព្យាយាមម្តងទៀត</button></div>
     <div id="goal" class="unit-progress"></div><div class="path" id="path"></div>
     <div class="continue-bar"><button id="continueBtn" onclick="continueLearning()">▶ បន្តរៀន<small id="continueLabel">មេរៀនបន្ទាប់របស់អ្នក</small></button></div>
   </section>
@@ -166,38 +167,66 @@ function refreshLessons(){
  lessonRefreshPending=true;
  requestAnimationFrame(()=>{lessonRefreshPending=false;if(!$('home').classList.contains('hide'))renderPath()});
 }
+let loadInProgress=false;
 async function loadLessons(){
+ if(loadInProgress)return;
+ loadInProgress=true;lessonsLoading=true;
+ $('lessonStatus').classList.add('hide');
  const base=LESSON_BASE||'lessons/';
- let cached={};
+ let cached={},errors=[];
  try{const c=JSON.parse(localStorage.getItem(LESSON_CACHE_KEY)||'null');if(c&&c.base===base&&c.chapters&&typeof c.chapters==='object')cached=c.chapters}catch(e){}
  Object.values(cached).forEach(addChapter);
  if(Object.keys(D).length&&!D[S.level])S.level=LV()[0][0];
  refreshLessons();
+ async function getJSON(url){
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
+  try{const r=await fetch(url,{cache:'no-cache',signal:controller.signal});if(!r.ok)throw new Error('HTTP '+r.status);return await r.json()}
+  finally{clearTimeout(timer)}
+ }
+ // Start the known first chapter while the manifest is loading.
+ const firstChapter=getJSON(base+'ch01_human_body.json').then(data=>({data}),error=>({error}));
  const requests=new Map();
  function fetchChapter(f){
   if(requests.has(f))return requests.get(f);
   const request=(async()=>{
    try{
-    const x=await fetch(base+f,{cache:'no-cache'});if(!x.ok)throw new Error(f);
-    const d=await x.json();if(addChapter(d)){cached[f]=d;refreshLessons()}
-   }catch(e){}
+    const result=f==='ch01_human_body.json'?await firstChapter:{data:await getJSON(base+f)};
+    if(result.error)throw result.error;
+    const d=result.data;
+    if(!addChapter(d))throw new Error('invalid chapter JSON');
+    cached[f]=d;
+    if(!D[S.level])S.level=LV()[0][0];
+    refreshLessons();
+   }catch(e){errors.push(f+': '+(e.name==='AbortError'?'timeout':e.message))}
   })();
   requests.set(f,request);
   return request;
  }
  Object.keys(cached).forEach(fetchChapter);
- try{
-  const r=await fetch(base+'manifest.json',{cache:'no-cache'});
-  if(!r.ok)throw new Error('manifest');
-  const m=await r.json();
-  if(!Array.isArray(m.chapters))throw new Error('manifest');
-  m.chapters.filter(f=>typeof f==='string').forEach(fetchChapter);
- }catch(e){}
+ const prefixes=LESSON_BASE?['','lessons/']:[''];
+ const result=await new Promise(resolve=>{
+  let remaining=prefixes.length;const manifestErrors=[];
+  prefixes.forEach(async p=>{
+   try{
+    const m=await getJSON(base+p+'manifest.json');
+    if(!Array.isArray(m.chapters)||!m.chapters.some(f=>typeof f==='string'&&f))throw new Error('invalid or empty chapters list');
+    resolve({manifest:m,prefix:p});
+   }catch(e){
+    manifestErrors.push(p+'manifest.json: '+(e.name==='AbortError'?'timeout':e.message));
+    if(--remaining===0)resolve({errors:manifestErrors});
+   }
+  });
+ });
+ if(result.manifest)result.manifest.chapters.filter(f=>typeof f==='string'&&f).forEach(f=>fetchChapter(result.prefix+f));
+ else errors.push(...result.errors);
  await Promise.all(requests.values());
  try{localStorage.setItem(LESSON_CACHE_KEY,JSON.stringify({base,chapters:cached}))}catch(e){}
- lessonsLoading=false;
- if(!Object.keys(D).length)toast('មិនអាចទាញមេរៀនបានទេ សូមពិនិត្យអ៊ីនធឺណិត!');
- else if(!D[S.level])S.level=LV()[0][0];
+ lessonsLoading=false;loadInProgress=false;
+ if(!D[S.level]&&Object.keys(D).length)S.level=LV()[0][0];
+ if(errors.length||!Object.keys(D).length){
+  $('lessonStatusText').textContent=(Object.keys(D).length?'កំពុងប្រើមេរៀនដែលបានរក្សាទុក។ មិនអាចធ្វើបច្ចុប្បន្នភាពទាំងអស់បានទេ។ ':'មិនអាចទាញមេរៀនបានទេ។ សូមពិនិត្យអ៊ីនធឺណិត និងការចូលប្រើ GitHub។ ')+(errors.length?'ព័ត៌មាន៖ '+errors.slice(0,3).join(' · '):'មិនមានទិន្នន័យមេរៀន។');
+  $('lessonStatus').classList.remove('hide');
+ }
  refreshLessons();
 }
 
