@@ -1,0 +1,4517 @@
+{
+ "chapter": {
+  "number": 2,
+  "title": "Basic Chemistry",
+  "km": "Basic Chemistry",
+  "objectives": [
+   "Differentiate matter from energy and list the four energy forms",
+   "Describe atoms, elements, isotopes, molecules and compounds",
+   "Explain ionic, covalent and hydrogen bonds and the three reaction patterns",
+   "Describe water, salts, acids, bases and pH",
+   "Describe carbohydrates, lipids, proteins, enzymes, nucleic acids and ATP"
+  ],
+  "source": "Marieb & Keller, Essentials of Human Anatomy & Physiology, 12th ed. (Global Edition), Chapter 2, pp. 50–87"
+ },
+ "lessons": [
+  {
+   "id": "c2_l1",
+   "title": "Concepts of Matter and Energy",
+   "icon": "⚡",
+   "sub": "pp. 50–52",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Chapter 2 preview: What, How & Why",
+     "blocks": [
+      {
+       "h": "What"
+      },
+      {
+       "p": "Chemistry is the basis for how the body transforms and uses energy and for how our cells use crucial molecules such as carbohydrates, lipids, proteins, and nucleic acids."
+      },
+      {
+       "h": "How"
+      },
+      {
+       "p": "Everything that happens in the body, from cells responding to their surroundings to breaking down the food we eat, requires the movement of chemicals such as ions, carbohydrates, and lipids as they participate in chemical reactions."
+      },
+      {
+       "h": "Why"
+      },
+      {
+       "p": "Chemistry helps us understand the interactions of different molecules and why some interactions store energy, such as in fat, and other interactions release energy, such as when enzymes break down our food."
+      }
+     ]
+    },
+    {
+     "t": "read",
+     "title": "Concepts of Matter and Energy",
+     "blocks": [
+      {
+       "p": "Many short courses in anatomy and physiology lack the time to consider chemistry as a topic. So why include it here? The answer is simple: Your entire body is made up of chemicals— thousands of them— continuously interacting with one another at an incredible pace. Chemical reactions underlie all body processes—movement, digestion, the pumping of your heart, and even your thoughts. In this chapter we present the basics of chemistry and biochemistry (the chemistry of living material), providing the background you will need to understand body functions."
+      },
+      {
+       "h": "Concepts of matter and energy"
+      },
+      {
+       "li": [
+        "Differentiate matter from energy.",
+        "List four major energy forms, and provide one example of how each is used in the body."
+       ]
+      },
+      {
+       "h": "Matter"
+      },
+      {
+       "p": "Matter is the “stuff” of the universe. With some exceptions, it can be seen, smelled, and felt. More precisely, matter is anything that occupies space and has mass. Weight is a measure of gravity pulling on mass. Chemistry studies the nature of matter—how its building blocks are put together and how they interact."
+      },
+      {
+       "p": "Matter exists in solid, liquid, and gaseous states, all of which are found in the human body. Solids, such as bones and teeth, have a definite shape and volume. Liquids have a definite volume, but they conform to the shape of their container. Examples of body liquids are blood plasma and the interstitial fluid that bathes all body cells. Gases have neither a definite shape nor a definite volume. The air we breathe is a mixture of gases."
+      },
+      {
+       "p": "Matter may be changed both physically and chemically. Physical changes do not alter the basic nature of a substance. Examples include changes in state, such as ice melting to water and food being cut into smaller pieces. Chemical changes do alter the composition of the substance—often substantially. Fermenting grapes to make wine and the digestion of food in the body are examples of chemical changes."
+      },
+      {
+       "h": "Energy"
+      },
+      {
+       "p": "In contrast to matter, energy has no mass and does not take up space. It can be measured only by its effects on matter. We commonly define energy as the ability to do work or to put matter into motion. When energy is actually doing work (moving objects), we refer to it as kinetic (kineh′tik) energy. Kinetic energy is displayed in the constant movement of the tiniest particles of matter (atoms) as well as in larger objects, such as a bouncing ball. When energy is inactive or stored (as in the batteries of an unused toy), we call it potential energy. All forms of energy exhibit both kinetic and potential work capacities."
+      },
+      {
+       "p": "All living things are built of matter, and to grow and function they require a continuous supply of energy. Thus, matter is the substance, and energy is the mover of the substance. Because this is so, let’s take a brief detour to introduce the forms of energy the body uses as it does its work."
+      },
+      {
+       "h": "Forms of energy"
+      },
+      {
+       "li": [
+        "Chemical energy is stored in the bonds of chemical substances. When the bonds are broken, the (potential) stored energy is unleashed and becomes kinetic energy (energy in action). For example, when gasoline molecules are broken apart in your automobile engine, the energy released powers your car. Similarly, the chemical energy harvested from the foods we eat fuels all body activities.",
+        "Electrical energy results from the movement of charged particles. In your house, electrical energy is the flow of subatomic particles called electrons along the wiring. In your body, an electrical current is generated when charged particles (called ions) move across cell membranes. The nervous system uses electrical currents called nerve impulses to transmit messages from one part of the body to another.",
+        "Mechanical energy is energy directly involved in moving matter. When you pedal a bicycle, your legs provide the mechanical energy that turns the wheels. We can take this example one step further back: As the muscles in your legs shorten (contract), they pull on your bones, causing your limbs to move (so that you can pedal the bike).",
+        "Radiant energy travels in waves; that is, it is the energy of the electromagnetic spectrum, which includes X rays, infrared radiation (heat energy), visible light, radio, and ultraviolet (UV) waves. Light energy, which stimulates the retinas of your eyes, is important in vision. UV waves cause sunburn, but they also stimulate our bodies to make vitamin D."
+       ]
+      },
+      {
+       "h": "Energy form conversions"
+      },
+      {
+       "p": "With a few exceptions, energy is easily converted from one form to another. For example, chemical energy (from gasoline) that powers the motor of a speedboat is converted into the mechanical energy of the whirling propeller that allows the boat to skim across the water. In the body, chemical energy from food is trapped in the bonds of a high-energy chemical called ATP (adenosine triphosphate), and ATP’s energy may ultimately be transformed into the electrical energy of a nerve impulse or the mechanical energy of contracting muscles. Energy conversions are not very efficient, and some of the initial energy supply is always “lost” to the environment as heat (thermal energy). It is not really lost, because energy cannot be created or destroyed, but the part given off as heat is unusable. You can easily demonstrate this principle by putting your finger close to a lightbulb that has been lit for an hour or so. Notice that some of the electrical energy reaching the bulb is producing heat instead of light. Likewise, all energy conversions in the body liberate heat. This heat makes us warm-blooded animals and contributes to our relatively high body temperature, which has an important influence on body function. For example, when matter is heated, its particles begin to move more quickly; that is, their kinetic energy (energy of motion) increases. This is important to the chemical reactions that occur in the body because, up to a point, the higher the temperature, the faster those reactions occur."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Matter",
+       "fr": "Matière",
+       "km": "រូបធាតុ"
+      },
+      {
+       "en": "Mass",
+       "fr": "Masse",
+       "km": "ម៉ាស"
+      },
+      {
+       "en": "Weight",
+       "fr": "Poids",
+       "km": "ទម្ងន់"
+      },
+      {
+       "en": "Solid",
+       "fr": "Solide",
+       "km": "រឹង"
+      },
+      {
+       "en": "Liquid",
+       "fr": "Liquide",
+       "km": "រាវ"
+      },
+      {
+       "en": "Gas",
+       "fr": "Gaz",
+       "km": "ឧស្ម័ន"
+      },
+      {
+       "en": "Physical change",
+       "fr": "Changement physique",
+       "km": "ការប្រែប្រួលរូបវន្ត"
+      },
+      {
+       "en": "Chemical change",
+       "fr": "Changement chimique",
+       "km": "ការប្រែប្រួលគីមី"
+      },
+      {
+       "en": "Energy",
+       "fr": "Énergie",
+       "km": "ថាមពល"
+      },
+      {
+       "en": "Kinetic energy",
+       "fr": "Énergie cinétique",
+       "km": "ថាមពលចលនា"
+      },
+      {
+       "en": "Potential energy",
+       "fr": "Énergie potentielle",
+       "km": "ថាមពលសក្តានុពល"
+      },
+      {
+       "en": "Chemical energy",
+       "fr": "Énergie chimique",
+       "km": "ថាមពលគីមី"
+      },
+      {
+       "en": "Electrical energy",
+       "fr": "Énergie électrique",
+       "km": "ថាមពលអគ្គិសនី"
+      },
+      {
+       "en": "Mechanical energy",
+       "fr": "Énergie mécanique",
+       "km": "ថាមពលមេកានិច"
+      },
+      {
+       "en": "Radiant energy",
+       "fr": "Énergie rayonnante",
+       "km": "ថាមពលវិទ្យុសកម្ម"
+      },
+      {
+       "en": "Electromagnetic spectrum",
+       "fr": "Spectre électromagnétique",
+       "km": "វិសាលគមអេឡិចត្រូម៉ាញេទិច"
+      },
+      {
+       "en": "Ultraviolet (UV) waves",
+       "fr": "Rayons ultraviolets (UV)",
+       "km": "រលកអ៊ុលត្រាវីយូឡេ"
+      },
+      {
+       "en": "Thermal energy (heat)",
+       "fr": "Énergie thermique (chaleur)",
+       "km": "ថាមពលកម្ដៅ"
+      },
+      {
+       "en": "Nerve impulse",
+       "fr": "Influx nerveux",
+       "km": "សញ្ញាប្រសាទ"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Matter is anything that…",
+     "opts": [
+      "occupies space and has mass",
+      "has no mass",
+      "moves only",
+      "is always a gas"
+     ],
+     "c": 0,
+     "tip": "Matter occupies space and has mass; energy has neither."
+    },
+    {
+     "t": "mcq",
+     "q": "Energy in action is called…",
+     "opts": [
+      "kinetic energy",
+      "potential energy",
+      "weight",
+      "mass"
+     ],
+     "c": 0,
+     "tip": "Kinetic = active; potential = inactive or stored."
+    },
+    {
+     "t": "mcq",
+     "q": "Which form of energy is carried by nerve impulses?",
+     "opts": [
+      "Electrical",
+      "Mechanical",
+      "Radiant",
+      "Thermal"
+     ],
+     "c": 0,
+     "tip": "The nervous system uses electrical currents called nerve impulses."
+    },
+    {
+     "t": "mcq",
+     "q": "Which form of energy do UV waves illustrate?",
+     "opts": [
+      "Radiant",
+      "Chemical",
+      "Mechanical",
+      "Electrical"
+     ],
+     "c": 0,
+     "tip": "UV waves are part of the electromagnetic spectrum; they stimulate vitamin D production but also cause sunburn."
+    },
+    {
+     "t": "tf",
+     "q": "Energy can be created or destroyed, so energy “lost” as heat disappears.",
+     "a": false,
+     "tip": "Energy cannot be created or destroyed; heat given off is unusable, not gone."
+    },
+    {
+     "t": "open",
+     "q": "Matter and energy—how are they interrelated?",
+     "a": "Matter is the substance of living and nonliving objects. Energy is the mover of the substance—the ability to do work.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What form of energy is used to transmit messages from one part of the body to another? What form of energy fuels cellular processes?",
+     "a": "Electrical and chemical energy are both involved in transmitting messages in the body.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What type of energy is available when we are still? When we are exercising?",
+     "a": "Potential energy and kinetic energy, respectively.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What does it mean when we say that some energy is “lost” every time energy changes from one form to another in the body?",
+     "a": "Every time energy changes from one form to another, some heat is given off to the environment (is lost) and is unusable.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l2",
+   "title": "Elements and Atoms; Atomic Structure",
+   "icon": "⚛️",
+   "sub": "pp. 52–54",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Composition of Matter: Elements and Atoms",
+     "blocks": [
+      {
+       "h": "Composition of matter"
+      },
+      {
+       "li": [
+        "Define element, and list the four elements that form the bulk of body matter.",
+        "Explain how elements and atoms are related."
+       ]
+      },
+      {
+       "p": "All matter is composed of a limited number of substances called elements, unique substances that cannot be broken down into simpler substances by ordinary chemical methods. Examples of elements include many commonly known substances, such as oxygen, silver, gold, copper, and iron. So far, 118 elements have been identified with certainty. Ninety-two of these occur in nature; the rest are made artificially in accelerator devices. A complete listing of the elements appears in the periodic table, an odd-shaped checkerboard (see Appendix C) that appears in chemistry classrooms the world over. Four of these elements—carbon, oxygen, hydrogen, and nitrogen—make up about 96 percent of the weight of the human body. Besides these four elements, several others are present in small or trace amounts. The most abundant elements found in the body and their major roles are listed in table 2.1."
+      },
+      {
+       "p": "Each element is composed of very similar particles, or building blocks, called atoms. Because all elements are unique, the atoms of each element differ from those of all other elements. We designate each element by a oneor two-letter chemical shorthand called an atomic symbol. In most cases, the atomic symbol is simply the first or first two letters of the element’s name. For example, C stands for carbon, O for oxygen, and Ca for calcium. In a few cases, the atomic symbol is taken from the Latin name for the element. For instance, Na (from the Latin word natrium) indicates sodium, and K (from kalium) potassium."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 2.1 Common Elements Making up the Human Body",
+     "head": [
+      "Element",
+      "Symbol",
+      "% body mass",
+      "Role"
+     ],
+     "rows": [
+      [
+       "MAJOR (96.1%) · Oxygen",
+       "O",
+       "65.0",
+       "A major component of both organic and inorganic molecules; as a gas, essential to the oxidation of glucose and other food fuels, during which cellular energy (ATP) is produced."
+      ],
+      [
+       "Carbon",
+       "C",
+       "18.5",
+       "The primary element in all organic molecules, including carbohydrates, lipids, proteins, and nucleic acids."
+      ],
+      [
+       "Hydrogen",
+       "H",
+       "9.5",
+       "A component of most organic molecules; as an ion (a charged atom), it influences the pH of body fluids."
+      ],
+      [
+       "Nitrogen",
+       "N",
+       "3.2",
+       "A component of proteins and nucleic acids (genetic material)."
+      ],
+      [
+       "LESSER (3.9%) · Calcium",
+       "Ca",
+       "1.5",
+       "Found as a salt in bones and teeth; in ionic form, required for muscle contraction, neural transmission, and blood clotting."
+      ],
+      [
+       "Phosphorus",
+       "P",
+       "1.0",
+       "Present as a salt, in combination with calcium, in bones and teeth; also present in nucleic acids and many proteins; forms part of the high-energy compound ATP."
+      ],
+      [
+       "Potassium",
+       "K",
+       "0.4",
+       "In its ionic form, the major intracellular cation; necessary for the conduction of nerve impulses and for muscle contraction."
+      ],
+      [
+       "Sulfur",
+       "S",
+       "0.3",
+       "A component of proteins (particularly contractile proteins of muscle)."
+      ],
+      [
+       "Sodium",
+       "Na",
+       "0.2",
+       "As an ion, the major extracellular cation; important for water balance, conduction of nerve impulses, and muscle contraction."
+      ],
+      [
+       "Chlorine",
+       "Cl",
+       "0.2",
+       "In ionic (chloride) form, the most abundant extracellular anion."
+      ],
+      [
+       "Magnesium",
+       "Mg",
+       "0.1",
+       "Present in bone; also an important cofactor for enzyme activity in a number of metabolic reactions."
+      ],
+      [
+       "Iodine",
+       "I",
+       "0.1",
+       "Needed to make functional thyroid hormones."
+      ],
+      [
+       "Iron",
+       "Fe",
+       "0.1",
+       "A component of the functional hemoglobin molecule (which transports oxygen within red blood cells) and some enzymes."
+      ],
+      [
+       "TRACE (less than 0.01%)*",
+       "—",
+       "<0.01",
+       "Chromium (Cr), Cobalt (Co), Copper (Cu), Fluorine (F), Manganese (Mn), Molybdenum (Mo), Selenium (Se), Silicon (Si), Tin (Sn), Vanadium (V), Zinc (Zn)"
+      ]
+     ],
+     "note": "*Referred to as the trace elements because they are required in very small amounts; many are found as part of enzymes or are required for enzyme activation."
+    },
+    {
+     "t": "read",
+     "title": "Atomic Structure",
+     "blocks": [
+      {
+       "li": [
+        "List the subatomic particles, and describe their relative masses, charges, and positions in the atom."
+       ]
+      },
+      {
+       "h": "The basic atomic subparticles"
+      },
+      {
+       "p": "The word atom comes from the Greek word meaning “incapable of being divided,” and historically this idea of an atom was accepted as a scientific truth. According to this notion, you could theoretically divide a pure element, such as a block of gold, into smaller and smaller particles until you got down to the individual atoms, at which point you could subdivide no further. We now know that atoms, although indescribably small, are clusters of even smaller components called subatomic particles, which include protons, neutrons, and electrons. Even so, the old idea of atomic indivisibility is still very useful because an atom loses the unique properties of its element when it is split into its component particles. An atom’s subatomic particles differ in their mass, electrical charge, and position within the atom (table 2.2, p. 54). Protons (p∙) have a positive charge, whereas neutrons (n0) are uncharged, or neutral. Protons and neutrons are heavy particles and have approximately the same mass (1 atomic mass unit, or amu). The tiny electrons (e−) bear a negative charge equal in strength to the positive charge of the protons, but their mass is so small that it is usually designated as 0 amu. The electrical charge of a particle is a measure of its ability to attract or repel other charged particles. Particles with the same type of charge (+ to + or − to −) repel each other, but particles with opposite charges (+ to −) attract each other."
+      },
+      {
+       "p": "Neutral particles are neither attracted to nor repelled by charged particles. Because all atoms are electrically neutral, the number of protons an atom has must be balanced by its number of electrons (the + and − charges will then cancel the effect of each other). Thus, helium has two protons and two electrons, and iron has 26 protons and 26 electrons. For any atom, the number of protons and electrons is always equal. Atoms that have gained or lost electrons are called ions."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 2.2 Subatomic Particles",
+     "head": [
+      "Particle",
+      "Position in atom",
+      "Mass (amu)",
+      "Charge"
+     ],
+     "rows": [
+      [
+       "Proton (p+)",
+       "Nucleus",
+       "1",
+       "+"
+      ],
+      [
+       "Neutron (n0)",
+       "Nucleus",
+       "1",
+       "0"
+      ],
+      [
+       "Electron (e−)",
+       "Orbits around the nucleus",
+       "1/2000*",
+       "−"
+      ]
+     ],
+     "note": "*The mass of an electron is so small, that we will ignore it and assume a mass of 0 amu."
+    },
+    {
+     "t": "read",
+     "title": "Planetary and Orbital Models of an Atom",
+     "blocks": [
+      {
+       "h": "Planetary and orbital models of an atom"
+      },
+      {
+       "p": "The planetary model of an atom portrays the atom as a miniature solar system (Figure 2.1a) in which the protons and neutrons are clustered at the center of the atom in the atomic nucleus. Because the nucleus contains all the heavy particles, it is fantastically dense and positively charged. The tiny electrons orbit around the nucleus in fixed, generally circular orbits, like planets around the sun. But we can never determine the exact location of electrons at a particular time because they jump around following unknown paths. So, instead of speaking of specific orbits, chemists talk about orbitals— regions around the nucleus in which electrons are likely to be found. The orbital model depicts the general location of electrons outside the nucleus as a haze of negative charge referred to as the electron cloud (Figure 2.1b). Regions where electrons are most likely to be found are shown by denser shading rather than by orbit lines. Notice that in both models, the electrons have the run of nearly the entire volume of the atom. Electrons also determine an atom’s chemical behavior (that is, its ability to bond with other atoms). Though now considered outdated, the planetary model is simple and easy to understand and use. Most of the descriptions of atomic structure in this text use that model."
+      },
+      {
+       "p": "Hydrogen is the simplest atom, with just one proton and one electron. You can visualize the hydrogen atom by imagining it as a sphere with its diameter equal to the length of a football field. The nucleus could then be represented by a lead ball the size of a gumdrop in the exact center of the sphere and the lone electron pictured as a fly buzzing about unpredictably within the sphere. This mental picture should remind you that most of the volume of an atom is empty space, and most of the mass is in the central nucleus."
+      },
+      {
+       "cap": "Figure 2.1 The structure of an atom. The dense central nucleus contains the protons and neutrons. (a) In the planetary model of an atom, the electrons move around the nucleus in fixed orbits. (b) In the orbital model, electrons are shown as a cloud of negative charge. (Helium atom: 2 protons (p+), 2 neutrons (n0), 2 electrons (e−).)"
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Element",
+       "fr": "Élément",
+       "km": "ធាតុគីមី"
+      },
+      {
+       "en": "Atom",
+       "fr": "Atome",
+       "km": "អាតូម"
+      },
+      {
+       "en": "Atomic symbol",
+       "fr": "Symbole atomique",
+       "km": "និមិត្តសញ្ញាអាតូម"
+      },
+      {
+       "en": "Periodic table",
+       "fr": "Tableau périodique",
+       "km": "តារាងខួប"
+      },
+      {
+       "en": "Trace elements",
+       "fr": "Oligo-éléments",
+       "km": "ធាតុដាន"
+      },
+      {
+       "en": "Subatomic particles",
+       "fr": "Particules subatomiques",
+       "km": "ភាគល្អិតក្នុងអាតូម"
+      },
+      {
+       "en": "Proton",
+       "fr": "Proton",
+       "km": "ប្រូតុង"
+      },
+      {
+       "en": "Neutron",
+       "fr": "Neutron",
+       "km": "នឺត្រុង"
+      },
+      {
+       "en": "Electron",
+       "fr": "Électron",
+       "km": "អេឡិចត្រុង"
+      },
+      {
+       "en": "Nucleus",
+       "fr": "Noyau",
+       "km": "ស្នូល"
+      },
+      {
+       "en": "Atomic mass unit (amu)",
+       "fr": "Unité de masse atomique (uma)",
+       "km": "ឯកតាម៉ាសអាតូម"
+      },
+      {
+       "en": "Planetary model",
+       "fr": "Modèle planétaire",
+       "km": "គំរូភព"
+      },
+      {
+       "en": "Orbital model",
+       "fr": "Modèle orbital",
+       "km": "គំរូអូប៊ីថល"
+      },
+      {
+       "en": "Orbital",
+       "fr": "Orbitale",
+       "km": "អូប៊ីថល"
+      },
+      {
+       "en": "Electron cloud",
+       "fr": "Nuage électronique",
+       "km": "ពពកអេឡិចត្រុង"
+      },
+      {
+       "en": "Oxygen",
+       "fr": "Oxygène",
+       "km": "អុកស៊ីសែន"
+      },
+      {
+       "en": "Carbon",
+       "fr": "Carbone",
+       "km": "កាបូន"
+      },
+      {
+       "en": "Hydrogen",
+       "fr": "Hydrogène",
+       "km": "អ៊ីដ្រូសែន"
+      },
+      {
+       "en": "Nitrogen",
+       "fr": "Azote",
+       "km": "អាសូត"
+      },
+      {
+       "en": "Calcium",
+       "fr": "Calcium",
+       "km": "កាល់ស្យូម"
+      },
+      {
+       "en": "Phosphorus",
+       "fr": "Phosphore",
+       "km": "ផូស្វ័រ"
+      },
+      {
+       "en": "Potassium",
+       "fr": "Potassium",
+       "km": "ប៉ូតាស្យូម"
+      },
+      {
+       "en": "Sulfur",
+       "fr": "Soufre",
+       "km": "ស្ពាន់ធ័រ"
+      },
+      {
+       "en": "Sodium",
+       "fr": "Sodium",
+       "km": "សូដ្យូម"
+      },
+      {
+       "en": "Chlorine",
+       "fr": "Chlore",
+       "km": "ក្លរ"
+      },
+      {
+       "en": "Magnesium",
+       "fr": "Magnésium",
+       "km": "ម៉ាញេស្យូម"
+      },
+      {
+       "en": "Iodine",
+       "fr": "Iode",
+       "km": "អ៊ីយ៉ូត"
+      },
+      {
+       "en": "Iron",
+       "fr": "Fer",
+       "km": "ដែក"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which four elements make up about 96% of body weight?",
+     "opts": [
+      "C, O, H, N",
+      "Ca, P, K, Na",
+      "Fe, I, Mg, S",
+      "C, Ca, Cl, Na"
+     ],
+     "c": 0,
+     "tip": "Carbon, oxygen, hydrogen and nitrogen."
+    },
+    {
+     "t": "mcq",
+     "q": "Which element is needed to make functional thyroid hormones?",
+     "opts": [
+      "Iodine",
+      "Iron",
+      "Zinc",
+      "Sulfur"
+     ],
+     "c": 0,
+     "tip": "Iodine (I)."
+    },
+    {
+     "t": "mcq",
+     "q": "The atomic symbol Na (from natrium) stands for…",
+     "opts": [
+      "sodium",
+      "nitrogen",
+      "neon",
+      "nickel"
+     ],
+     "c": 0,
+     "tip": "Na = sodium; K (kalium) = potassium."
+    },
+    {
+     "t": "mcq",
+     "q": "Which subatomic particle is negatively charged?",
+     "opts": [
+      "Electron",
+      "Proton",
+      "Neutron",
+      "Nucleus"
+     ],
+     "c": 0,
+     "tip": "Electrons (e−) are negative; protons positive; neutrons neutral."
+    },
+    {
+     "t": "mcq",
+     "q": "In any atom, the number of protons always equals the number of…",
+     "opts": [
+      "electrons",
+      "neutrons",
+      "isotopes",
+      "orbitals"
+     ],
+     "c": 0,
+     "tip": "All atoms are electrically neutral."
+    },
+    {
+     "t": "tf",
+     "q": "Most of the volume of an atom is empty space and most of its mass is in the nucleus.",
+     "a": true,
+     "tip": "Hydrogen analogy: a football-field sphere with a gumdrop-sized nucleus."
+    },
+    {
+     "t": "open",
+     "q": "Which four elements make up the bulk of living matter?",
+     "a": "Carbon, oxygen, hydrogen, and nitrogen.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "How is an atom related to an element?",
+     "a": "An atom is the smallest particle of an element that still retains the element’s properties.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l3",
+   "title": "Identifying Elements: Isotopes & Radioisotopes",
+   "icon": "🧬",
+   "sub": "pp. 54–57",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Identifying Elements",
+     "blocks": [
+      {
+       "h": "Identifying elements"
+      },
+      {
+       "li": [
+        "Define radioisotope, and describe briefly how radioisotopes are used in diagnosing and treating disease."
+       ]
+      },
+      {
+       "p": "All protons are alike, regardless of the atom being considered. The same is true of all neutrons and all electrons. So what determines the unique properties of each element? The answer is that atoms of different elements are composed of different numbers of protons, neutrons, and electrons. The simplest and smallest atom, hydrogen, has one proton, one electron, and no neutrons (Figure 2.2). Next is the helium atom, with two protons, two neutrons, and two orbiting electrons. Lithium follows with three protons, four neutrons, and three electrons. If we continue this step-bystep listing of subatomic particles, we could describe all known atoms by adding one proton and one electron at each step. The number of neutrons is not as easy to pin down, but light atoms tend to have equal numbers of protons and neutrons, whereas in larger atoms neutrons outnumber protons. However, all we really need to know to identify a particular element is its atomic number, atomic mass number, and atomic weight. Taken together, these indicators provide a fairly complete picture of each element."
+      },
+      {
+       "h": "Atomic number"
+      },
+      {
+       "p": "Each element is given a number, called its atomic number, that is equal to the number of protons its atoms contain. Atoms of each element contain a different number of protons from the atoms of any other element; hence, its atomic number is unique. Because the number of protons is always equal to the number of electrons, the atomic number indirectly also tells us the number of electrons that atom contains."
+      },
+      {
+       "h": "Atomic mass number"
+      },
+      {
+       "p": "The atomic mass number (or just mass number) of any atom is the sum of the masses of all the protons and neutrons contained in its nucleus. (Remember, the mass of an electron is so small that we ignore it.) Because hydrogen has one proton and no neutrons in its nucleus, its atomic number and mass number are the same: 1. Helium, with two protons and two neutrons, has a mass number of 4. The mass number is written as a superscript to the left of the atomic symbol (see the examples in Figure 2.3 on p. 56)."
+      },
+      {
+       "h": "Atomic weight and isotopes"
+      },
+      {
+       "p": "At first glance, it seems that the atomic weight of an atom should be equal to its atomic mass. This would be so if there were only one type of atom representing each element. However, the atoms of almost all elements exhibit two or more structural variations; these varieties are called isotopes (i′ si-t ops). Isotopes have the same number of protons and electrons but vary in the number of neutrons they contain. Thus, the isotopes of an element have the same atomic number but different atomic masses. Because all of an element’s isotopes have the same number of electrons (and electrons determine bonding properties), their chemical properties are exactly the same. As a general rule, the atomic weight of any element is approximately equal to the mass number of its most abundant isotope. For example, as we said before, hydrogen has an atomic number of 1, but it also has isotopes with atomic masses of 1, 2 (called deuterium), and 3 (called tritium) (see Figure 2.3). Its atomic weight is 1.008, which reveals that its lightest isotope is present in much greater amounts in our world than its 2H or 3H forms. (The atomic numbers, mass numbers, and atomic weights for elements commonly found in the body are provided in table 2.3)."
+      },
+      {
+       "qa": [
+        "Which of these isotopes is the heaviest?",
+        "Tritium."
+       ]
+      },
+      {
+       "cap": "Figure 2.2 Atomic structure of the three smallest atoms. (a) Hydrogen (H): 1p+; 0n0; 1e−. (b) Helium (He): 2p+; 2n0; 2e−. (c) Lithium (Li): 3p+; 4n0; 3e−."
+      },
+      {
+       "cap": "Figure 2.3 Isotopes of hydrogen. Isotopes differ in their numbers of neutrons. Hydrogen (1H): 1p+; 0n0; 1e−. Deuterium (2H): 1p+; 1n0; 1e−. Tritium (3H): 1p+; 2n0; 1e−."
+      },
+      {
+       "p": "The heavier isotopes of certain atoms are unstable and tend to release energy in order to become more stable; such isotopes are called radioisotopes. Why this process occurs is very complex, but apparently the “glue” that holds the atomic nuclei together is weaker in the heavier isotopes. This process of spontaneous atomic decay, which is called radioactivity, can be compared to a tiny sustained explosion. All types of radioactive decay involve the ejection of particles (alpha or beta particles) or electromagnetic energy (gamma rays) from the atom’s nucleus and are damaging to living cells. Emission of alpha particles has the least penetrating power; gamma radiation has the most. Contrary to what some believe, ionizing radiation does not damage the atoms in its path directly. Instead, it sends electrons flying, like a bowling ball through pins, all along its path. It is these electrons that do the damage."
+      },
+      {
+       "p": "Radioisotopes are used in minute amounts to tag biological molecules so that they can be followed, or traced, through the body and are valuable tools for medical diagnosis and treatment. For example, PET scans, which use radioisotopes, are discussed in “A Closer Look” (pp. 36–37). A radioisotope of iodine can be used to scan the thyroid gland of a patient suspected of having a thyroid tumor. Additionally, radium, cobalt, and certain other radioisotopes are used to destroy localized cancers."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 2.3 Atomic Structures of the Most Abundant Elements in the Body",
+     "head": [
+      "Element (symbol)",
+      "Atomic number (# of p)",
+      "Mass number (# of p + n)",
+      "Atomic weight",
+      "Electrons in valence shell"
+     ],
+     "rows": [
+      [
+       "Calcium (Ca)",
+       "20",
+       "40",
+       "40.078",
+       "2"
+      ],
+      [
+       "Carbon (C)",
+       "6",
+       "12",
+       "12.011",
+       "4"
+      ],
+      [
+       "Chlorine (Cl)",
+       "17",
+       "35",
+       "35.453",
+       "7"
+      ],
+      [
+       "Hydrogen (H)",
+       "1",
+       "1",
+       "1.008",
+       "1"
+      ],
+      [
+       "Iodine (I)",
+       "53",
+       "127",
+       "126.905",
+       "7"
+      ],
+      [
+       "Iron (Fe)",
+       "26",
+       "56",
+       "55.847",
+       "2"
+      ],
+      [
+       "Magnesium (Mg)",
+       "12",
+       "24",
+       "24.305",
+       "2"
+      ],
+      [
+       "Nitrogen (N)",
+       "7",
+       "14",
+       "14.007",
+       "5"
+      ],
+      [
+       "Oxygen (O)",
+       "8",
+       "16",
+       "15.999",
+       "6"
+      ],
+      [
+       "Phosphorus (P)",
+       "15",
+       "31",
+       "30.974",
+       "5"
+      ],
+      [
+       "Sodium (Na)",
+       "11",
+       "23",
+       "22.989",
+       "1"
+      ],
+      [
+       "Sulfur (S)",
+       "16",
+       "32",
+       "32.064",
+       "6"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Atomic number",
+       "fr": "Numéro atomique (Z)",
+       "km": "លេខអាតូម"
+      },
+      {
+       "en": "Atomic mass number",
+       "fr": "Nombre de masse (A)",
+       "km": "លេខម៉ាស"
+      },
+      {
+       "en": "Atomic weight",
+       "fr": "Masse atomique",
+       "km": "ទម្ងន់អាតូម"
+      },
+      {
+       "en": "Isotope",
+       "fr": "Isotope",
+       "km": "អ៊ីសូតូប"
+      },
+      {
+       "en": "Deuterium",
+       "fr": "Deutérium",
+       "km": "ឌឺតេរ្យ៉ូម"
+      },
+      {
+       "en": "Tritium",
+       "fr": "Tritium",
+       "km": "ទ្រីទ្យ៉ូម"
+      },
+      {
+       "en": "Radioisotope",
+       "fr": "Radio-isotope",
+       "km": "រ៉ាឌីយ៉ូអ៊ីសូតូប"
+      },
+      {
+       "en": "Radioactivity",
+       "fr": "Radioactivité",
+       "km": "វិទ្យុសកម្ម"
+      },
+      {
+       "en": "Alpha particle",
+       "fr": "Particule alpha",
+       "km": "ភាគល្អិតអាល់ហ្វា"
+      },
+      {
+       "en": "Beta particle",
+       "fr": "Particule bêta",
+       "km": "ភាគល្អិតបេតា"
+      },
+      {
+       "en": "Gamma ray",
+       "fr": "Rayon gamma",
+       "km": "កាំរស្មីហ្គាម៉ា"
+      },
+      {
+       "en": "Ionizing radiation",
+       "fr": "Rayonnement ionisant",
+       "km": "វិទ្យុសកម្មអ៊ីយ៉ូដ"
+      },
+      {
+       "en": "Thyroid scan",
+       "fr": "Scintigraphie thyroïdienne",
+       "km": "ការស្កែនក្រពេញទីរ៉ូអ៊ីត"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The atomic number equals the number of…",
+     "opts": [
+      "protons",
+      "neutrons",
+      "protons + neutrons",
+      "isotopes"
+     ],
+     "c": 0,
+     "tip": "Atomic number = number of protons."
+    },
+    {
+     "t": "mcq",
+     "q": "An atom has 5 neutrons, 4 protons and 4 electrons. Its atomic mass number is…",
+     "opts": [
+      "9",
+      "4",
+      "5",
+      "13"
+     ],
+     "c": 0,
+     "tip": "Mass number = protons + neutrons = 4 + 5 = 9."
+    },
+    {
+     "t": "mcq",
+     "q": "Isotopes of an element differ in their number of…",
+     "opts": [
+      "neutrons",
+      "protons",
+      "electrons",
+      "valence electrons"
+     ],
+     "c": 0,
+     "tip": "Same atomic number, different atomic masses."
+    },
+    {
+     "t": "mcq",
+     "q": "Which radiation has the greatest penetrating power?",
+     "opts": [
+      "Gamma rays",
+      "Alpha particles",
+      "Beta particles",
+      "Visible light"
+     ],
+     "c": 0,
+     "tip": "Alpha has the least; gamma the most."
+    },
+    {
+     "t": "tf",
+     "q": "Isotopes of the same element have exactly the same chemical properties.",
+     "a": true,
+     "tip": "They have the same number of electrons, which determine bonding."
+    },
+    {
+     "t": "mcq",
+     "q": "Which isotope is most likely to be a radioisotope?",
+     "opts": [
+      "The heaviest",
+      "The lightest",
+      "The most abundant",
+      "None"
+     ],
+     "c": 0,
+     "tip": "Heavier isotopes tend to be unstable."
+    },
+    {
+     "t": "open",
+     "q": "An atom has five neutrons, four protons, and four electrons. What is its atomic number? What is its atomic mass number?",
+     "a": "The atom’s atomic number (#p) is 4; its atomic mass number (#n + p) is 9.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What name is given to an unstable atom that has either more or fewer neutrons than its typical number?",
+     "a": "Radioisotope.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l4",
+   "title": "Molecules and Compounds",
+   "icon": "🧪",
+   "sub": "pp. 57–58",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Molecules and Compounds",
+     "blocks": [
+      {
+       "h": "Molecules and compounds"
+      },
+      {
+       "li": [
+        "Define molecule, and explain how molecules are related to compounds."
+       ]
+      },
+      {
+       "p": "When two or more atoms combine chemically, molecules are formed. If two or more atoms of the same element bond, or become chemically linked together, a molecule of that element is produced. For example, when two hydrogen atoms bond, a molecule of hydrogen gas is formed: H (atom) + H (atom) → H2 (molecule)* In this example of a chemical reaction, the reactants (the atoms taking part in the reaction) are indicated by their atomic symbols, and the product (the molecule formed) is indicated by a molecular formula that shows its atomic makeup. The chemical reaction is shown as a chemical equation."
+      },
+      {
+       "p": "When two or more different atoms bind together to form a molecule, the molecule is more specifically referred to as a molecule of a compound."
+      },
+      {
+       "p": "For example, four hydrogen atoms and one carbon atom can interact chemically to form methane: 4H + C = CH4 (methane)"
+      },
+      {
+       "p": "Thus, a molecule of methane is a compound, but a molecule of hydrogen gas is not—it is instead called molecular hydrogen."
+      },
+      {
+       "p": "Compounds always have properties quite different from those of the atoms making them up, and it would be next to impossible to determine the atoms making up a compound without analyzing it chemically. Sodium chloride is an excellent example of the difference in properties between a compound and its constituent atoms (Figure 2.4). Sodium is a silvery white metal, and chlorine in its molecular state is a poisonous green gas used to make bleach. However, sodium chloride is table salt, a white crystalline solid that we sprinkle on our food. Notice that just as an atom is the smallest particle of an element that still retains that element’s properties, a molecule is the smallest particle of a compound that still retains the properties of that compound. If you break the bonds between the atoms of the compound, properties of the atoms, rather than those of the compound, will be exhibited."
+      },
+      {
+       "cap": "*Notice that when the number of atoms is written as a subscript, it indicates that the atoms are joined by a chemical bond. Thus, 2H represents two separate atoms, but H2 indicates that the two hydrogen atoms are bound together to form a molecule. The atomic symbol by itself represents one atom."
+      },
+      {
+       "cap": "Figure 2.4 Properties of a compound differ from those of its atoms. Sodium (silvery metal) + chlorine (poisonous gas) → sodium chloride (table salt)."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Molecule",
+       "fr": "Molécule",
+       "km": "ម៉ូលេគុល"
+      },
+      {
+       "en": "Compound",
+       "fr": "Composé",
+       "km": "សមាសធាតុ"
+      },
+      {
+       "en": "Molecular formula",
+       "fr": "Formule moléculaire",
+       "km": "រូបមន្តម៉ូលេគុល"
+      },
+      {
+       "en": "Chemical equation",
+       "fr": "Équation chimique",
+       "km": "សមីការគីមី"
+      },
+      {
+       "en": "Reactant",
+       "fr": "Réactif",
+       "km": "សារធាតុប្រតិកម្ម"
+      },
+      {
+       "en": "Product",
+       "fr": "Produit",
+       "km": "ផលិតផល"
+      },
+      {
+       "en": "Chemical bond",
+       "fr": "Liaison chimique",
+       "km": "ចំណងគីមី"
+      },
+      {
+       "en": "Methane",
+       "fr": "Méthane",
+       "km": "មេតាន"
+      },
+      {
+       "en": "Sodium chloride (table salt)",
+       "fr": "Chlorure de sodium (sel de table)",
+       "km": "សូដ្យូមក្លរួ (អំបិលម្ហូប)"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "When two or more atoms of the same element bond, the result is…",
+     "opts": [
+      "a molecule of that element",
+      "a compound",
+      "an ion",
+      "an isotope"
+     ],
+     "c": 0,
+     "tip": "E.g., H2 is molecular hydrogen, not a compound."
+    },
+    {
+     "t": "mcq",
+     "q": "Which is a compound?",
+     "opts": [
+      "CH4",
+      "H2",
+      "O2",
+      "N2"
+     ],
+     "c": 0,
+     "tip": "Methane contains different atoms (C and H)."
+    },
+    {
+     "t": "tf",
+     "q": "A compound has the same properties as the atoms that make it up.",
+     "a": false,
+     "tip": "Compounds have properties quite different from their atoms (e.g., NaCl)."
+    },
+    {
+     "t": "mcq",
+     "q": "In H2, the subscript 2 means…",
+     "opts": [
+      "two atoms bound together",
+      "two separate atoms",
+      "two ions",
+      "two isotopes"
+     ],
+     "c": 0,
+     "tip": "A subscript indicates atoms joined by a chemical bond."
+    },
+    {
+     "t": "open",
+     "q": "What is the meaning of the term molecule?",
+     "a": "A molecule is two or more atoms chemically bound together.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "How does a molecular substance differ from a molecule of a compound?",
+     "a": "A molecule of an element is a chemical combination of two or more atoms of the same kind. In a molecule of a compound, the atoms differ.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l5",
+   "title": "Chemical Bonds",
+   "icon": "🔗",
+   "sub": "pp. 58–62",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Chemical Bonds",
+     "blocks": [
+      {
+       "h": "Chemical bonds and chemical reactions"
+      },
+      {
+       "li": [
+        "Recognize that chemical reactions involve the interaction of electrons to make and break chemical bonds.",
+        "Differentiate between ionic, polar covalent, and nonpolar covalent bonds, and describe the importance of hydrogen bonds.",
+        "Contrast synthesis, decomposition, and exchange reactions."
+       ]
+      },
+      {
+       "p": "Chemical reactions occur whenever atoms combine with or dissociate from other atoms. When atoms unite chemically, chemical bonds are formed."
+      },
+      {
+       "h": "Bond formation"
+      },
+      {
+       "p": "A chemical bond is not an actual physical structure, like a pair of handcuffs linking two people together. Instead, it is an energy relationship that involves interactions between the electrons of the reacting atoms. Let’s consider the role electrons play in forming bonds."
+      },
+      {
+       "h": "Role of electrons"
+      },
+      {
+       "p": "The orbits, or generally fixed regions of space that electrons occupy around the nucleus (see Figure 2.2), are called electron shells, or energy levels. The maximum number of electron shells in any atom known so far is seven, and these are numbered 1 to 7 from the nucleus outward. The electrons closest to the nucleus are those most the nucleus strongly attracted to its positive charge, and those farther away are less securely held. As a result, the more distant electrons are likely to interact with other atoms. Put more simply, the electron shell furthest from the nucleus is also the first part of the atom any other atom will come into contact with prior to reacting or bonding. There is an upper limit to the number of electrons that each electron shell can hold. Shell 1, closest to the nucleus, is small and can accommodate only 2 electrons. Shell 2 holds a maximum of 8. Shell 3 can accommodate up to 18 electrons. Subsequent shells hold larger and larger numbers of electrons. In most (but not all) cases, the shells tend to be filled consecutively. The only electrons that are important to bonding behavior are those in the atom’s outermost shell. This shell is called the valence shell, and its valence electrons determine the chemical behavior of the atom. As a general rule, the electrons of inner shells do not take part in bonding. The key to chemical reactivity is referred to as the rule of eights: In the absence of a full valence shell, atoms interact in such a way that they will have eight electrons in their valence shell. The first electron shell represents an exception to this rule, because it is “full” when it has two electrons. When the valence shell of an atom contains eight electrons, the atom is completely stable and is chemically inactive (inert). When the valence shell contains fewer than eight electrons, an atom will tend to gain, lose, or share electrons with other atoms to reach a stable state. When any of these events occurs, chemical bonds are formed. (Examples of chemically inert and reactive elements are shown in Figure 2.5). As you might guess, atoms must approach each other very closely for their electrons to interact in a chemical bond—in fact, their outermost electron shells must overlap."
+      },
+      {
+       "h": "Types of chemical bonds"
+      },
+      {
+       "h": "Ionic bonds"
+      },
+      {
+       "p": "Ionic (i-on′ik) bonds form when electrons are completely transferred from one atom to another. Atoms are electrically neutral, but when they gain or lose electrons during bonding, their positive and negative charges are no longer balanced, and charged particles, called ions, result. When an atom gains an electron, it acquires a net negative charge because it now has more electrons than protons. Negatively charged ions are more specifically called anions, and they are indicated by a minus sign after the atomic symbol, such as Cl− for the chloride ion. When atoms lose an electron, they become positively charged ions, cations, because they now possess more protons than electrons. Cations are represented by their atomic symbol with a plus sign, such as H+ for the hydrogen ion (it may help you to remember that a cation is positively charged by thinking of its “t” as a plus [+] sign). Both anions and cations result when an ionic bond is formed. Because opposite charges attract, the newly created ions tend to stay close together. The formation of sodium chloride (NaCl), common table salt, provides a good example of ionic bonding. Sodium’s valence shell contains only one electron and so is incomplete (Figure 2.6, p. 60). However, if this single electron is “lost” to another atom, shell 2, which contains eight electrons, becomes the valence shell; thus sodium becomes a cation (Na+) and achieves stability. Chlorine needs only one electron to fill its valence shell, and it is much easier to gain one electron (forming Cl−) than it is to “give away” seven. Thus, the ideal situation is for sodium to donate its valence electron to chlorine, which is exactly what happens. Sodium chloride and most other compounds formed by ionic bonding fall into the general category of inorganic chemicals called salts."
+      },
+      {
+       "h": "Covalent bonds"
+      },
+      {
+       "p": "Electrons do not have to be completely lost or gained for atoms to become stable. Instead, they can be shared in such a way that each atom is able to fill its valence shell at least part of the time."
+      },
+      {
+       "p": "Molecules in which atoms share valence electrons are called covalent molecules, and their bonds are covalent bonds (co = with; valent = having power). For example, hydrogen, with its single electron, can become stable if it fills its valence shell (energy level 1) by sharing a pair of electrons—its own and one from another atom. A hydrogen atom can share an electron pair with another hydrogen atom to form a molecule of hydrogen gas (Figure 2.7a). The shared electron pair orbits the whole molecule and satisfies the stability needs of both hydrogen atoms. Likewise, two oxygen atoms, each with six valence electrons, can share two pairs of electrons (form double bonds) with each other (Figure 2.7b) to form a molecule of oxygen gas (O2). A hydrogen atom may also share its electron with an atom of a different element. Carbon has four valence electrons but needs eight to achieve stability. When methane gas (CH4) is formed, carbon shares four electrons with four hydrogen atoms (each bond includes one electron from each atom to form a pair of electrons; Figure 2.7c). Because the shared electrons orbit and “belong to” the whole molecule, each atom has a full valence shell enough of the time to satisfy its stability needs."
+      },
+      {
+       "p": "In the covalent molecules described thus far, electrons have been shared equally between the atoms of the molecule. Such molecules are called nonpolar covalent molecules. However, electrons are not in all cases shared equally. When covalent bonds are made, the molecule formed always has a definite three-dimensional shape. A molecule’s shape plays a major role in determining just what other molecules (or atoms) it can interact with; the shape may also result in unequal electron-pair sharing. The following two examples illustrate this principle."
+      },
+      {
+       "p": "Carbon dioxide (CO2) is formed when a carbon atom shares its four valence electrons with two oxygen atoms. Oxygen is a very “electron-hungry” atom, so it attracts the shared electrons much more strongly than does carbon. However, because the carbon dioxide molecule is linear (O=C=O), the electron-pulling power of one oxygen atom is offset by that of the other, like a tug-of-war at a standoff between equally strong teams (Figure 2.8a, p. 62). As a result, the electron pairs are shared equally and orbit the entire molecule, and carbon dioxide is a nonpolar molecule."
+      },
+      {
+       "p": "A water molecule (H2O) is formed when two hydrogen atoms bind covalently to a single oxygen atom. Each hydrogen atom shares an electron pair with the oxygen atom, and again the oxygen has the stronger electron-attracting ability. But in this case, the molecule formed is V-shaped (H H). The two hydrogen atoms are located at O one end of the molecule, and the oxygen atom is at the other (Figure 2.8b); consequently, the electron pairs are not shared equally. This arrangement allows them to spend more time in the vicinity of the oxygen atom. Because electrons are negatively charged, that end of the molecule becomes slightly more negative (indicated by δ−, the Greek letter delta with a minus sign) and the hydrogen end becomes slightly more positive (indicated by δ+). In other words, a polar molecule, a molecule with two charged poles, is formed. Polar molecules orient themselves toward other polar molecules or charged particles (ions, proteins, and others), and they play an important role in chemical reactions that occur in body cells. Because body tissues are 60 to 80 percent water, the fact that water is a polar molecule is particularly significant."
+      },
+      {
+       "h": "Hydrogen bonds"
+      },
+      {
+       "p": "Hydrogen bonds are extremely weak bonds formed when a hydrogen atom bound to one “electron-hungry” nitrogen or oxygen atom is attracted by another such atom, and the hydrogen atom forms a “bridge” between them. Electrons are not involved in hydrogen bonds, as they are in ionic and covalent bonds. Hydrogen bonding is common between water molecules (Figure 2.9a) and is reflected in water’s surface tension. The surface tension of water causes it to “ball up,” or form spheres at the surface. This tension allows some insects, such as water striders, to walk on water as long as they tread lightly (Figure 2.9b)."
+      },
+      {
+       "p": "Hydrogen bonds are also important intramolecular bonds; that is, they help to bind different parts of the same molecule together into a special three-dimensional shape. These rather fragile bonds are very important in helping to maintain the structure of both protein molecules, which are essential functional molecules and body-building materials, and DNA, the genetic information molecule."
+      },
+      {
+       "cap": "Figure 2.5 Chemically inert and reactive elements. (a) Chemically inert elements (outermost energy level, the valence shell, complete): helium (2p+; 2n0; 2e−), 2 electrons; neon (10p+; 10n0; 10e−), 8 electrons. (b) Chemically reactive elements (valence shell incomplete): hydrogen (1p+; 0n0; 1e−), 1 electron; carbon (6p+; 6n0; 6e−), 4 electrons; oxygen (8p+; 8n0; 8e−), 6 electrons; sodium (11p+; 12n0; 11e−), 1 electron. To simplify the diagrams, each atomic nucleus is shown as a circle with the atom’s symbol in it; protons and neutrons are not shown."
+      },
+      {
+       "cap": "Figure 2.6 Formation of an ionic bond. Both sodium and chlorine atoms are chemically reactive because their valence shells are incompletely filled. Sodium gains stability by losing one electron, whereas chlorine becomes stable by gaining one electron. After electron transfer, sodium becomes a sodium ion (Na+), and chlorine becomes a chloride ion (Cl−). The oppositely charged ions attract each other. Sodium atom (Na): 11p+; 12n0; 11e−. Chlorine atom (Cl): 17p+; 18n0; 17e−."
+      },
+      {
+       "cap": "Figure 2.7 Formation of covalent bonds. (a) Formation of a single covalent bond between two hydrogen atoms forms a molecule of hydrogen gas (H2). (b) Formation of a molecule of oxygen gas (O2). Each oxygen atom shares two electron pairs with its partner; thus, a double covalent bond is formed. (c) Formation of a molecule of methane (CH4). A carbon atom shares four electron pairs with four hydrogen atoms. In the structural formulas of the molecules, each pair of shared electrons is indicated by a single line connecting the sharing atoms."
+      },
+      {
+       "cap": "Figure 2.8 Molecular models illustrating the three-dimensional structure of carbon dioxide and water molecules. (a) Carbon dioxide (CO2), O=C=O. (b) Water (H2O), with δ− on oxygen and δ+ on each hydrogen."
+      },
+      {
+       "qa": [
+        "Which molecule—(a) or (b)—is a polar molecule?",
+        "Water is a polar molecule."
+       ]
+      },
+      {
+       "cap": "Figure 2.9 Hydrogen bonding between polar water molecules. (a) The slightly positive ends of the water molecules (indicated by δ+) become aligned with the slightly negative ends (indicated by δ−) of other water molecules. (b) Water’s high surface tension, a result of the combined strength of its hydrogen bonds, allows a water strider to walk on a pond without breaking the surface."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Electron shell (energy level)",
+       "fr": "Couche électronique (niveau d’énergie)",
+       "km": "ស្រទាប់អេឡិចត្រុង"
+      },
+      {
+       "en": "Valence shell",
+       "fr": "Couche de valence",
+       "km": "ស្រទាប់វ៉ាឡង់"
+      },
+      {
+       "en": "Valence electrons",
+       "fr": "Électrons de valence",
+       "km": "អេឡិចត្រុងវ៉ាឡង់"
+      },
+      {
+       "en": "Rule of eights (octet rule)",
+       "fr": "Règle de l’octet",
+       "km": "ច្បាប់អេឡិចត្រុងប្រាំបី"
+      },
+      {
+       "en": "Inert",
+       "fr": "Inerte",
+       "km": "អសកម្ម"
+      },
+      {
+       "en": "Ion",
+       "fr": "Ion",
+       "km": "អ៊ីយ៉ុង"
+      },
+      {
+       "en": "Anion",
+       "fr": "Anion",
+       "km": "អាណ្ណីយ៉ុង"
+      },
+      {
+       "en": "Cation",
+       "fr": "Cation",
+       "km": "កាតីយ៉ុង"
+      },
+      {
+       "en": "Ionic bond",
+       "fr": "Liaison ionique",
+       "km": "ចំណងអ៊ីយ៉ុង"
+      },
+      {
+       "en": "Covalent bond",
+       "fr": "Liaison covalente",
+       "km": "ចំណងកូវ៉ាឡង់"
+      },
+      {
+       "en": "Nonpolar covalent molecule",
+       "fr": "Molécule covalente apolaire",
+       "km": "ម៉ូលេគុលកូវ៉ាឡង់គ្មានប៉ូល"
+      },
+      {
+       "en": "Polar molecule",
+       "fr": "Molécule polaire",
+       "km": "ម៉ូលេគុលប៉ូល"
+      },
+      {
+       "en": "Double bond",
+       "fr": "Liaison double",
+       "km": "ចំណងទ្វេ"
+      },
+      {
+       "en": "Hydrogen bond",
+       "fr": "Liaison hydrogène",
+       "km": "ចំណងអ៊ីដ្រូសែន"
+      },
+      {
+       "en": "Surface tension",
+       "fr": "Tension superficielle",
+       "km": "ភាពតានតឹងផ្ទៃ"
+      },
+      {
+       "en": "Intramolecular bond",
+       "fr": "Liaison intramoléculaire",
+       "km": "ចំណងក្នុងម៉ូលេគុល"
+      },
+      {
+       "en": "Salt",
+       "fr": "Sel",
+       "km": "អំបិល"
+      },
+      {
+       "en": "Water",
+       "fr": "Eau",
+       "km": "ទឹក"
+      },
+      {
+       "en": "Carbon dioxide",
+       "fr": "Dioxyde de carbone",
+       "km": "កាបូនឌីអុកស៊ីត"
+      },
+      {
+       "en": "Oxygen gas",
+       "fr": "Dioxygène",
+       "km": "អុកស៊ីសែន (ឧស្ម័ន)"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "How many electrons can shell 1 hold?",
+     "opts": [
+      "2",
+      "8",
+      "18",
+      "4"
+     ],
+     "c": 0,
+     "tip": "Shell 1 = 2; shell 2 = 8; shell 3 = up to 18."
+    },
+    {
+     "t": "mcq",
+     "q": "Which electrons determine an atom’s bonding behavior?",
+     "opts": [
+      "Valence-shell electrons",
+      "Inner-shell electrons",
+      "Neutrons",
+      "Protons"
+     ],
+     "c": 0,
+     "tip": "Only outermost-shell (valence) electrons are important to bonding."
+    },
+    {
+     "t": "mcq",
+     "q": "Ionic bonds form when electrons are…",
+     "opts": [
+      "completely transferred",
+      "shared equally",
+      "shared unequally",
+      "lost from the nucleus"
+     ],
+     "c": 0,
+     "tip": "Covalent bonds involve sharing electron pairs."
+    },
+    {
+     "t": "mcq",
+     "q": "Na becomes Na+ by…",
+     "opts": [
+      "losing one electron",
+      "gaining one electron",
+      "losing a proton",
+      "gaining a neutron"
+     ],
+     "c": 0,
+     "tip": "Sodium loses its single valence electron and becomes a cation."
+    },
+    {
+     "t": "mcq",
+     "q": "Why is CO2 nonpolar although each C=O bond is polar?",
+     "opts": [
+      "It is linear, so the pulls cancel",
+      "It is V-shaped",
+      "It has no oxygen",
+      "It has hydrogen bonds"
+     ],
+     "c": 0,
+     "tip": "The linear shape offsets the electron-pulling of the two oxygens."
+    },
+    {
+     "t": "mcq",
+     "q": "Why is water a polar molecule?",
+     "opts": [
+      "It is V-shaped; electrons spend more time near oxygen",
+      "It is linear",
+      "It is ionic",
+      "It contains no hydrogen"
+     ],
+     "c": 0,
+     "tip": "Oxygen end is δ−, hydrogen end is δ+."
+    },
+    {
+     "t": "mcq",
+     "q": "Hydrogen bonds involve electrons being…",
+     "opts": [
+      "not involved",
+      "transferred",
+      "shared in pairs",
+      "lost"
+     ],
+     "c": 0,
+     "tip": "Electrons are not involved in hydrogen bonds as they are in ionic and covalent bonds."
+    },
+    {
+     "t": "multi",
+     "q": "Hydrogen bonds help to maintain the structure of…",
+     "opts": [
+      "Proteins",
+      "DNA",
+      "Table salt crystals",
+      "Atomic nuclei"
+     ],
+     "cs": [
+      0,
+      1
+     ],
+     "tip": "Fragile intramolecular bonds in proteins and DNA."
+    },
+    {
+     "t": "open",
+     "q": "Hydrogen bonds: what are they, and where are they important?",
+     "a": "Hydrogen bonds are extremely weak bonds formed when a hydrogen atom bound to one “electron-hungry” nitrogen or oxygen atom is attracted by another such atom. They bind water molecules together (surface tension) and help hold parts of protein and DNA molecules in their three-dimensional shape.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l6",
+   "title": "Chemical Reactions",
+   "icon": "♻️",
+   "sub": "pp. 62–64",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Patterns of Chemical Reactions",
+     "blocks": [
+      {
+       "h": "Patterns of chemical reactions"
+      },
+      {
+       "p": "Chemical reactions involve the making or breaking of bonds between atoms. The total number of atoms remains the same, but the atoms appear in new combinations. Most chemical reactions have one of the three recognizable patterns we describe next. synthesis reactions"
+      },
+      {
+       "h": "Synthesis reactions"
+      },
+      {
+       "p": "Synthesis reactions occur when two or more atoms or molecules combine to form a larger, more complex molecule, which can be simply represented as A + B → AB"
+      },
+      {
+       "p": "Synthesis reactions always involve bond formation. Because energy must be absorbed to make bonds, synthesis reactions are energy-storing reactions."
+      },
+      {
+       "p": "Synthesis reactions underlie all anabolic (building) activities that occur in body cells. They are particularly important for growth and for repair of worn-out or damaged tissues. The formation of a protein molecule by the joining of amino acids (protein building blocks) into long chains is a synthesis reaction (Figure 2.10a)."
+      },
+      {
+       "h": "Decomposition reactions"
+      },
+      {
+       "p": "Decomposition reactions occur when a molecule is broken down into smaller molecules, atoms, or ions and can be indicated by AB → A + B"
+      },
+      {
+       "p": "Essentially, decomposition reactions are synthesis reactions in reverse. Bonds are always broken, and the products of these reactions are smaller and simpler than the original molecules. As bonds are broken, chemical energy is released."
+      },
+      {
+       "p": "Decomposition reactions underlie all catabolic (destructive) processes that occur in body cells; that is, they are reactions that break down molecules. Examples include the digestion of foods into their building blocks and the breakdown of glycogen (a large carbohydrate molecule stored in the liver) to release glucose (Figure 2.10b) when the blood sugar level starts to decline."
+      },
+      {
+       "h": "Exchange reactions"
+      },
+      {
+       "p": "Exchange reactions involve simultaneous synthesis and decomposition reactions; in other words, bonds are both made and broken. During exchange reactions, a switch is made between molecule parts (changing partners, so to speak), and different molecules are made. Thus, an exchange reaction can be generally indicated as AB + C → AC + B and AB + CD → AD + CB"
+      },
+      {
+       "p": "An exchange reaction occurs, for example, when ATP reacts with glucose and transfers its end phosphate group (its full name is adenosine triphosphate; tri- = three) to glucose, forming glucose-phosphate (Figure 2.10c). At the same time, the ATP becomes ADP, adenosine diphosphate (di- = two). This important reaction, which occurs whenever glucose enters a body cell, traps glucose inside the cell."
+      },
+      {
+       "p": "Most chemical reactions are reversible. If chemical bonds can be made, they can be broken, and vice versa. Reversibility is indicated by a double arrow in a chemical equation. When the arrows differ in length, the longer arrow indicates the more rapid reaction or the major direction in which the reaction is proceeding. For example, in the reaction A + B ⇌ AB the reaction going to the right is occurring more rapidly, so over time AB will accumulate while A and B will decrease in amount. If the arrows are of equal length, the reaction is at chemical equilibrium. Thus, in A + B ⇌ AB for each molecule of AB made, a molecule of AB is breaking down to release A and B."
+      },
+      {
+       "h": "Factors influencing the rate of chemical reactions"
+      },
+      {
+       "p": "As mentioned earlier, for the atoms in molecules to react chemically, their outermost electron shells must overlap. In fact, for them to get close enough for this to happen, the particles must collide forcefully. Remember also that atoms move constantly because of their kinetic energy—this is what drives factors, collisions between particles. Several including temperature, concentration of the particles, and size of the particles, influence the kinetic energy and, hence, the speed of the particles and the force of collisions (table 2.4)."
+      },
+      {
+       "cap": "Figure 2.10 Patterns of chemical reactions. (a) Synthesis reactions: smaller particles are bonded together to form larger, more complex molecules. Example: amino acids are joined together to form a protein molecule. (b) Decomposition reactions: bonds are broken in larger molecules, resulting in smaller, less complex molecules. Example: glycogen is broken down to release glucose units. (c) Exchange reactions: bonds are both made and broken. Example: ATP transfers its terminal phosphate group to glucose to form glucose-phosphate (ATP becomes ADP)."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 2.4 Factors Increasing the Rate of Chemical Reactions",
+     "head": [
+      "Factor",
+      "Mechanism to increase the number of collisions"
+     ],
+     "rows": [
+      [
+       "↑ temperature",
+       "↑ the kinetic energy of the molecules, which in turn move more rapidly and collide more forcefully."
+      ],
+      [
+       "↑ concentration of reacting particles",
+       "↑ the number of collisions because of increased numbers of reacting particles."
+      ],
+      [
+       "↓ particle size",
+       "Smaller particles have more kinetic energy and move faster than larger ones, hence they take part in more collisions."
+      ],
+      [
+       "Presence of catalysts",
+       "↓ the amount of energy the molecules need to interact by holding the reactants in the proper positions to interact (see p. 77)."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Patterns of chemical reactions: summary",
+     "head": [
+      "Type",
+      "General form",
+      "Energy",
+      "Body example"
+     ],
+     "rows": [
+      [
+       "Synthesis",
+       "A + B → AB",
+       "Energy is absorbed (stored) as bonds are made; anabolic (building)",
+       "Amino acids joined into a protein"
+      ],
+      [
+       "Decomposition",
+       "AB → A + B",
+       "Energy is released as bonds are broken; catabolic (destructive)",
+       "Glycogen broken down to glucose; digestion of foods"
+      ],
+      [
+       "Exchange",
+       "AB + C → AC + B  and  AB + CD → AD + CB",
+       "Bonds are both made and broken",
+       "ATP transfers its end phosphate to glucose, forming glucose-phosphate and ADP"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Chemical reaction",
+       "fr": "Réaction chimique",
+       "km": "ប្រតិកម្មគីមី"
+      },
+      {
+       "en": "Synthesis reaction",
+       "fr": "Réaction de synthèse",
+       "km": "ប្រតិកម្មសំយោគ"
+      },
+      {
+       "en": "Decomposition reaction",
+       "fr": "Réaction de décomposition",
+       "km": "ប្រតិកម្មបំបែក"
+      },
+      {
+       "en": "Exchange reaction",
+       "fr": "Réaction d’échange",
+       "km": "ប្រតិកម្មផ្លាស់ប្តូរ"
+      },
+      {
+       "en": "Anabolic",
+       "fr": "Anabolique",
+       "km": "សាងសង់ (អាណាបូលីក)"
+      },
+      {
+       "en": "Catabolic",
+       "fr": "Catabolique",
+       "km": "បំបែក (កាតាបូលីក)"
+      },
+      {
+       "en": "Reversible reaction",
+       "fr": "Réaction réversible",
+       "km": "ប្រតិកម្មអាចត្រឡប់"
+      },
+      {
+       "en": "Chemical equilibrium",
+       "fr": "Équilibre chimique",
+       "km": "លំនឹងគីមី"
+      },
+      {
+       "en": "Collision",
+       "fr": "Collision",
+       "km": "ការប៉ះទង្គិច"
+      },
+      {
+       "en": "Catalyst",
+       "fr": "Catalyseur",
+       "km": "កាតាលីករ"
+      },
+      {
+       "en": "Glycogen",
+       "fr": "Glycogène",
+       "km": "គ្លីកូជែន"
+      },
+      {
+       "en": "Glucose-phosphate",
+       "fr": "Glucose-phosphate",
+       "km": "គ្លុយកូស-ផូស្វាត"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which reaction type builds larger molecules and stores energy?",
+     "opts": [
+      "Synthesis",
+      "Decomposition",
+      "Exchange",
+      "Neutralization"
+     ],
+     "c": 0,
+     "tip": "Bond formation absorbs energy: energy-storing, anabolic."
+    },
+    {
+     "t": "mcq",
+     "q": "Digestion of fats in the small intestine is a…",
+     "opts": [
+      "decomposition reaction",
+      "synthesis reaction",
+      "exchange reaction",
+      "nuclear reaction"
+     ],
+     "c": 0,
+     "tip": "Breaking molecules into smaller parts."
+    },
+    {
+     "t": "mcq",
+     "q": "AB + C → AC + B is a(n)…",
+     "opts": [
+      "exchange reaction",
+      "synthesis reaction",
+      "decomposition reaction",
+      "reversible reaction"
+     ],
+     "c": 0,
+     "tip": "Bonds are both made and broken."
+    },
+    {
+     "t": "mcq",
+     "q": "A double arrow in an equation indicates…",
+     "opts": [
+      "a reversible reaction",
+      "a synthesis",
+      "an ionic bond",
+      "a catalyst"
+     ],
+     "c": 0,
+     "tip": "Equal-length arrows indicate chemical equilibrium."
+    },
+    {
+     "t": "multi",
+     "q": "Which factors increase the rate of chemical reactions?",
+     "opts": [
+      "Higher temperature",
+      "Higher concentration of reactants",
+      "Larger particle size",
+      "Presence of a catalyst"
+     ],
+     "cs": [
+      0,
+      1,
+      3
+     ],
+     "tip": "Smaller (not larger) particles react faster."
+    },
+    {
+     "t": "open",
+     "q": "How do ionic bonds differ from covalent bonds?",
+     "a": "In ionic bonds, electrons are completely transferred from one atom to another. In covalent bonds, the interacting atoms share one or more electron pairs.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What kind of bond forms between water molecules?",
+     "a": "Hydrogen bonds.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which reaction type (see Figure 2.10) occurs when fats are digested in your small intestine?",
+     "a": "It is a decomposition reaction.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "How can you indicate that a chemical reaction is reversible?",
+     "a": "A reversible reaction is shown by double reaction arrows.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l7",
+   "title": "Inorganic Compounds: Water and Salts",
+   "icon": "💧",
+   "sub": "pp. 64–66",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Biochemistry: Inorganic Compounds",
+     "blocks": [
+      {
+       "h": "Biochemistry: the chemical composition of living matter"
+      },
+      {
+       "li": [
+        "Distinguish organic from inorganic compounds."
+       ]
+      },
+      {
+       "p": "All chemicals found in the body fall into one of two major classes of molecules: either inorganic or organic compounds. The class of the compound is determined solely by the presence or absence of carbon. Except for a few so far unexplainable exceptions (such as carbon dioxide gas [CO2] and carbon monoxide [CO]), inorganic compounds lack carbon and tend to be small, simple molecules. Examples of inorganic compounds found in the body are water, salts, and many (but not all) acids and bases. Organic compounds contain carbon. The important organic compounds in the body are carbohydrates, lipids, proteins, and nucleic acids. All organic compounds are fairly (or very) large covalent molecules."
+      },
+      {
+       "p": "Inorganic and organic compounds are equally essential for life. Trying to determine which is more valuable can be compared to trying to decide whether the ignition system or the engine is more essential to the operation of a car."
+      },
+      {
+       "h": "Inorganic compounds"
+      },
+      {
+       "li": [
+        "Explain the importance of water to body homeostasis, and provide several examples of the roles of water.",
+        "List several salts (or their ions) vitally important to body functioning.",
+        "Differentiate a salt, an acid, and a base.",
+        "Explain the concept of pH, and state the pH of blood."
+       ]
+      },
+      {
+       "h": "Water"
+      },
+      {
+       "p": "Water is the most abundant inorganic compound in the body. It accounts for about two-thirds of body weight. Among the properties that make water so vital are the following: • High heat capacity. Water has a high heat capacity; that is, it absorbs and releases large amounts of heat before its temperature changes. Thus, it prevents the sudden changes in body temperature that might otherwise result from intense sun exposure, chilling winter winds, or internal events (such as vigorous muscle activity) that liberate large amounts of heat."
+      },
+      {
+       "li": [
+        "Polarity/solvent properties. Water is an excellent solvent because of its polarity; indeed, it is often called the “universal solvent.” A solvent is a liquid or gas in which smaller amounts of other substances, called solutes (which may be gases, liquids, or solids), can be dissolved or suspended. The resulting mixture is called a solution when the solute particles are exceedingly tiny, and a suspension when the solute particles are fairly large. Translucent mixtures with solute particles of intermediate size are called colloids."
+       ]
+      },
+      {
+       "p": "Small reactive chemicals—such as salts, acids, and bases—dissolve easily in water and become evenly distributed. Molecules cannot react chemically unless they are in solution, so virtually all chemical reactions that occur in the body depend on water’s solvent properties. Because nutrients, respiratory gases (oxygen and carbon dioxide), and wastes can dissolve in water, water can act as a transport and exchange medium in the body. For example, all these substances are carried around the body in blood plasma (the liquid part of blood that is mostly made up of water) and are exchanged between the blood and body cells by passing through the water-based interstitial fluid that bathes cells. Specialized molecules that lubricate the body, such as mucus and synovial fluid, also use water as their solvent. Synovial fluid “oils” the ends of bones as they move within joint cavities."
+      },
+      {
+       "li": [
+        "Chemical reactivity. Water is an important reactant in some types of chemical reactions. For example, to digest foods or break down biological molecules, water molecules are added to the bonds of the larger molecules in order to break them. Such reactions are called hydrolysis reactions, a term that specifically recognizes this role of water (hydro = water; lys = splitting).",
+        "Cushioning. Water also serves a protective function. In cerebrospinal fluid, water forms a cushion around the brain that helps to protect it from physical trauma. Amniotic fluid, which surrounds a developing fetus within the mother’s body, plays a similar role in protecting the fetus."
+       ]
+      },
+      {
+       "h": "Salts"
+      },
+      {
+       "p": "A salt is an ionic compound containing cations other than the hydrogen ion (H+) and anions other than the hydroxide ion (OH−). Salts of many metal elements are commonly found in the body, but the most plentiful salts are those containing calcium and phosphorus, found chiefly in bones and teeth. When dissolved in body fluids, salts easily separate into their ions. This process, called dissociation, occurs rather easily because the ions have already been formed. All that remains is for the ions to “spread out.” This is accomplished by the polar water molecules, which orient themselves with their slightly negative ends toward the cations and their slightly positive ends toward the anions, thereby overcoming the attraction between them (Figure 2.11)."
+      },
+      {
+       "p": "Salts, both in their ionic forms and in combination with other elements, are vital to body functioning. For example, sodium and potassium ions are essential for nerve impulses, and iron forms part of the hemoglobin molecule that transports oxygen within red blood cells."
+      },
+      {
+       "p": "Because ions are charged particles, all salts are electrolytes—substances that conduct an electrical current in solution. When electrolyte balance is severely disturbed, virtually nothing in the body works. (The functions of the elements found in body salts are summarized in Table 2.1 on p. 53.)"
+      },
+      {
+       "cap": "Figure 2.11 Dissociation of salt in water. The slightly negative ends of the water molecules (δ−) are attracted to Na+, whereas the slightly positive ends of water molecules (δ+) orient toward Cl−, causing the ions of the salt crystal to be pulled apart."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Biochemistry",
+       "fr": "Biochimie",
+       "km": "ជីវគីមី"
+      },
+      {
+       "en": "Inorganic compound",
+       "fr": "Composé inorganique",
+       "km": "សមាសធាតុអសរីរាង្គ"
+      },
+      {
+       "en": "Organic compound",
+       "fr": "Composé organique",
+       "km": "សមាសធាតុសរីរាង្គ"
+      },
+      {
+       "en": "Heat capacity",
+       "fr": "Capacité thermique",
+       "km": "សមត្ថភាពកម្ដៅ"
+      },
+      {
+       "en": "Solvent",
+       "fr": "Solvant",
+       "km": "សារធាតុរំលាយ"
+      },
+      {
+       "en": "Solute",
+       "fr": "Soluté",
+       "km": "សារធាតុរលាយ"
+      },
+      {
+       "en": "Solution",
+       "fr": "Solution",
+       "km": "សូលុយស្យុង"
+      },
+      {
+       "en": "Suspension",
+       "fr": "Suspension",
+       "km": "ការព្យួរ"
+      },
+      {
+       "en": "Colloid",
+       "fr": "Colloïde",
+       "km": "កូឡូអ៊ីត"
+      },
+      {
+       "en": "Blood plasma",
+       "fr": "Plasma sanguin",
+       "km": "ប្លាស្មាឈាម"
+      },
+      {
+       "en": "Interstitial fluid",
+       "fr": "Liquide interstitiel",
+       "km": "សារធាតុរាវរវាងកោសិកា"
+      },
+      {
+       "en": "Synovial fluid",
+       "fr": "Liquide synovial",
+       "km": "ទឹកសន្លាក់"
+      },
+      {
+       "en": "Hydrolysis",
+       "fr": "Hydrolyse",
+       "km": "អ៊ីដ្រូលីស"
+      },
+      {
+       "en": "Cerebrospinal fluid",
+       "fr": "Liquide cérébro-spinal",
+       "km": "ទឹកខួរឆ្អឹងខ្នង"
+      },
+      {
+       "en": "Amniotic fluid",
+       "fr": "Liquide amniotique",
+       "km": "ទឹកភ្លោះ"
+      },
+      {
+       "en": "Salt",
+       "fr": "Sel",
+       "km": "អំបិល"
+      },
+      {
+       "en": "Dissociation",
+       "fr": "Dissociation",
+       "km": "ការបំបែកអ៊ីយ៉ុង"
+      },
+      {
+       "en": "Electrolyte",
+       "fr": "Électrolyte",
+       "km": "អេឡិចត្រូលីត"
+      },
+      {
+       "en": "Hemoglobin",
+       "fr": "Hémoglobine",
+       "km": "ហេម៉ូក្លូប៊ីន"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which is the most abundant inorganic compound in the body?",
+     "opts": [
+      "Water",
+      "Salt",
+      "Glucose",
+      "Carbon dioxide"
+     ],
+     "c": 0,
+     "tip": "About two-thirds of body weight."
+    },
+    {
+     "t": "mcq",
+     "q": "Water prevents sudden changes in body temperature because of its…",
+     "opts": [
+      "high heat capacity",
+      "polarity only",
+      "low mass",
+      "acidity"
+     ],
+     "c": 0,
+     "tip": "It absorbs and releases large amounts of heat before its temperature changes."
+    },
+    {
+     "t": "mcq",
+     "q": "Reactions that add water to bonds to break larger molecules are called…",
+     "opts": [
+      "hydrolysis",
+      "synthesis",
+      "oxidation",
+      "neutralization"
+     ],
+     "c": 0,
+     "tip": "hydro = water; lysis = splitting."
+    },
+    {
+     "t": "mcq",
+     "q": "Which is a role of water in cushioning?",
+     "opts": [
+      "Cerebrospinal fluid around the brain",
+      "Mucus in the gut",
+      "Bone mineral",
+      "Hemoglobin"
+     ],
+     "c": 0,
+     "tip": "Also amniotic fluid protects the fetus."
+    },
+    {
+     "t": "mcq",
+     "q": "A mixture whose solute particles are exceedingly tiny is a…",
+     "opts": [
+      "solution",
+      "suspension",
+      "colloid",
+      "gas"
+     ],
+     "c": 0,
+     "tip": "Large particles: suspension; intermediate: colloid."
+    },
+    {
+     "t": "tf",
+     "q": "All salts are electrolytes.",
+     "a": true,
+     "tip": "They conduct an electrical current in solution because ions are charged."
+    },
+    {
+     "t": "open",
+     "q": "Biochemistry is “wet” chemistry. What does this statement mean?",
+     "a": "All chemical reactions in the body take place in a watery environment.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Salts are electrolytes. What does that mean?",
+     "a": "They conduct an electrical current when dissolved in water.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What property of water prevents rapid changes in body temperature?",
+     "a": "The high heat capacity of water prevents rapid changes in body temperature.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l8",
+   "title": "Acids, Bases, and pH",
+   "icon": "🧫",
+   "sub": "pp. 66–68",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Acids, Bases and pH",
+     "blocks": [
+      {
+       "h": "Acids and bases"
+      },
+      {
+       "p": "Like salts, acids and bases are electrolytes. That is, they ionize, dissociate in water, and can then conduct an electrical current."
+      },
+      {
+       "h": "Characteristics of acids"
+      },
+      {
+       "p": "Acids have a sour taste and can dissolve many metals or “burn” a hole in your rug. Acids can have a devastating effect; for example, consider the damage to sea life, trees, and famous historical monuments caused by the vinegar-like acid rain. But the most useful definition of an acid is that it is a substance that can release hydrogen ions (H+) in detectable amounts. Because a hydrogen ion is a hydrogen nucleus (a “naked proton”), acids are also defined as proton (H+) donors. You may find it useful to think of acids as putting protons “in the game.” As free protons, hydrogen ions can influence the acidity of body fluids. When acids are dissolved in water, they release hydrogen ions and some anions. The anions are unimportant; it is the release of protons that determines an acid’s effects on the environment. The ionization of hydrochloric acid (an acid produced by stomach cells that aids digestion) is shown in the following equation:"
+      },
+      {
+       "p": "HCl (hydrochloric acid) → H+ (proton) + Cl− (anion)"
+      },
+      {
+       "p": "Other acids found or produced in the body include acetic acid (the acidic component of vinegar) and carbonic acid. Acids that ionize completely and liberate all their protons are called strong acids; an example is hydrochloric acid. Acids that ionize incompletely, as do acetic and carbonic acid, are called weak acids. For example, when carbonic acid dissolves in water, only some of its molecules ionize to liberate H+."
+      },
+      {
+       "p": "H2CO3 (carbonic acid) ⇌ H+ (proton) + HCO3− (bicarbonate anion)"
+      },
+      {
+       "h": "Characteristics of bases"
+      },
+      {
+       "p": "Bases have a bitter taste, feel slippery, and are proton (H+) acceptors. (You can also think of them as taking protons “out of the game”; when protons are bound to a molecule, they are unable to affect the acidity of body fluids.) Hydroxides are common inorganic bases. Like acids, the hydroxides ionize and dissociate in water; but in this case, the hydroxide ion (OH −) and some cations are released. The ionization of sodium hydroxide (NaOH), commonly known as lye, is shown as"
+      },
+      {
+       "p": "NaOH (sodium hydroxide) → Na+ (cation) + OH− (hydroxide ion)"
+      },
+      {
+       "p": "The hydroxide ion is an avid proton (H+) seeker, and any base containing this ion is considered a strong base. By contrast, bicarbonate ion (HCO3−), an important base in blood, is a fairly weak base."
+      },
+      {
+       "h": "Acids, bases, and neutralization"
+      },
+      {
+       "p": "When acids and bases are mixed, they react with each other (in an exchange reaction) to form water and a salt:"
+      },
+      {
+       "p": "HCl (acid) + NaOH (base) → H2O (water) + NaCl (salt)"
+      },
+      {
+       "p": "This type of exchange reaction, in which an acid and a base interact, is more specifically called a neutralization reaction."
+      },
+      {
+       "h": "pH: acid-base concentrations"
+      },
+      {
+       "p": "The relative concentration of hydrogen (and hydroxide) ions in various body fluids is measured in concentration units called pH (pe-ach) units. The pH scale, which was devised in 1909 by a Danish biochemist (and part-time beer brewer) named Sørensen, is based on the number of protons in solution. The pH scale runs from 0 to 14 (Figure 2.12), and each successive change of 1 pH unit represents a tenfold change in hydrogen ion concentration. At a pH of 7, the number of hydrogen ions exactly equals the number of hydroxide ions, and the solution is neutral; that is, neither acidic nor basic. Solutions with a pH lower than 7 are acidic: The hydrogen ions outnumber the hydroxide ions. A solution with a pH of 6 has 10 times as many hydrogen ions as a solution with a pH of 7, and a pH of 3 indicates a 10,000-fold (10 × 10 × 10 × 10) increase in hydrogen ion concentration from pH 7. Solutions with a pH number higher than 7 are basic, or alkaline, and solutions with a pH of 8 and 12 have 1/10 and 1/100,000 (respectively) the number of hydrogen ions present in a solution with a pH of 7."
+      },
+      {
+       "cap": "Figure 2.12 The pH scale and pH values of representative substances. The pH scale is based on the number of hydrogen ions in solution. At a pH of 7, the number of H+ = the number of OH−, and the solution is neutral. A solution with a pH below 7 is acidic (more H+ than OH−); above 7, basic, or alkaline (less H+ than OH−)."
+      },
+      {
+       "qa": [
+        "Which ion is responsible for increased acidity?",
+        "The hydrogen ion."
+       ]
+      },
+      {
+       "p": "Living cells are extraordinarily sensitive to even slight changes in pH. Acid-base balance is carefully regulated by the kidneys, lungs, and a number of chemicals called buffers that are present in body fluids. Weak acids and weak bases are important components of the body’s buffer systems, which act to maintain pH stability by taking up excess hydrogen or hydroxide ions (see Chapter 15)."
+      },
+      {
+       "p": "Because blood comes into close contact with nearly every body cell, regulation of blood pH is especially critical. Normally, blood pH varies in a narrow range, from 7.35 to 7.45. When blood pH changes more than a few tenths of a pH unit from these limits, death becomes a distinct possibility. Although we could give hundreds of examples to illustrate this point, we will provide just one very important one: When blood pH begins to dip into the acid range, the amount of life-sustaining oxygen that the hemoglobin in blood can carry to body cells decreases rapidly to dangerously low levels."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Figure 2.12: pH of representative substances",
+     "head": [
+      "Substance",
+      "pH"
+     ],
+     "rows": [
+      [
+       "Sodium hydroxide",
+       "14"
+      ],
+      [
+       "Oven cleaner, lye",
+       "13.5"
+      ],
+      [
+       "Household ammonia",
+       "10.5–11.5"
+      ],
+      [
+       "Household bleach",
+       "9.5"
+      ],
+      [
+       "Egg white",
+       "8"
+      ],
+      [
+       "Blood",
+       "7.4"
+      ],
+      [
+       "Milk",
+       "6.3–6.6"
+      ],
+      [
+       "Black coffee",
+       "5"
+      ],
+      [
+       "Wine",
+       "2.5–3.5"
+      ],
+      [
+       "Lemon juice; gastric juice",
+       "2"
+      ],
+      [
+       "Hydrochloric acid",
+       "0"
+      ]
+     ],
+     "note": "pH 7 = neutral ([H+] = [OH−]). Below 7: increasing acidity. Above 7: increasing alkalinity. Each pH unit = tenfold change in H+."
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Acid",
+       "fr": "Acide",
+       "km": "អាស៊ីត"
+      },
+      {
+       "en": "Base",
+       "fr": "Base",
+       "km": "បាស"
+      },
+      {
+       "en": "Strong acid",
+       "fr": "Acide fort",
+       "km": "អាស៊ីតខ្លាំង"
+      },
+      {
+       "en": "Weak acid",
+       "fr": "Acide faible",
+       "km": "អាស៊ីតខ្សោយ"
+      },
+      {
+       "en": "Proton donor",
+       "fr": "Donneur de protons",
+       "km": "ឧបករណ៍ឲ្យប្រូតុង"
+      },
+      {
+       "en": "Proton acceptor",
+       "fr": "Accepteur de protons",
+       "km": "ឧបករណ៍ទទួលប្រូតុង"
+      },
+      {
+       "en": "Hydrochloric acid (HCl)",
+       "fr": "Acide chlorhydrique",
+       "km": "អាស៊ីតក្លរីទ្រិក"
+      },
+      {
+       "en": "Carbonic acid",
+       "fr": "Acide carbonique",
+       "km": "អាស៊ីតកាបូនិក"
+      },
+      {
+       "en": "Acetic acid",
+       "fr": "Acide acétique",
+       "km": "អាស៊ីតអាសេទិក"
+      },
+      {
+       "en": "Hydroxide",
+       "fr": "Hydroxyde",
+       "km": "អ៊ីដ្រូស៊ីត"
+      },
+      {
+       "en": "Sodium hydroxide (lye)",
+       "fr": "Hydroxyde de sodium (soude)",
+       "km": "សូដ្យូមអ៊ីដ្រូស៊ីត"
+      },
+      {
+       "en": "Bicarbonate ion",
+       "fr": "Ion bicarbonate",
+       "km": "អ៊ីយ៉ុងប៊ីកាបូណាត"
+      },
+      {
+       "en": "Neutralization reaction",
+       "fr": "Réaction de neutralisation",
+       "km": "ប្រតិកម្មអព្យាក្រឹត"
+      },
+      {
+       "en": "pH",
+       "fr": "pH",
+       "km": "ពីអេច"
+      },
+      {
+       "en": "Neutral",
+       "fr": "Neutre",
+       "km": "អព្យាក្រឹត"
+      },
+      {
+       "en": "Acidic",
+       "fr": "Acide (acidique)",
+       "km": "ជាអាស៊ីត"
+      },
+      {
+       "en": "Alkaline (basic)",
+       "fr": "Alcalin (basique)",
+       "km": "ជាបាស"
+      },
+      {
+       "en": "Buffer",
+       "fr": "Tampon",
+       "km": "ឧបករណ៍ទប់ pH"
+      },
+      {
+       "en": "Acidosis",
+       "fr": "Acidose",
+       "km": "អាស៊ីដូស៊ីស"
+      },
+      {
+       "en": "Hemoglobin",
+       "fr": "Hémoglobine",
+       "km": "ហេម៉ូក្លូប៊ីន"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Acids are…",
+     "opts": [
+      "proton (H+) donors",
+      "proton acceptors",
+      "neutral molecules",
+      "always strong"
+     ],
+     "c": 0,
+     "tip": "Bases are proton acceptors."
+    },
+    {
+     "t": "mcq",
+     "q": "A pH of 6 has how many times more H+ than pH 7?",
+     "opts": [
+      "10 times",
+      "2 times",
+      "100 times",
+      "6 times"
+     ],
+     "c": 0,
+     "tip": "Each unit is a tenfold change."
+    },
+    {
+     "t": "mcq",
+     "q": "Normal blood pH range is…",
+     "opts": [
+      "7.35–7.45",
+      "6.35–6.45",
+      "7.8–8.5",
+      "5.0–6.0"
+     ],
+     "c": 0,
+     "tip": "Slightly alkaline; deviations of a few tenths can be fatal."
+    },
+    {
+     "t": "mcq",
+     "q": "Which pair is correctly matched?",
+     "opts": [
+      "Gastric juice – pH 2",
+      "Blood – pH 2",
+      "Lye – pH 7",
+      "Egg white – pH 0"
+     ],
+     "c": 0,
+     "tip": "Lemon juice and gastric juice are about pH 2."
+    },
+    {
+     "t": "mcq",
+     "q": "Neutralization of HCl + NaOH produces…",
+     "opts": [
+      "water and a salt",
+      "two acids",
+      "two bases",
+      "a protein"
+     ],
+     "c": 0,
+     "tip": "H2O + NaCl."
+    },
+    {
+     "t": "tf",
+     "q": "Weak acids ionize completely in water.",
+     "a": false,
+     "tip": "Strong acids ionize completely; weak acids incompletely (e.g., carbonic acid)."
+    },
+    {
+     "t": "open",
+     "q": "Which is a proton donor—an acid or a base?",
+     "a": "Acids are proton donors.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Is a pH of 11 acidic or basic? What is the difference in pH between a solution at pH 11 and a solution at pH 5?",
+     "a": "A pH of 11 is basic. A pH of 5 is 1,000,000-fold more acidic than pH 11.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l9",
+   "title": "Organic Compounds: Carbohydrates",
+   "icon": "🍚",
+   "sub": "pp. 68–70",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Organic Compounds and Carbohydrates",
+     "blocks": [
+      {
+       "h": "Organic compounds"
+      },
+      {
+       "li": [
+        "Explain the role of dehydration synthesis and hydrolysis in formation and breakdown of organic molecules.",
+        "Compare and contrast carbohydrates and lipids in terms of their building blocks, structures, and functions in the body."
+       ]
+      },
+      {
+       "p": "Most organic compounds are very large molecules, but their interactions with other molecules typically involve only small, reactive parts of their structure called functional groups (acid groups, amines, and others). Many organic compounds (carbohydrates and proteins, for example) are polymers. Polymers are chainlike molecules made of many similar or repeating units (monomers), which are joined together by dehydration synthesis (Figure 2.13a). During dehydration synthesis, a hydrogen atom is removed from one monomer and a hydroxyl group (OH) is removed from the monomer it is to be joined with. A covalent bond then forms, uniting the monomers, and a water molecule is released. This removal of a water molecule (dehydration) at the bond site occurs each time a monomer is added to the growing polymer chain."
+      },
+      {
+       "p": "When polymers must be broken down or digested to their monomers, the reverse process, called hydrolysis, occurs (Figure 2.13b). As a water molecule is added to each bond, the bond is broken, releasing the monomers. All organic molecules covered in this chapter—carbohydrates, lipids, proteins, and nucleic acids—are formed by dehydration synthesis and broken down by hydrolysis."
+      },
+      {
+       "h": "Carbohydrates"
+      },
+      {
+       "p": "Carbohydrates, which include sugars and starches, contain carbon, hydrogen, and oxygen. With slight variations, the hydrogen and oxygen atoms appear in the same ratio as in water; that is, two hydrogen atoms to one oxygen atom. This is reflected in the word carbohydrate, which means “hydrated carbon,” and in the molecular formulas of sugars. For example, glucose is C6H12O6, and ribose is C5H10O5. Carbohydrates are classified according to size and solubility in water as monosaccharides, disaccharides, or polysaccharides. Because monosaccharides are joined to form the molecules of the other two groups, they are the structural units, or building blocks, of carbohydrates."
+      },
+      {
+       "h": "Monosaccharides"
+      },
+      {
+       "p": "Monosaccharide means one (mono) sugar (saccharide), and thus monosaccharides are also referred to as simple sugars. They are single-chain or single-ring structures (meaning the carbon backbone forms either a line or a circle), containing from three to seven carbon atoms (Figure 2.14a). The most important monosaccharides in the body are glucose, fructose, galactose, ribose, and deoxyribose. Glucose, also called blood sugar, is the universal cellular fuel. Fructose and galactose are converted to glucose for use by body cells."
+      },
+      {
+       "p": "Ribose and deoxyribose form part of the structure of nucleic acids, another group of organic molecules responsible for genetic information."
+      },
+      {
+       "h": "Disaccharides"
+      },
+      {
+       "p": "Disaccharides, or double sugars (Figure 2.14b), are formed when two simple sugars are joined by dehydration synthesis. In this reaction, as noted earlier, a water molecule is lost as the bond forms (Figure 2.14c)."
+      },
+      {
+       "p": "Some of the important disaccharides in the diet are sucrose (glucose-fructose), which is cane sugar; lactose (glucose-galactose), found in milk; and maltose (glucose-glucose), or malt sugar. Because the double sugars are too large to pass through cell membranes, they must be broken down (digested) to their monosaccharide units to be absorbed from the digestive tract into the blood; this is accomplished by hydrolysis (see Figures 2.14b and 2.13b)."
+      },
+      {
+       "h": "Polysaccharides"
+      },
+      {
+       "p": "Long, branching chains of linked simple sugars are called polysaccharides (literally, “many sugars”) (Figure 2.14d). Because they are large, insoluble molecules, they are ideal storage products. Another consequence of their large size is that they lack the sweetness of simple and double sugars."
+      },
+      {
+       "p": "Only two polysaccharides, starch and glycogen, are of major importance to the body. Starch is the storage polysaccharide formed by plants. We ingest it in the form of “starchy” foods, such as grain products (corn, rice) and root vegetables (potatoes and carrots, for example). Glycogen is a slightly smaller, but similar, polysaccharide found in animal tissues (largely in the muscles and the liver). Like starch, it is a polymer of linked glucose units."
+      },
+      {
+       "p": "Carbohydrates provide a ready, easily used source of fuel for cells, and glucose is at the top of the “cellular menu.” When glucose is oxidized (“burned” by combining with oxygen) in a complex set of chemical reactions, it is broken down into carbon dioxide and water. Some of the energy released as the glucose bonds are broken is trapped in the bonds of high-energy ATP molecules, the energy “currency” of all body cells. If not immediately needed for ATP synthesis, dietary carbohydrates are converted to glycogen or fat and stored. Those of us who have gained weight from eating too many carbohydrate-rich snacks have firsthand experience of this conversion process!"
+      },
+      {
+       "p": "Small amounts of carbohydrates are used for structural purposes and represent 1 to 2 percent of cell mass. Some sugars are found in our genes, and others are attached to outer surfaces of cell membranes (boundaries), where they act as road signs to guide cellular interactions."
+      },
+      {
+       "cap": "Figure 2.13 Dehydration synthesis and hydrolysis of biological molecules. Biological molecules are formed from their monomers (units) by dehydration synthesis and broken down to their monomers by hydrolysis. (a) Dehydration synthesis: monomers are joined by removal of OH from one monomer and removal of H from the other at the site of bond formation (H2O is released). (b) Hydrolysis: monomers are released by the addition of a water molecule, adding OH to one monomer and H to the other."
+      },
+      {
+       "cap": "Figure 2.14 Carbohydrates. (a) The generalized structure of a monosaccharide (simple sugar). (b) and (d) The basic structures of a disaccharide (double sugar) and a polysaccharide (starch), respectively. (c) Formation and breakdown of the disaccharide sucrose by dehydration synthesis and hydrolysis, respectively: glucose + fructose ⇌ sucrose + water."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Carbohydrates at a glance",
+     "head": [
+      "Class",
+      "Examples",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Monosaccharides (simple sugars)",
+       "Glucose, fructose, galactose, ribose, deoxyribose",
+       "3–7 carbons; glucose = blood sugar, the universal cellular fuel; ribose and deoxyribose are part of nucleic acids"
+      ],
+      [
+       "Disaccharides (double sugars)",
+       "Sucrose (glucose-fructose), lactose (glucose-galactose), maltose (glucose-glucose)",
+       "Formed by dehydration synthesis; digested by hydrolysis"
+      ],
+      [
+       "Polysaccharides",
+       "Starch (plants), glycogen (animal muscle and liver)",
+       "Long, branching chains of glucose; insoluble, storage products; not sweet"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Functional group",
+       "fr": "Groupement fonctionnel",
+       "km": "ក្រុមមុខងារ"
+      },
+      {
+       "en": "Polymer",
+       "fr": "Polymère",
+       "km": "ប៉ូលីមែរ"
+      },
+      {
+       "en": "Monomer",
+       "fr": "Monomère",
+       "km": "ម៉ូណូមែរ"
+      },
+      {
+       "en": "Dehydration synthesis",
+       "fr": "Synthèse par déshydratation",
+       "km": "ការសំយោគដោយបាត់ទឹក"
+      },
+      {
+       "en": "Hydrolysis",
+       "fr": "Hydrolyse",
+       "km": "អ៊ីដ្រូលីស"
+      },
+      {
+       "en": "Carbohydrate",
+       "fr": "Glucide (hydrate de carbone)",
+       "km": "កាបូអ៊ីដ្រាត"
+      },
+      {
+       "en": "Monosaccharide",
+       "fr": "Monosaccharide",
+       "km": "ម៉ូណូសាខារីត"
+      },
+      {
+       "en": "Disaccharide",
+       "fr": "Disaccharide",
+       "km": "ឌីសាខារីត"
+      },
+      {
+       "en": "Polysaccharide",
+       "fr": "Polysaccharide",
+       "km": "ប៉ូលីសាខារីត"
+      },
+      {
+       "en": "Glucose",
+       "fr": "Glucose",
+       "km": "គ្លុយកូស"
+      },
+      {
+       "en": "Fructose",
+       "fr": "Fructose",
+       "km": "ហ្វ្រុកតូស"
+      },
+      {
+       "en": "Galactose",
+       "fr": "Galactose",
+       "km": "ហ្គាឡាក់តូស"
+      },
+      {
+       "en": "Ribose",
+       "fr": "Ribose",
+       "km": "រីបូស"
+      },
+      {
+       "en": "Deoxyribose",
+       "fr": "Désoxyribose",
+       "km": "ឌីអុកស៊ីរីបូស"
+      },
+      {
+       "en": "Sucrose",
+       "fr": "Saccharose",
+       "km": "ស៊ុយក្រូស"
+      },
+      {
+       "en": "Lactose",
+       "fr": "Lactose",
+       "km": "ឡាក់តូស"
+      },
+      {
+       "en": "Maltose",
+       "fr": "Maltose",
+       "km": "ម៉ាល់តូស"
+      },
+      {
+       "en": "Starch",
+       "fr": "Amidon",
+       "km": "ម្សៅ (ស្តាច)"
+      },
+      {
+       "en": "Glycogen",
+       "fr": "Glycogène",
+       "km": "គ្លីកូជែន"
+      },
+      {
+       "en": "Oxidation",
+       "fr": "Oxydation",
+       "km": "អុកស៊ីតកម្ម"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Which is the universal cellular fuel (“blood sugar”)?",
+     "opts": [
+      "Glucose",
+      "Sucrose",
+      "Starch",
+      "Ribose"
+     ],
+     "c": 0,
+     "tip": "Fructose and galactose are converted to glucose."
+    },
+    {
+     "t": "mcq",
+     "q": "Sucrose is made of…",
+     "opts": [
+      "glucose + fructose",
+      "glucose + galactose",
+      "glucose + glucose",
+      "fructose + galactose"
+     ],
+     "c": 0,
+     "tip": "Lactose = glucose + galactose; maltose = glucose + glucose."
+    },
+    {
+     "t": "mcq",
+     "q": "Which polysaccharide is stored in animal muscle and liver?",
+     "opts": [
+      "Glycogen",
+      "Starch",
+      "Cellulose",
+      "Sucrose"
+     ],
+     "c": 0,
+     "tip": "Starch is the plant storage polysaccharide."
+    },
+    {
+     "t": "mcq",
+     "q": "Joining two monosaccharides releases…",
+     "opts": [
+      "a water molecule",
+      "carbon dioxide",
+      "oxygen",
+      "an acid"
+     ],
+     "c": 0,
+     "tip": "Dehydration synthesis removes water at each bond."
+    },
+    {
+     "t": "mcq",
+     "q": "Digestion of a disaccharide into monosaccharides is…",
+     "opts": [
+      "hydrolysis",
+      "dehydration synthesis",
+      "oxidation",
+      "neutralization"
+     ],
+     "c": 0,
+     "tip": "Water is added to the bond."
+    },
+    {
+     "t": "tf",
+     "q": "Glucose is C6H12O6.",
+     "a": true,
+     "tip": "Hydrogen and oxygen are in about a 2:1 ratio, like water."
+    },
+    {
+     "t": "open",
+     "q": "What are the structural units, or building blocks, of carbohydrates? Of lipids?",
+     "a": "The structural units of carbohydrates are monosaccharides. Those of lipids are glycerol and fatty acids.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l10",
+   "title": "Lipids",
+   "icon": "🧈",
+   "sub": "pp. 70–73",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Lipids",
+     "blocks": [
+      {
+       "h": "Lipids"
+      },
+      {
+       "p": "Lipids, or fats, are a large and diverse group of organic compounds (table 2.5, p. 73). They enter the body in the form of meats, egg yolks, dairy products, and oils. The most abundant lipids in the body are triglycerides, phospholipids, and steroids. Like carbohydrates, all lipids contain carbon, hydrogen, and oxygen atoms, but in lipids, carbon and hydrogen atoms far outnumber oxygen atoms, as illustrated by the formula for a typical fat named tristearin, which is C57H110O6. Lipids are insoluble in water but readily dissolve in other lipids and in organic solvents such as alcohol and acetone."
+      },
+      {
+       "h": "Triglycerides"
+      },
+      {
+       "p": "The triglycerides (tri-glis′er-īdz), or neutral fats, are composed of two types of building blocks, fatty acids and glycerol. Their synthesis involves the attachment of three fatty acids to a single glycerol molecule. The result is an E-shaped molecule that resembles the tines of a fork (Figure 2.15a). Although the glycerol backbone is the same in all neutral fats, the fatty acid chains vary; this variation results in different kinds of neutral fats."
+      },
+      {
+       "p": "The length of a triglyceride’s fatty acid chains and their type of C—C bonds determine how solid the molecule is at a given temperature. Fatty acid chains with only single covalent bonds between carbon atoms are referred to as saturated fats. Their fatty acid chains are straight (Figure 2.16a, p. 72), and, at room temperature, the molecules of a saturated fat pack closely together, forming a solid; butter is an example. Fatty acids that contain one or more double bonds between carbon atoms are said to be unsaturated fats (monounsaturated and polyunsaturated, respectively). The double and triple bonds cause the fatty acid chains to kink (Figure 2.16b) so that they cannot pack closely enough to solidify. Hence, triglycerides with short fatty acid chains or unsaturated fatty acids are oils (liquid at room temperature). Plant lipids are typically oils. Examples include olive oil (rich in monounsaturated fats) and soybean and safflower oils, which contain a high percentage of polyunsaturated fatty acids. Longer fatty acid chains and more saturated fatty acids are common in animal fats, such as butterfat and the fat of meats, which are solid at room temperature. Of the two types of fatty acids, the unsaturated variety, especially olive oil, is more “heart healthy.”"
+      },
+      {
+       "p": "Trans fats, common in many margarines and baked products, are oils that have been solidified by the addition of hydrogen atoms at sites of double carbon bonds, which reduces those bonds to single carbon bonds. They increase the risk of heart disease by raising “bad” cholesterol and decreasing “good” cholesterol. In contrast, the omega-3 fatty acids, found naturally in cold-water fish, appear to decrease the risk of heart disease and some inflammatory diseases."
+      },
+      {
+       "p": "Triglycerides represent the body’s most abundant and concentrated source of usable energy. When they are oxidized, they yield large amounts of energy. They are stored chiefly in fat deposits beneath the skin and around body organs, where they help insulate the body and protect deeper body tissues from heat loss and injury."
+      },
+      {
+       "h": "Phospholipids"
+      },
+      {
+       "p": "Phospholipids (fos′fo-lip″idz) are similar to triglycerides. The major difference is that a phosphorus-containing group is always part of the molecule and takes the place of one of the fatty acid chains. Thus, phospholipids have two instead of three attached fatty acids (see Figure 2.15b)."
+      },
+      {
+       "p": "Because the phosphorus-containing portion (the “head”) bears a negative charge, phospholipids have special chemical properties and polarity. For example, the charged region is hydrophilic (“water loving”), meaning it attracts and interacts with water and ions. The fatty acid chains (the nonpolar “tail”) are hydrophobic (“water fearing”) and do not interact with polar or charged molecules. The presence of phospholipids in cell membranes allows cells to be selective about what may enter or leave."
+      },
+      {
+       "h": "Steroids"
+      },
+      {
+       "p": "Steroids are basically flat molecules formed of four interlocking carbon rings (see Figure 2.15c); thus, their structure differs quite a bit from that of other lipids. However, like fats, steroids are made largely of hydrogen and carbon atoms and are fat-soluble. The single most important steroid molecule is cholesterol. We ingest cholesterol in animal products such as meat, eggs, and cheese, and some is made by the liver, regardless of dietary intake."
+      },
+      {
+       "p": "Cholesterol has earned bad press because of its role in arteriosclerosis, but it is essential for human life. Cholesterol is found in cell membranes and is the raw material used to make vitamin D, steroid hormones (chemical signaling molecules in the body), and bile salts (which help break down fats during digestion). Although steroid hormones are present in the body in only small quantities, they are vital to homeostasis. Without sex hormones, reproduction would be impossible; and without the corticosteroids produced by the adrenal glands, the body would not survive."
+      },
+      {
+       "qa": [
+        "Triglycerides and phospholipids are similar. What is the major structural difference between them?",
+        "They both have a glycerol backbone and fatty acid chains. However, triglycerides have three attached fatty acid chains, whereas phospholipids have only two; the third is replaced by a negatively charged phosphate-containing group."
+       ]
+      },
+      {
+       "cap": "Figure 2.15 Lipids. (a) Triglycerides, or neutral fats, are synthesized by dehydration synthesis, and a water molecule is lost at each bond site: glycerol + 3 fatty acid chains → triglyceride (neutral fat) + 3 water molecules. (b) Structure of a typical phospholipid molecule (phosphatidylcholine): a glycerol backbone, two fatty acid chains (nonpolar tail) and a phosphorus-containing group (polar head). Notice that one fatty acid chain in (b) is unsaturated (has one or more C=C [double] bonds). (c) The generalized structure of cholesterol (the basis for all steroids made in the body): four interlocking carbon rings."
+      },
+      {
+       "cap": "Figure 2.16 Examples of saturated and unsaturated fats and fatty acids. (a) Saturated fat. At room temperature, the molecules of a saturated fat such as this butter are packed closely together, forming a solid. (b) Unsaturated fat. At room temperature, the molecules of an unsaturated fat such as this olive oil cannot pack together closely enough to solidify because of the kinks in some of their fatty acid chains."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 2.5 Representative Lipids Found in the Body",
+     "head": [
+      "Lipid type",
+      "Location / function"
+     ],
+     "rows": [
+      [
+       "Triglycerides (neutral fats)",
+       "Found in fat deposits (subcutaneous tissue and around organs); protect and insulate the body organs; the major source of stored energy in the body."
+      ],
+      [
+       "Phospholipids",
+       "Found in cell membranes; participate in the transport of lipids in plasma; abundant in the brain and the nervous tissue in general, where they help to form insulating white matter."
+      ],
+      [
+       "Steroids · Cholesterol",
+       "The basis of all body steroids."
+      ],
+      [
+       "Steroids · Bile salts",
+       "A breakdown product of cholesterol; released by the liver into the digestive tract, where they aid in fat digestion and absorption."
+      ],
+      [
+       "Steroids · Vitamin D",
+       "A fat-soluble vitamin produced in the skin on exposure to UV (ultraviolet) radiation (sunshine); necessary for normal bone growth and function."
+      ],
+      [
+       "Steroids · Sex hormones",
+       "Estrogen and progesterone (female hormones) and testosterone (a male hormone) produced from cholesterol; necessary for normal reproductive function; deficits result in sterility."
+      ],
+      [
+       "Steroids · Corticosteroids (adrenal cortical hormones)",
+       "Cortisol, a glucocorticoid, is a long-term antistress hormone that is necessary for life; aldosterone helps regulate salt and water balance in body fluids by targeting the kidneys."
+      ],
+      [
+       "Other · Fat-soluble vitamin A",
+       "Found in orange-pigmented vegetables (carrots) and fruits (tomatoes); part of the photoreceptor pigment involved in vision."
+      ],
+      [
+       "Other · Fat-soluble vitamin E",
+       "Taken in via plant products such as wheat germ and green leafy vegetables; may promote wound healing and contribute to fertility, but not proven in humans; an antioxidant; may help to neutralize free radicals (highly reactive particles believed to be involved in triggering some types of cancers)."
+      ],
+      [
+       "Other · Fat-soluble vitamin K",
+       "Made available largely by the action of intestinal bacteria; also prevalent in a wide variety of foods; necessary for proper clotting of blood."
+      ],
+      [
+       "Other · Prostaglandins",
+       "Derivatives of fatty acids found in cell membranes; various functions depending on the specific class, including stimulation of uterine contractions (thus inducing labor and miscarriages), regulation of blood pressure, and control of motility of the gastrointestinal tract; involved in inflammation."
+      ],
+      [
+       "Other · Lipoproteins",
+       "Lipoid and protein-based substances that transport fatty acids and cholesterol in the bloodstream; major varieties are high-density lipoproteins (HDLs) and low-density lipoproteins (LDLs)."
+      ],
+      [
+       "Other · Glycolipids",
+       "Component of cell membranes. Lipids associated with carbohydrate molecules that determine blood type, play a role in cell recognition or in recognition of foreign substances by immune cells."
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Lipid (fat)",
+       "fr": "Lipide (graisse)",
+       "km": "ខ្លាញ់ (លីពីត)"
+      },
+      {
+       "en": "Triglyceride (neutral fat)",
+       "fr": "Triglycéride (graisse neutre)",
+       "km": "ទ្រីគ្លីសេរីត"
+      },
+      {
+       "en": "Fatty acid",
+       "fr": "Acide gras",
+       "km": "អាស៊ីតខ្លាញ់"
+      },
+      {
+       "en": "Glycerol",
+       "fr": "Glycérol",
+       "km": "គ្លីសេរ៉ូល"
+      },
+      {
+       "en": "Saturated fat",
+       "fr": "Graisse saturée",
+       "km": "ខ្លាញ់ឆ្អែត"
+      },
+      {
+       "en": "Unsaturated fat",
+       "fr": "Graisse insaturée",
+       "km": "ខ្លាញ់មិនឆ្អែត"
+      },
+      {
+       "en": "Trans fat",
+       "fr": "Graisse trans",
+       "km": "ខ្លាញ់ត្រង់ស៍"
+      },
+      {
+       "en": "Omega-3 fatty acids",
+       "fr": "Acides gras oméga-3",
+       "km": "អាស៊ីតខ្លាញ់អូមេហ្គា-៣"
+      },
+      {
+       "en": "Phospholipid",
+       "fr": "Phospholipide",
+       "km": "ផូស្វូលីពីត"
+      },
+      {
+       "en": "Hydrophilic",
+       "fr": "Hydrophile",
+       "km": "ចូលចិត្តទឹក"
+      },
+      {
+       "en": "Hydrophobic",
+       "fr": "Hydrophobe",
+       "km": "ខ្លាចទឹក"
+      },
+      {
+       "en": "Steroid",
+       "fr": "Stéroïde",
+       "km": "ស្តេរ៉ូអ៊ីត"
+      },
+      {
+       "en": "Cholesterol",
+       "fr": "Cholestérol",
+       "km": "កូឡេស្តេរ៉ូល"
+      },
+      {
+       "en": "Bile salts",
+       "fr": "Sels biliaires",
+       "km": "អំបិលប្រមាត់"
+      },
+      {
+       "en": "Vitamin D",
+       "fr": "Vitamine D",
+       "km": "វីតាមីន D"
+      },
+      {
+       "en": "Corticosteroids",
+       "fr": "Corticostéroïdes",
+       "km": "កូទីកូស្តេរ៉ូអ៊ីត"
+      },
+      {
+       "en": "Cortisol",
+       "fr": "Cortisol",
+       "km": "កូទីសុល"
+      },
+      {
+       "en": "Aldosterone",
+       "fr": "Aldostérone",
+       "km": "អាល់ដូស្តេរ៉ូន"
+      },
+      {
+       "en": "Prostaglandin",
+       "fr": "Prostaglandine",
+       "km": "ប្រូស្តាក្លង់ឌីន"
+      },
+      {
+       "en": "Lipoprotein",
+       "fr": "Lipoprotéine",
+       "km": "លីពីប្រូតេអ៊ីន"
+      },
+      {
+       "en": "HDL (high-density lipoprotein)",
+       "fr": "HDL (lipoprotéine de haute densité)",
+       "km": "អេចឌីអិល"
+      },
+      {
+       "en": "LDL (low-density lipoprotein)",
+       "fr": "LDL (lipoprotéine de basse densité)",
+       "km": "អិលឌីអិល"
+      },
+      {
+       "en": "Glycolipid",
+       "fr": "Glycolipide",
+       "km": "គ្លីកូលីពីត"
+      },
+      {
+       "en": "Arteriosclerosis",
+       "fr": "Artériosclérose",
+       "km": "ជំងឺរឹងសរសៃឈាម"
+      },
+      {
+       "en": "Free radical",
+       "fr": "Radical libre",
+       "km": "រ៉ាឌីកាល់សេរី"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "A triglyceride is made of…",
+     "opts": [
+      "glycerol + 3 fatty acids",
+      "glycerol + 2 fatty acids + phosphate",
+      "4 carbon rings",
+      "amino acids"
+     ],
+     "c": 0,
+     "tip": "Phospholipids have 2 fatty acids + a phosphate group."
+    },
+    {
+     "t": "mcq",
+     "q": "Which lipids are found in cell membranes?",
+     "opts": [
+      "Phospholipids and cholesterol",
+      "Triglycerides only",
+      "Bile salts",
+      "Vitamin K"
+     ],
+     "c": 0,
+     "tip": "Phospholipids are the most abundant."
+    },
+    {
+     "t": "mcq",
+     "q": "Saturated fatty acid chains are…",
+     "opts": [
+      "straight and pack tightly (solid)",
+      "kinked (oils)",
+      "always liquid",
+      "made of amino acids"
+     ],
+     "c": 0,
+     "tip": "Unsaturated fatty acids have double bonds that cause kinks."
+    },
+    {
+     "t": "mcq",
+     "q": "Which is considered most “heart healthy”?",
+     "opts": [
+      "Unsaturated fats (e.g., olive oil)",
+      "Trans fats",
+      "Animal fat",
+      "Saturated fats"
+     ],
+     "c": 0,
+     "tip": "Trans fats raise “bad” cholesterol; omega-3 fatty acids decrease heart disease risk."
+    },
+    {
+     "t": "mcq",
+     "q": "The most important steroid is…",
+     "opts": [
+      "cholesterol",
+      "glycerol",
+      "glucose",
+      "lactose"
+     ],
+     "c": 0,
+     "tip": "It is the raw material for vitamin D, steroid hormones and bile salts."
+    },
+    {
+     "t": "mcq",
+     "q": "The phosphate-containing “head” of a phospholipid is…",
+     "opts": [
+      "hydrophilic",
+      "hydrophobic",
+      "a steroid",
+      "neutral fat"
+     ],
+     "c": 0,
+     "tip": "The fatty acid tails are hydrophobic."
+    },
+    {
+     "t": "open",
+     "q": "Which type(s) of lipid(s) is/are found in cellular membranes?",
+     "a": "Phospholipids and cholesterol are in cellular membranes; phospholipids are the most abundant.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Is the formation of glycogen from glucose an example of hydrolysis or dehydration synthesis?",
+     "a": "Dehydration synthesis.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l11",
+   "title": "Proteins",
+   "icon": "🥩",
+   "sub": "pp. 73–77",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Proteins",
+     "blocks": [
+      {
+       "h": "Proteins"
+      },
+      {
+       "li": [
+        "Differentiate fibrous proteins from globular proteins.",
+        "Define enzyme, and explain the role of enzymes."
+       ]
+      },
+      {
+       "p": "Proteins account for over 50 percent of the organic matter in the body, and they have the most varied functions of all organic molecules. Some are construction materials; others play vital roles in cell function. Like carbohydrates and lipids, all proteins contain carbon, oxygen, and hydrogen. In addition, they contain nitrogen and sometimes sulfur atoms as well."
+      },
+      {
+       "p": "The building blocks of proteins are small molecules called amino (ah-me′no) acids. Twenty varieties of amino acids are found in human proteins. All amino acids have an amine group (NH2), which gives them basic properties, and an acid group (COOH), which allows them to act as acids. In fact, all amino acids are identical except for a single group of atoms called their R-group (Figure 2.17). Differences in the R-groups make each amino acid chemically unique. For example, an extra acid group (COOH) in the R-group (such as in aspartic acid) makes the amino acid more acidic, and a sulfhydryl group (—SH) in the R-group (such as in cysteine) is often involved in stabilizing protein structure by binding to another amino acid within the same protein."
+      },
+      {
+       "p": "Amino acids are joined together in chains to form polypeptides (fewer than 50 amino acids); proteins (more than 50 amino acids); and large, complex proteins (50 to thousands of amino acids). Because each type of amino acid has distinct properties, the sequence in which they are bound together produces proteins that vary widely both in structure and function. To understand this more easily, think of the 20 amino acids as a 20-letter alphabet. The letters (amino acids) are used in specific combinations to form words (a protein). Just as a change in one letter of any word can produce a word with an entirely different meaning (flour → floor) or one that is nonsensical (flour → fluur), changes in amino acids (letters) or in their positions in the protein allow literally thousands of different protein molecules to be made."
+      },
+      {
+       "h": "Structural levels of proteins"
+      },
+      {
+       "p": "Proteins can be described in terms of four structural levels. The sequence of amino acids composing each amino acid chain is called the primary structure. This structure, which resembles a strand of amino acid “beads,” is the backbone of a protein molecule in which the chemical properties of each amino acid will affect how the protein folds (Figure 2.18a)."
+      },
+      {
+       "p": "Most proteins do not function as simple, linear chains of amino acids. Instead, they twist or bend upon themselves to form a more complex secondary structure. The most common secondary structure is the alpha (a)-helix, which resembles a metal spring (Figure 2.18b). The α-helix is formed by coiling of the primary chain and is stabilized by hydrogen bonds. Hydrogen bonds in α-helices always link different parts of the same chain together. In another type of secondary structure, the beta (b)-pleated sheet, the primary polypeptide chains do not coil, but are linked side by side by hydrogen bonds to form a pleated, ribbonlike structure that resembles the pleats of a skirt or a sheet of paper folded into a fan (see Figure 2.18b). In this type of secondary structure, the hydrogen bonds may link together different polypeptide chains as well as different parts of the same chain that has folded back on itself."
+      },
+      {
+       "p": "Many proteins have tertiary structure (ter′she-a″re), the next higher level of complexity. Tertiary structure is achieved when α-helical or β-pleated regions of the amino acid chain fold upon one another to produce a compact ball-like, or globular, protein (Figure 2.18c). The unique structure is maintained by covalent and hydrogen bonds between amino acids that are often far apart in the primary chain. Finally, when two or more amino acid chains (polypeptide chains) combine in a regular manner to form a complex protein, the protein has quaternary (kwah′ter-na″re) structure (Figure 2.18d)."
+      },
+      {
+       "p": "Although a protein with tertiary or quaternary structure looks a bit like a crumpled ball of tin foil, the final structure of any protein is very specific and is dictated by its primary structure. In other words, the types and positions of amino acids in the protein backbone determine where hydrogen bonds can form to keep water-loving (hydrophilic) amino acids near the surface and water-fearing (hydrophobic) amino acids buried in the protein’s core so the protein remains water-soluble."
+      },
+      {
+       "h": "Fibrous and globular proteins"
+      },
+      {
+       "p": "Based on their overall shape and structure, proteins are classed as either fibrous or globular proteins (Figure 2.19). The strandlike fibrous proteins, also called structural proteins, appear most often in body structures. Some exhibit only secondary structure, but most have tertiary or even quaternary structure. They are very important in binding structures together and providing strength in certain body tissues. For example, collagen (kol′ah-jen) is found in bones, cartilage, and tendons and is the most abundant protein in the body (Figure 2.19a). Keratin (ker′ah-tin) is the structural protein of hair and nails and the material that makes skin tough."
+      },
+      {
+       "p": "Globular proteins are mobile, generally compact, spherical molecules that have at least tertiary structure. These water-soluble proteins play crucial roles in virtually all biological processes. Because they do things rather than just form structures, they are also called functional proteins; the scope of their activities is remarkable (Table 2.6). For example, some proteins called antibodies help to provide immunity; others (hormones) help to regulate growth and development. Still others, called enzymes (en′zīmz), regulate essentially every chemical reaction that goes on within the body. The oxygen-carrying protein hemoglobin is an example of a globular protein with quaternary structure (Figure 2.19b)."
+      },
+      {
+       "p": "The fibrous structural proteins are exceptionally stable, but the globular functional proteins are quite the opposite. Hydrogen bonds are critically important in maintaining their structure, but hydrogen bonds are fragile and are easily broken by heat and excesses of pH. When their three-dimensional structures are destroyed, the proteins are said to be denatured and can no longer perform their physiological roles. Why? Their function depends on their specific three-dimensional shapes. Hemoglobin becomes totally unable to bind and transport oxygen when blood pH becomes too acidic, as we stated earlier. Pepsin, a protein-digesting enzyme that acts in the stomach, is inactivated by alkaline pH. In each case, the improper pH has destroyed the structure required for function."
+      },
+      {
+       "p": "Because enzymes are important in the functioning of all body cells, we consider these incredibly complex molecules here."
+      },
+      {
+       "qa": [
+        "What is the importance of the R-groups?",
+        "The R-groups make each type of amino acid functionally unique."
+       ]
+      },
+      {
+       "cap": "Figure 2.17 Amino acid structures. (a) Generalized structure of all amino acids: an amine (basic) group (NH2), an acid group (COOH) and an R group. All amino acids have both an amine group and an acid group; they differ only in the atomic makeup of their R-groups. (b) Glycine is the simplest amino acid. (c) Aspartic acid (an acidic amino acid) has an acid group (—COOH) in the R group. (d) Lysine (a basic amino acid) has an amine group (—NH2) in the R group. (e) Cysteine (a basic amino acid) has a sulfhydryl (—SH) group in the R group."
+      },
+      {
+       "cap": "Figure 2.18 The four levels of protein structure. (a) Primary structure: a protein’s primary structure is the unique sequence of amino acids in the polypeptide chain. (b) Secondary structure: two types of secondary structure are the alpha-helix and beta-pleated sheet; secondary structure is reinforced by hydrogen bonds. (c) Tertiary structure: the overall three-dimensional shape of the polypeptide or protein; it is reinforced by chemical bonds between the R-groups of amino acids in different regions of the protein chain. (d) Quaternary structure: some proteins consist of two or more polypeptide chains. For example, four polypeptides construct the protein hemoglobin, a blood protein. (Protein if > 50 amino acids or polypeptide if < 50 amino acids.)"
+      },
+      {
+       "cap": "Figure 2.19 General structure of (a) a fibrous protein and (b) a globular protein. (a) Triple helix of collagen (a fibrous or structural protein). (b) Hemoglobin molecule composed of the protein globin and attached heme groups. (Globin is a globular, or functional, protein.)"
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 2.6 Representative Classes of Functional Proteins",
+     "head": [
+      "Functional class",
+      "Role(s) in the body"
+     ],
+     "rows": [
+      [
+       "Antibodies (immunoglobulins)",
+       "Highly specialized proteins that recognize, bind with, and inactivate bacteria, toxins, and some viruses; function in the immune response, which helps protect the body from “invading” foreign substances."
+      ],
+      [
+       "Hormones",
+       "Help to regulate growth and development. Examples include: growth hormone—an anabolic hormone necessary for optimal growth; insulin—helps regulate blood sugar levels; nerve growth factor—guides the growth of neurons in the development of the nervous system."
+      ],
+      [
+       "Transport proteins",
+       "Hemoglobin transports oxygen in the blood; other transport proteins in the blood carry iron, cholesterol, or other substances."
+      ],
+      [
+       "Enzymes (catalysts)",
+       "Essential to virtually every biochemical reaction in the body; increase the rates of chemical reactions by at least a millionfold; in their absence (or destruction), biochemical reactions cease."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Four levels of protein structure",
+     "head": [
+      "Level",
+      "What it is",
+      "Held together by"
+     ],
+     "rows": [
+      [
+       "Primary",
+       "Sequence of amino acids in the chain (“beads”)",
+       "Covalent (peptide) bonds"
+      ],
+      [
+       "Secondary",
+       "Alpha (α)-helix (spring) or beta (β)-pleated sheet",
+       "Hydrogen bonds"
+      ],
+      [
+       "Tertiary",
+       "Compact ball-like (globular) folding of the chain",
+       "Covalent and hydrogen bonds between amino acids often far apart"
+      ],
+      [
+       "Quaternary",
+       "Two or more polypeptide chains combined (e.g., hemoglobin)",
+       "Bonds between chains"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Protein",
+       "fr": "Protéine",
+       "km": "ប្រូតេអ៊ីន"
+      },
+      {
+       "en": "Amino acid",
+       "fr": "Acide aminé",
+       "km": "អាស៊ីតអាមីណេ"
+      },
+      {
+       "en": "Amine group",
+       "fr": "Groupement amine",
+       "km": "ក្រុមអាមីន"
+      },
+      {
+       "en": "Acid group (carboxyl)",
+       "fr": "Groupement acide (carboxyle)",
+       "km": "ក្រុមអាស៊ីត"
+      },
+      {
+       "en": "R-group",
+       "fr": "Groupement R (chaîne latérale)",
+       "km": "ក្រុម R"
+      },
+      {
+       "en": "Polypeptide",
+       "fr": "Polypeptide",
+       "km": "ប៉ូលីប៉ិបទីត"
+      },
+      {
+       "en": "Primary structure",
+       "fr": "Structure primaire",
+       "km": "រចនាសម្ព័ន្ធបឋម"
+      },
+      {
+       "en": "Secondary structure",
+       "fr": "Structure secondaire",
+       "km": "រចនាសម្ព័ន្ធទុតិយ"
+      },
+      {
+       "en": "Alpha helix",
+       "fr": "Hélice alpha",
+       "km": "ហេលីកអាល់ហ្វា"
+      },
+      {
+       "en": "Beta-pleated sheet",
+       "fr": "Feuillet bêta plissé",
+       "km": "ក្រដាសបត់បេតា"
+      },
+      {
+       "en": "Tertiary structure",
+       "fr": "Structure tertiaire",
+       "km": "រចនាសម្ព័ន្ធតតិយ"
+      },
+      {
+       "en": "Quaternary structure",
+       "fr": "Structure quaternaire",
+       "km": "រចនាសម្ព័ន្ធចតុត្ថ"
+      },
+      {
+       "en": "Fibrous (structural) protein",
+       "fr": "Protéine fibreuse (structurale)",
+       "km": "ប្រូតេអ៊ីនសរសៃ (រចនាសម្ព័ន្ធ)"
+      },
+      {
+       "en": "Globular (functional) protein",
+       "fr": "Protéine globulaire (fonctionnelle)",
+       "km": "ប្រូតេអ៊ីនសាច់ (មុខងារ)"
+      },
+      {
+       "en": "Collagen",
+       "fr": "Collagène",
+       "km": "កូឡាជែន"
+      },
+      {
+       "en": "Keratin",
+       "fr": "Kératine",
+       "km": "កេរ៉ាទីន"
+      },
+      {
+       "en": "Antibody",
+       "fr": "Anticorps",
+       "km": "អង់ទីករ"
+      },
+      {
+       "en": "Hormone",
+       "fr": "Hormone",
+       "km": "អ័រម៉ូន"
+      },
+      {
+       "en": "Hemoglobin",
+       "fr": "Hémoglobine",
+       "km": "ហេម៉ូក្លូប៊ីន"
+      },
+      {
+       "en": "Denatured",
+       "fr": "Dénaturée",
+       "km": "បាត់បង់រចនាសម្ព័ន្ធ"
+      },
+      {
+       "en": "Pepsin",
+       "fr": "Pepsine",
+       "km": "ប៉ិបស៊ីន"
+      },
+      {
+       "en": "Hydrophilic",
+       "fr": "Hydrophile",
+       "km": "ចូលចិត្តទឹក"
+      },
+      {
+       "en": "Hydrophobic",
+       "fr": "Hydrophobe",
+       "km": "ខ្លាចទឹក"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The building blocks of proteins are…",
+     "opts": [
+      "amino acids",
+      "monosaccharides",
+      "fatty acids",
+      "nucleotides"
+     ],
+     "c": 0,
+     "tip": "There are 20 amino acids in human proteins."
+    },
+    {
+     "t": "mcq",
+     "q": "What makes each amino acid chemically unique?",
+     "opts": [
+      "Its R-group",
+      "Its amine group",
+      "Its acid group",
+      "Its nitrogen"
+     ],
+     "c": 0,
+     "tip": "All amino acids have the same amine and acid groups."
+    },
+    {
+     "t": "mcq",
+     "q": "The most abundant protein in the body (bones, cartilage, tendons) is…",
+     "opts": [
+      "collagen",
+      "keratin",
+      "hemoglobin",
+      "insulin"
+     ],
+     "c": 0,
+     "tip": "Keratin is in hair, nails and skin."
+    },
+    {
+     "t": "mcq",
+     "q": "The alpha-helix and beta-pleated sheet are examples of…",
+     "opts": [
+      "secondary structure",
+      "primary structure",
+      "quaternary structure",
+      "enzymes"
+     ],
+     "c": 0,
+     "tip": "Stabilized by hydrogen bonds."
+    },
+    {
+     "t": "mcq",
+     "q": "Which proteins are called functional proteins?",
+     "opts": [
+      "Globular proteins",
+      "Fibrous proteins",
+      "Collagen only",
+      "Keratin only"
+     ],
+     "c": 0,
+     "tip": "They do things (enzymes, antibodies, hormones, hemoglobin)."
+    },
+    {
+     "t": "mcq",
+     "q": "Heat and extreme pH can…",
+     "opts": [
+      "denature globular proteins",
+      "strengthen hydrogen bonds",
+      "create amino acids",
+      "make collagen"
+     ],
+     "c": 0,
+     "tip": "Hydrogen bonds are fragile; a denatured protein cannot perform its function."
+    },
+    {
+     "t": "mcq",
+     "q": "Which level of protein structure is dictated by the sequence of amino acids?",
+     "opts": [
+      "All final shapes are dictated by primary structure",
+      "Only quaternary",
+      "Only secondary",
+      "None"
+     ],
+     "c": 0,
+     "tip": "The types and positions of amino acids determine where bonds can form."
+    },
+    {
+     "t": "open",
+     "q": "What is the primary structure of proteins?",
+     "a": "A chain of amino acids.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which is more important for building body structures, fibrous or globular proteins?",
+     "a": "Fibrous proteins.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l12",
+   "title": "Enzymes and Enzyme Activity",
+   "icon": "🔑",
+   "sub": "pp. 77–78",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Enzymes and Enzyme Activity",
+     "blocks": [
+      {
+       "h": "Enzymes and enzyme activity"
+      },
+      {
+       "p": "Enzymes are functional proteins that act as biological catalysts. A catalyst is a substance that increases the rate of a chemical reaction without becoming part of the product or being changed itself. Enzymes can accomplish this feat because they have unique regions called active sites on their surfaces. These sites “fit” and interact chemically with other molecules of complementary shape and charge called substrates (Figure 2.20). While the substrates are bound to the enzyme’s active site, producing a structure called an enzyme-substrate complex, they undergo structural changes that result in a new product. Whereas some enzymes build larger molecules, others break things into smaller pieces or simply modify a substrate. Once the reaction has occurred, the enzyme releases the product. Because enzymes are not changed during the reaction, they are reusable, and the cells need only small amounts of each enzyme. Think of scissors cutting paper. The scissors (the enzyme) are unchanged while the paper (the substrate) is “cut” to become the product. The scissors are reusable and go on to “cut” other paper."
+      },
+      {
+       "p": "Enzymes are capable of catalyzing millions of reactions each minute. However, they do more than just increase the speed of chemical reactions; they also determine just which reactions are possible at a particular time. No enzyme, no reaction! Enzymes can be compared to a bellows used to fan a sluggish fire into flaming activity. Without enzymes, biochemical reactions would occur far too slowly to sustain life."
+      },
+      {
+       "p": "Although there are hundreds of different kinds of enzymes in body cells, they are very specific in their activities, each controlling only one (or a small group of) chemical reaction(s) and acting only on specific molecules. Most enzymes are named according to the specific type of reaction they catalyze. For example, hydrolases add water, and oxidases cause oxidation. (In most cases, you can recognize an enzyme by the suffix -ase in its name.)"
+      },
+      {
+       "p": "The activity of different enzymes is controlled in different ways. Many enzymes are produced in an inactive form and must be activated in some way before they can function. In other cases, enzymes are inactivated immediately after they have performed their catalytic function. Both events are true of enzymes that promote blood clotting when a blood vessel has been damaged. If this were not so, large numbers of unneeded and potentially lethal blood clots would be formed."
+      },
+      {
+       "cap": "Figure 2.20 A simplified view of enzyme action. 1 Substrates (S), e.g., simple sugars, bind at the active site of the enzyme (E), temporarily forming an enzyme-substrate complex (E-S). 2 The E-S complex undergoes structural changes that form the product (P), e.g., a disaccharide: energy is absorbed; a bond is formed by dehydration synthesis; water (H2O) is released. 3 The enzyme releases the product of the reaction."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Enzyme",
+       "fr": "Enzyme",
+       "km": "អង់ស៊ីម"
+      },
+      {
+       "en": "Catalyst",
+       "fr": "Catalyseur",
+       "km": "កាតាលីករ"
+      },
+      {
+       "en": "Active site",
+       "fr": "Site actif",
+       "km": "កន្លែងសកម្ម"
+      },
+      {
+       "en": "Substrate",
+       "fr": "Substrat",
+       "km": "សារធាតុដើម (សាប់ស្ត្រាត)"
+      },
+      {
+       "en": "Enzyme-substrate complex",
+       "fr": "Complexe enzyme-substrat",
+       "km": "សមាសធាតុអង់ស៊ីម-សារធាតុដើម"
+      },
+      {
+       "en": "Product",
+       "fr": "Produit",
+       "km": "ផលិតផល"
+      },
+      {
+       "en": "Hydrolase",
+       "fr": "Hydrolase",
+       "km": "អ៊ីដ្រូឡាស"
+      },
+      {
+       "en": "Oxidase",
+       "fr": "Oxydase",
+       "km": "អុកស៊ីដាស"
+      },
+      {
+       "en": "Blood clotting",
+       "fr": "Coagulation du sang",
+       "km": "ការកកឈាម"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "An enzyme is…",
+     "opts": [
+      "a biological catalyst (a functional protein)",
+      "a lipid",
+      "a carbohydrate",
+      "a nucleic acid"
+     ],
+     "c": 0,
+     "tip": "It speeds up reactions without being changed."
+    },
+    {
+     "t": "mcq",
+     "q": "Enzymes recognize substrates because…",
+     "opts": [
+      "their active sites fit molecules of complementary shape and charge",
+      "they are sweet",
+      "they are acids",
+      "they float"
+     ],
+     "c": 0,
+     "tip": "Think of scissors cutting paper."
+    },
+    {
+     "t": "mcq",
+     "q": "Which suffix usually identifies an enzyme?",
+     "opts": [
+      "-ase",
+      "-ose",
+      "-ide",
+      "-ine"
+     ],
+     "c": 0,
+     "tip": "E.g., hydrolases, oxidases."
+    },
+    {
+     "t": "tf",
+     "q": "Enzymes are used up in the reaction they catalyze.",
+     "a": false,
+     "tip": "They are not changed; they are reusable, so cells need only small amounts."
+    },
+    {
+     "t": "tf",
+     "q": "Many enzymes are made in an inactive form and must be activated.",
+     "a": true,
+     "tip": "E.g., enzymes that promote blood clotting."
+    },
+    {
+     "t": "open",
+     "q": "How does an enzyme recognize its substrate(s)?",
+     "a": "The enzyme is able to specifically bind with its substrate(s).",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Enzymes are very specific. What does “No enzyme, no reaction!” mean?",
+     "a": "Enzymes do more than speed up chemical reactions; they also determine which reactions are possible at a particular time. Without enzymes, biochemical reactions would occur far too slowly to sustain life.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c2_l13",
+   "title": "Nucleic Acids and ATP",
+   "icon": "🧬",
+   "sub": "pp. 78–81",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Nucleic Acids and ATP",
+     "blocks": [
+      {
+       "h": "Nucleic acids"
+      },
+      {
+       "li": [
+        "Compare and contrast the structures and functions of DNA and RNA.",
+        "Explain the importance of ATP in the body."
+       ]
+      },
+      {
+       "p": "The role of nucleic (nu-kle′ik) acids is fundamental: They make up your genes, which provide the basic blueprint of life. They not only determined what type of organism you would be, but also directed your growth and development—and they did this largely by dictating protein structure. (Remember that enzymes, which catalyze all the chemical reactions that occur in the body, are proteins.)"
+      },
+      {
+       "p": "Nucleic acids, composed of carbon, oxygen, hydrogen, nitrogen, and phosphorus atoms, are the largest biological molecules in the body. Their building blocks, nucleotides (nu′kle-o-tīdz), are quite complex. Each consists of three basic parts: (1) a nitrogen-containing base, (2) a pentose (5-carbon) sugar, and (3) a phosphate group (Figure 2.21a and b)."
+      },
+      {
+       "p": "The bases come in five varieties: adenine (A), guanine (G), cytosine (C), thymine (T), and uracil (U). A and G are large, nitrogen-containing bases made up of two carbon rings, whereas C, T and U are smaller, single-ring structures. The nucleotides are named according to the base they contain: A-containing bases are adenine nucleotides, C-containing bases are cytosine nucleotides, and so on."
+      },
+      {
+       "p": "The two major kinds of nucleic acids are deoxyribonucleic (de-ok″si-ri″bo-nu-kle′ik) acid (DNA) and ribonucleic acid (RNA). DNA and RNA differ in many respects. DNA is the genetic material found within the cell nucleus (the control center of the cell). It has two fundamental roles: (1) It replicates itself exactly before a cell can divide, thus ensuring that every body cell gets an identical copy of the genetic information; and (2) it provides the instructions for building every protein in the body. For the most part, RNA functions outside the nucleus and can be considered the “molecular assistant” of DNA; that is, RNA carries out the orders for protein synthesis issued by DNA."
+      },
+      {
+       "p": "Although both DNA and RNA are formed when nucleotides join together, their final structures are different. DNA is a long double chain of nucleotides (Figure 2.21c and d). Its bases are A, G, T, and C, and its sugar is deoxyribose. Its two nucleotide chains are held together by hydrogen bonds between the bases, forming a ladderlike molecule. Alternating sugar and phosphate molecules form the “uprights” of the ladder, called the sugar-phosphate backbone, and each “rung” is formed by two joined bases (one base pair). Binding between the bases is very specific: A always binds to T, and G always binds to C. Thus, A and T are said to be complementary bases, as are C and G. Therefore, a sequence of ACTGA on one nucleotide chain would be bound to the complementary sequence TGACT on the other nucleotide strand. The whole molecule is then coiled into a spiral-staircase-like structure called a double helix."
+      },
+      {
+       "p": "Whereas DNA is double-stranded, RNA molecules are single nucleotide strands. The RNA bases are A, G, C, and U (U replaces the T found in DNA), and its sugar is ribose instead of deoxyribose. Three major varieties of RNA exist— messenger, transfer, and ribosomal RNA—and each has a specific role to play in carrying out DNA’s instructions for building proteins."
+      },
+      {
+       "p": "Messenger RNA (mRNA) carries the information for building the protein from the DNA to the ribosomes, the protein-synthesizing sites. Transfer RNA (tRNA) ferries amino acids to the ribosomes. Ribosomal RNA (rRNA) forms part of the ribosomes, where it oversees the translation of the message and the binding together of amino acids to form the proteins. (We describe protein synthesis in greater detail in Chapter 3.)"
+      },
+      {
+       "h": "Adenosine triphosphate (ATP)"
+      },
+      {
+       "p": "The synthesis of adenosine triphosphate (ah-den′o-sēn tri-fos′fāt), or ATP, is all-important because it provides a form of chemical energy that all body cells can use. Without ATP, molecules cannot be made or broken down, cells cannot maintain their membrane boundaries, and all life processes grind to a halt."
+      },
+      {
+       "p": "Although glucose is the most important fuel for body cells, none of the chemical energy contained in its bonds can be used directly to power cellular work. Instead, energy is released as glucose is oxidized, and it is captured and stored in the bonds of ATP molecules as small packets of energy. Compare glucose and ATP to crude oil and gasoline: While oil stores lots of energy, it cannot be used directly to power a car without first being refined into gasoline."
+      },
+      {
+       "p": "Structurally, ATP is a modified RNA nucleotide; it consists of an adenine base, ribose sugar, and three phosphate groups instead of one (Figure 2.22a). The phosphate groups are attached by unique chemical bonds called high-energy phosphate bonds. These bonds are high energy because the phosphate groups are negatively charged and the like charges repel one another, generating tension at these sites. As ATP is used to provide cellular energy, adenosine diphosphate (ADP) accumulates (Figure 2.22b), and ATP supplies are replenished by oxidation of food fuels. Essentially, the same amount of energy must be captured and used to reattach a phosphate group to ADP (that is, to reverse the reaction) as is liberated when the terminal phosphate is removed from ATP."
+      },
+      {
+       "p": "When the high-energy bonds of ATP are broken by hydrolysis, energy is liberated and can be used immediately by the cell to do work or power a particular activity—such as driving chemical reactions, transporting solutes across the membrane, or, in the case of muscle cells, contracting (Figure 2.23). ATP can be compared to a tightly coiled spring that is ready to uncoil with tremendous"
+      },
+      {
+       "p": "energy when the “catch” is released. The consequence of breaking its terminal phosphate bond can be represented as follows:"
+      },
+      {
+       "p": "ATP (adenosine triphosphate) ⇌ ADP (adenosine diphosphate) + Pi (inorganic phosphate) + E (energy)"
+      },
+      {
+       "cap": "Figure 2.21 Structure of DNA. (a) The unit of DNA, the nucleotide, is composed of a deoxyribose sugar molecule linked to a phosphate group. A nitrogen-containing base is attached to the sugar. The nucleotide illustrated, both in its (a) chemical and (b) diagrammatic structures, contains the base adenine. (c) Computer-generated image of DNA. (d) Diagrammatic structure of a DNA molecule—two nucleotide chains coiled into a double helix. The “backbones” of DNA are formed by alternating sugar and phosphate molecules. The “rungs” are formed by complementary bases (A to T, G to C) bound by two or three hydrogen bonds, respectively."
+      },
+      {
+       "cap": "Figure 2.22 ATP—structure and hydrolysis. (a) The structure of ATP (adenosine triphosphate): adenine base, ribose sugar, three phosphate groups; high-energy phosphate bonds are indicated by a red ~. (b) Hydrolysis of ATP to yield ADP (adenosine diphosphate) and inorganic phosphate (Pi) plus energy."
+      },
+      {
+       "cap": "Figure 2.23 Three examples of how ATP drives cellular work. The high-energy bonds of ATP release energy for use by the cell when they are broken. ATP is regenerated (phosphate is again bound to ADP) as energy is released by the oxidation of food fuels and captured in the third high-energy bond. (a) Chemical work: ATP provides the energy needed to drive energy-absorbing chemical reactions. (b) Transport work: ATP drives the transport of certain solutes (amino acids, for example) across cell membranes. (c) Mechanical work: ATP activates contractile proteins in muscle cells so that the cells can shorten and perform mechanical work."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "DNA versus RNA",
+     "head": [
+      "Feature",
+      "DNA",
+      "RNA"
+     ],
+     "rows": [
+      [
+       "Strands",
+       "Double-stranded (double helix)",
+       "Single-stranded"
+      ],
+      [
+       "Sugar",
+       "Deoxyribose",
+       "Ribose"
+      ],
+      [
+       "Bases",
+       "A, G, C, T",
+       "A, G, C, U (U replaces T)"
+      ],
+      [
+       "Location",
+       "Cell nucleus (genetic material)",
+       "Mainly outside the nucleus"
+      ],
+      [
+       "Role",
+       "Replicates itself; instructions for building every protein",
+       "“Molecular assistant”: carries out DNA’s orders for protein synthesis (mRNA, tRNA, rRNA)"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Nucleic acid",
+       "fr": "Acide nucléique",
+       "km": "អាស៊ីតនុយក្លេអ៊ីក"
+      },
+      {
+       "en": "Gene",
+       "fr": "Gène",
+       "km": "ហ្សែន"
+      },
+      {
+       "en": "Nucleotide",
+       "fr": "Nucléotide",
+       "km": "នុយក្លេអូទីត"
+      },
+      {
+       "en": "Nitrogen-containing base",
+       "fr": "Base azotée",
+       "km": "បាសមានអាសូត"
+      },
+      {
+       "en": "Pentose sugar",
+       "fr": "Pentose (sucre à 5 carbones)",
+       "km": "ស្ករប៉ង់តូស"
+      },
+      {
+       "en": "Phosphate group",
+       "fr": "Groupement phosphate",
+       "km": "ក្រុមផូស្វាត"
+      },
+      {
+       "en": "Adenine (A)",
+       "fr": "Adénine (A)",
+       "km": "អាដេនីន"
+      },
+      {
+       "en": "Guanine (G)",
+       "fr": "Guanine (G)",
+       "km": "ហ្គូអានីន"
+      },
+      {
+       "en": "Cytosine (C)",
+       "fr": "Cytosine (C)",
+       "km": "ស៊ីតូស៊ីន"
+      },
+      {
+       "en": "Thymine (T)",
+       "fr": "Thymine (T)",
+       "km": "ទីមីន"
+      },
+      {
+       "en": "Uracil (U)",
+       "fr": "Uracile (U)",
+       "km": "អ៊ុយរ៉ាស៊ីល"
+      },
+      {
+       "en": "DNA (deoxyribonucleic acid)",
+       "fr": "ADN (acide désoxyribonucléique)",
+       "km": "ឌីអិនអេ"
+      },
+      {
+       "en": "RNA (ribonucleic acid)",
+       "fr": "ARN (acide ribonucléique)",
+       "km": "អេអ៊ែនអេ"
+      },
+      {
+       "en": "Double helix",
+       "fr": "Double hélice",
+       "km": "ហេលីកទ្វេ"
+      },
+      {
+       "en": "Complementary bases",
+       "fr": "Bases complémentaires",
+       "km": "បាសបំពេញគ្នា"
+      },
+      {
+       "en": "Sugar-phosphate backbone",
+       "fr": "Squelette sucre-phosphate",
+       "km": "ឆ្អឹងខ្នងស្ករ-ផូស្វាត"
+      },
+      {
+       "en": "Messenger RNA (mRNA)",
+       "fr": "ARN messager (ARNm)",
+       "km": "អេអ៊ែនអេនាំសារ"
+      },
+      {
+       "en": "Transfer RNA (tRNA)",
+       "fr": "ARN de transfert (ARNt)",
+       "km": "អេអ៊ែនអេដឹកជញ្ជូន"
+      },
+      {
+       "en": "Ribosomal RNA (rRNA)",
+       "fr": "ARN ribosomique (ARNr)",
+       "km": "អេអ៊ែនអេរីបូសូម"
+      },
+      {
+       "en": "Ribosome",
+       "fr": "Ribosome",
+       "km": "រីបូសូម"
+      },
+      {
+       "en": "ATP (adenosine triphosphate)",
+       "fr": "ATP (adénosine triphosphate)",
+       "km": "អេធីភី"
+      },
+      {
+       "en": "ADP (adenosine diphosphate)",
+       "fr": "ADP (adénosine diphosphate)",
+       "km": "អេឌីភី"
+      },
+      {
+       "en": "High-energy phosphate bond",
+       "fr": "Liaison phosphate à haute énergie",
+       "km": "ចំណងផូស្វាតថាមពលខ្ពស់"
+      },
+      {
+       "en": "Inorganic phosphate (Pi)",
+       "fr": "Phosphate inorganique (Pi)",
+       "km": "ផូស្វាតអសរីរាង្គ"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "A nucleotide consists of…",
+     "opts": [
+      "a nitrogen-containing base, a pentose sugar and a phosphate group",
+      "an amino acid and glycerol",
+      "three fatty acids",
+      "a sugar only"
+     ],
+     "c": 0,
+     "tip": "Nucleotides are named by their base."
+    },
+    {
+     "t": "mcq",
+     "q": "In DNA, adenine (A) always pairs with…",
+     "opts": [
+      "thymine (T)",
+      "guanine (G)",
+      "cytosine (C)",
+      "uracil (U)"
+     ],
+     "c": 0,
+     "tip": "A–T and G–C. In RNA, U replaces T."
+    },
+    {
+     "t": "mcq",
+     "q": "The sequence ACTGA on one DNA strand pairs with…",
+     "opts": [
+      "TGACT",
+      "ACTGA",
+      "UGACU",
+      "CAGTC"
+     ],
+     "c": 0,
+     "tip": "Complementary: A–T, C–G, T–A, G–C, A–T."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sugar is in RNA?",
+     "opts": [
+      "Ribose",
+      "Deoxyribose",
+      "Glucose",
+      "Sucrose"
+     ],
+     "c": 0,
+     "tip": "DNA has deoxyribose."
+    },
+    {
+     "t": "mcq",
+     "q": "Which RNA carries amino acids to the ribosome?",
+     "opts": [
+      "tRNA",
+      "mRNA",
+      "rRNA",
+      "DNA"
+     ],
+     "c": 0,
+     "tip": "mRNA carries the message; rRNA forms part of ribosomes."
+    },
+    {
+     "t": "mcq",
+     "q": "The immediate usable energy currency of all body cells is…",
+     "opts": [
+      "ATP",
+      "glucose",
+      "DNA",
+      "cholesterol"
+     ],
+     "c": 0,
+     "tip": "Energy from glucose is captured in the bonds of ATP."
+    },
+    {
+     "t": "mcq",
+     "q": "Hydrolysis of ATP produces…",
+     "opts": [
+      "ADP + Pi + energy",
+      "glucose",
+      "amino acids",
+      "DNA"
+     ],
+     "c": 0,
+     "tip": "Energy is released by breaking the terminal high-energy phosphate bond."
+    },
+    {
+     "t": "multi",
+     "q": "Which bases are found in RNA?",
+     "opts": [
+      "A",
+      "G",
+      "C",
+      "U",
+      "T"
+     ],
+     "cs": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "tip": "T is found in DNA, replaced by U in RNA."
+    },
+    {
+     "t": "open",
+     "q": "How do DNA and RNA differ from each other in the kinds of bases and sugars they contain?",
+     "a": "DNA contains the bases A, T, G, and C, and the sugar deoxyribose. RNA contains the bases A, G, C, and U, and its sugar is ribose.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What is the vital importance of ATP to body cells?",
+     "a": "ATP is the immediately useful form of energy for all body cells.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c2_l14",
+   "title": "Focus on Careers: Pharmacy Technician",
+   "icon": "💊",
+   "sub": "p. 82",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Focus on Careers: Pharmacy Technician",
+     "blocks": [
+      {
+       "cap": "To recognize how medications affect patients, pharmacy technicians need a thorough understanding of anatomy and physiology."
+      },
+      {
+       "p": "When most people get a new medication, they open up the package and toss out the little pamphlet that goes into detail about how the medication works. Not Chris Green. “I love reading the package inserts,” says Green, the lead pharmacy technician at a CVS drugstore in Birmingham, Alabama. Green’s enthusiasm for those details is a lifesaver for his customers. Pharmacy technicians are a vital link in the chain between doctor and patient. Although pharmacy technicians are legally prohibited from talking with patients about their symptoms, they can translate medical jargon and discuss a medication’s side effects and other precautions the patient may need to take. For example, doctors may recommend that patients who are on certain medications for a long time have regular tests such as eye exams, bloodwork, or tests for liver function. A pharmacy technician can convey that information to the patient—and check on subsequent visits to make sure he or she is following up. A busy retail pharmacy has various stations: data entry, where the patient’s record is updated with a new prescription; production, where the prescription is filled; and verification, where the pharmacist reviews the prescription and makes sure it is filled and labeled correctly. Green’s job is to make sure the process flows smoothly from station to station."
+      },
+      {
+       "cap": "Pharmacy technicians must have a good grasp of anatomy and physiology to understand each drug’s chemical properties."
+      },
+      {
+       "p": "Green started working as a cashier at a drugstore when he was in high school and gradually became interested in the pharmacy itself. “I was interested in how drugs work, how they can help people and improve their health,” he says. Having earned a bachelor’s degree in biology, Green emphasizes that pharmacy technicians must have a good grasp of the sciences, especially basic chemistry and anatomy and physiology, to help them understand each drug’s chemical makeup and properties. “When all the data is entered, we see what potential side effects there are,” he says. “It’s important to know how the medications work, how they interact with each other, how they interact with the body. I might see something and bring it to the pharmacist’s attention.” In addition, communication skills and the ability to work with people are important. Good communication can be the difference between life and death for a patient, particularly when a doctor prescribes a medication that could react badly with another medication the patient is already taking. Drug interactions happen commonly when you have multiple doctors. “Sometimes, we’ll get two ACE inhibitors in the same category from two different doctors [prescribed for the same patient], and that could be lethal,” Green says. Pharmacy technicians work in retail and mail-order pharmacies, hospitals, nursing homes, assisted living facilities, and anywhere else patients have high needs for medication. As the Baby Boom generation ages and the number of senior citizens grows, so does the demand for pharmacists and pharmacy technicians. Requirements to be a pharmacy technician vary from state to state, and many aspiring technicians simply receive on-the-job training. However, some pharmacies seek out technicians with specific training requiring classroom and laboratory work in a hospital, community college, or vocational program or sometimes through the military. Some of these programs also include internships in pharmacies."
+      },
+      {
+       "p": "For additional information on this career and others, click the Focus on Careers link in the online study area."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Pharmacy technician",
+       "fr": "Préparateur en pharmacie",
+       "km": "បុគ្គលិកឱសថស្ថាន"
+      },
+      {
+       "en": "Medication",
+       "fr": "Médicament",
+       "km": "ថ្នាំ"
+      },
+      {
+       "en": "Side effect",
+       "fr": "Effet secondaire",
+       "km": "ផលរំខាន"
+      },
+      {
+       "en": "Drug interaction",
+       "fr": "Interaction médicamenteuse",
+       "km": "អន្តរកម្មថ្នាំ"
+      },
+      {
+       "en": "Pharmacist",
+       "fr": "Pharmacien",
+       "km": "ឱសថការី"
+      },
+      {
+       "en": "Prescription",
+       "fr": "Ordonnance",
+       "km": "វេជ្ជបញ្ជា"
+      },
+      {
+       "en": "ACE inhibitor",
+       "fr": "Inhibiteur de l’ECA",
+       "km": "ថ្នាំទប់ស្កាត់ ACE"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Why must pharmacy technicians understand chemistry and anatomy and physiology?",
+     "opts": [
+      "To understand each drug’s chemical makeup, properties, and how it interacts with the body",
+      "To prescribe drugs",
+      "To diagnose symptoms for patients",
+      "To perform surgery"
+     ],
+     "c": 0,
+     "tip": "They are legally prohibited from discussing symptoms, but can explain side effects and precautions."
+    },
+    {
+     "t": "mcq",
+     "q": "Which station of a pharmacy is where the pharmacist reviews the prescription?",
+     "opts": [
+      "Verification",
+      "Data entry",
+      "Production",
+      "Cashier"
+     ],
+     "c": 0,
+     "tip": "Stations: data entry, production, verification."
+    }
+   ]
+  },
+  {
+   "id": "c2_l15",
+   "title": "Chapter 2 Summary",
+   "icon": "📝",
+   "sub": "pp. 82–85",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Summary",
+     "blocks": [
+      {
+       "h": "Concepts of Matter and Energy (pp. 50–52)"
+      },
+      {
+       "p": "1. Matter"
+      },
+      {
+       "p": "a. Matter is anything that occupies space and has mass."
+      },
+      {
+       "p": "b. Matter exists in three states: gas, liquid, and solid."
+      },
+      {
+       "p": "2. Energy"
+      },
+      {
+       "p": "a. Energy is the capacity to do work or to move matter. Energy has kinetic (active) and potential (stored) work capacities."
+      },
+      {
+       "p": "b. Energy forms that are important in body function include chemical, electrical, mechanical, and radiant."
+      },
+      {
+       "p": "c. Energy forms can be converted from one form to another, but some energy is always unusable (lost as heat) in such transformations."
+      },
+      {
+       "h": "Composition of Matter (pp. 52–57)"
+      },
+      {
+       "p": "1. Elements and atoms"
+      },
+      {
+       "p": "a. Each element is a unique substance that cannot be decomposed into simpler substances by ordinary chemical methods. A total of 118 elements exists; they differ from one another in their chemical and physical properties."
+      },
+      {
+       "p": "b. Four elements (carbon, hydrogen, oxygen, and nitrogen) make up 96 percent of living matter. Several other elements are present in small or trace amounts."
+      },
+      {
+       "p": "c. The building blocks of elements are atoms. Each atom is designated by an atomic symbol consisting of one or two letters."
+      },
+      {
+       "p": "2. Atomic structure"
+      },
+      {
+       "p": "a. Atoms are composed of three subatomic particles: protons, electrons, and neutrons. Protons are positively charged, electrons are negatively charged, and neutrons are neutral."
+      },
+      {
+       "p": "b. The planetary model of the atom portrays all the mass of the atom (protons and neutrons)  concentrated in a central nucleus. Electrons orbit the nucleus along specific orbits. The orbital model also locates protons and neutrons in a central nucleus, but it depicts electrons as occupying areas of space called orbitals and forming an electron cloud of negative charge around the nucleus."
+      },
+      {
+       "p": "c. Each atom can be identified by an atomic number, which is equal to the number of protons contained in the atom’s nucleus. Because all atoms are electrically neutral, the number of protons in any atom is equal to its number of electrons."
+      },
+      {
+       "p": "d. The atomic mass number is equal to the sum of the protons and neutrons in the atom’s nucleus."
+      },
+      {
+       "p": "e. Isotopes are different atomic forms of the same element; they differ only in the number of neutrons. Many of the heavier isotopes are unstable and decompose to a more stable form by ejecting particles or energy from the nucleus, a phenomenon called radioactivity. Such radioisotopes are useful in medical diagnosis and treatment and in biochemical research."
+      },
+      {
+       "p": "f. The atomic weight is approximately equal to the mass number of the most abundant isotope of any element."
+      },
+      {
+       "h": "Molecules and Compounds (pp. 57–58)"
+      },
+      {
+       "p": "1. A molecule is the smallest unit resulting from the bonding of two or more atoms. If the atoms are different, a molecule of a compound is formed."
+      },
+      {
+       "p": "2. Compounds exhibit properties different from those of the atoms that comprise them."
+      },
+      {
+       "h": "Chemical Bonds and Chemical reactions (pp. 58–64)"
+      },
+      {
+       "p": "1. Bond formation"
+      },
+      {
+       "p": "a. Chemical bonds are energy relationships. Electrons in the outermost energy level (valence shell) of the reacting atoms are active in the bonding."
+      },
+      {
+       "p": "b. Atoms with a stable valence shell (two electrons in shell 1, or eight in the subsequent shells) are chemically inactive. Those with an incomplete valence shell interact by losing, gaining, or sharing electrons to achieve stability (that is, to either fill the valence shell or meet the rule of eight)."
+      },
+      {
+       "p": "c. Ions are formed when valence electrons are completely transferred from one atom to another. The oppositely charged ions thus formed attract each other, forming an ionic bond. Ionic bonds are common in salts."
+      },
+      {
+       "p": "d. Covalent bonds involve the sharing of electron pairs between atoms. If the electrons are shared equally, the molecule is a nonpolar covalent molecule. If the electrons are not shared equally, the molecule is a polar covalent molecule. Polar molecules orient themselves toward charged particles and other molecules."
+      },
+      {
+       "p": "e. Hydrogen bonds are fragile bonds that bind together water molecules or different parts of the same molecule (intramolecular bonds) but do not involve electrons. They are common in large, complex organic molecules, such as proteins and nucleic acids."
+      },
+      {
+       "p": "2. Patterns of chemical reactions"
+      },
+      {
+       "p": "a. Chemical reactions involve the formation or breaking of chemical bonds. They are indicated by a chemical equation, which provides information about the atomic composition (formula) of the reactant(s) and product(s)."
+      },
+      {
+       "p": "b. Chemical reactions that result in larger, more complex molecules are synthesis reactions; they involve storing energy in the bonds formed."
+      },
+      {
+       "p": "c. In decomposition reactions, larger molecules are broken down into simpler molecules or atoms. Bonds are broken, releasing energy."
+      },
+      {
+       "p": "d. Exchange reactions involve both the making and breaking of bonds. Atoms are replaced by other atoms."
+      },
+      {
+       "p": "e. Regardless of the type of reaction, most chemical reactions are reversible. Reversibility is indicated by a double arrow."
+      },
+      {
+       "p": "3. Factors increasing the rate of chemical reactions"
+      },
+      {
+       "p": "a. For atoms to interact chemically, they must collide forcefully."
+      },
+      {
+       "p": "b. Factors that affect the number or force of collisions include the temperature, concentration of the reactants, particle size, and catalysts (enzymes)."
+      },
+      {
+       "h": "Biochemistry: the Chemical Composition of Living Matter (pp. 64–81)"
+      },
+      {
+       "p": "1. Inorganic compounds"
+      },
+      {
+       "p": "a. Inorganic compounds making up living matter do not contain carbon (exceptions include CO2 and CO). They include water, salts, and some acids and bases."
+      },
+      {
+       "p": "b. Water is the single most abundant compound in the body. It acts as a universal solvent in which electrolytes (salts, acids, and bases) ionize and in which chemical reactions occur, and it is the basis of transport and lubricating fluids. It slowly absorbs and releases heat, thus helping to maintain homeostatic body temperature, and it protects certain body structures (such as the brain) by forming a watery cushion. Water is also a reactant in hydrolysis reactions."
+      },
+      {
+       "p": "c. Salts in ionic form (electrolytes) are involved in nerve transmission, muscle contraction, blood clotting, transport of oxygen by hemoglobin, metabolism, and many other reactions. Additionally, calcium salts (as bone salts) contribute to bone hardness."
+      },
+      {
+       "p": "d. Acids are proton donors. When dissolved in water, they release hydrogen ions. Strong acids dissociate completely; weak acids dissociate incompletely."
+      },
+      {
+       "p": "e. Bases are proton acceptors. The most important inorganic bases are hydroxides. Bicarbonate ions are important bases in the body that act as buffers. When bases and acids interact, neutralization occurs—that is, a salt and water are formed."
+      },
+      {
+       "p": "f. The relative concentrations of hydrogen and hydroxide ions in various body fluids are measured using a pH scale. Each change of one pH unit represents a tenfold change in hydrogen ion concentration. A pH of 7 is neutral (that is, the concentrations of hydrogen and hydroxide ions are equal). A pH below 7 is acidic; a pH above 7 is alkaline (basic)."
+      },
+      {
+       "p": "g. Normal blood pH ranges from 7.35 to 7.45. Slight deviations outside this range can be fatal."
+      },
+      {
+       "p": "2. Organic compounds"
+      },
+      {
+       "p": "a. Organic compounds are the carbon-containing compounds that comprise living matter. Carbohydrates, lipids, proteins, and nucleic acids all contain carbon, oxygen, and hydrogen. Proteins and nucleic acids also contain substantial amounts of nitrogen, and nucleic acids also contain phosphorus."
+      },
+      {
+       "p": "b. Carbohydrates contain carbon, hydrogen, and oxygen in the general relationship of two hydrogen atoms to one oxygen atom and one carbon atom. Their building blocks are monosaccharides. Monosaccharides include glucose, fructose, galactose, deoxyribose, and ribose. Disaccharides include sucrose, maltose, and lactose; and polysaccharides include starch and glycogen. Carbohydrates are ingested as sugars and starches. Carbohydrates, and in particular glucose, are the major energy source for the formation of ATP."
+      },
+      {
+       "p": "c. Lipids include triglycerides (glycerol plus three fatty acid chains), phospholipids, and steroids (the most important of which is cholesterol). Triglycerides (neutral fats) are found primarily in fatty tissue, where they provide insulation and reserve body fuel. Phospholipids and cholesterol are found in all cell membranes. Cholesterol also forms the basis of certain hormones, bile salts, and vitamin D. Like carbohydrates, the lipids are degraded by hydrolysis and synthesized by dehydration synthesis."
+      },
+      {
+       "p": "d. Proteins are constructed from building blocks called amino acids; 20 amino acids are found in body proteins."
+      },
+      {
+       "p": "e. Levels of protein structure include the amino acid sequence (primary); the alpha helix and beta-pleated sheet (secondary); a three-dimensional structure superimposed on secondary structure(s) (tertiary); and a globular structure formed by two or more polypeptide chains (quaternary). Different amino acid sequences result in the construction of different proteins."
+      },
+      {
+       "p": "f. Fibrous, or structural, proteins are the basic structural materials of the body. Globular proteins are also called functional proteins; examples of these include enzymes, some hormones, and hemoglobin. Functional proteins become denatured and inactivated when their hydrogen bonds are disrupted."
+      },
+      {
+       "p": "g. Enzymes increase the rates of chemical reactions by binding temporarily and specifically with the reactants and holding them in the proper position to interact. Enzymes do not become part of the product. Many enzymes are produced in an inactive form or are inactivated immediately after use."
+      },
+      {
+       "p": "h. Nucleic acids include deoxyribonucleic acid (DNA) and ribonucleic acid (RNA). The monomer of nucleic acids is the nucleotide; each nucleotide consists of a nitrogen-containing base, a sugar (ribose or deoxyribose), and a phosphate group. DNA (the “stuff” of the genes) maintains genetic heritage by replicating itself before cell division and specifying protein structure. RNA executes the instructions of the DNA during protein synthesis."
+      },
+      {
+       "p": "i. ATP (adenosine triphosphate) is the universal energy compound used by all body cells. Some of the energy liberated by the oxidation of glucose is captured in the high-energy phosphate bonds of ATP molecules and stored for later use. Some liberated energy is lost as heat."
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Reaction type ↔ description (summary)",
+     "pairs": [
+      [
+       "Synthesis",
+       "Larger, more complex molecules; energy stored in bonds"
+      ],
+      [
+       "Decomposition",
+       "Larger molecules broken into simpler ones; energy released"
+      ],
+      [
+       "Exchange",
+       "Bonds both made and broken; atoms replaced by others"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Organic compound ↔ building block",
+     "pairs": [
+      [
+       "Carbohydrates",
+       "Monosaccharides"
+      ],
+      [
+       "Lipids (triglycerides)",
+       "Glycerol + fatty acids"
+      ],
+      [
+       "Proteins",
+       "Amino acids"
+      ],
+      [
+       "Nucleic acids",
+       "Nucleotides"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_l16",
+   "title": "Review Questions",
+   "icon": "✅",
+   "sub": "pp. 85–87",
+   "steps": [
+    {
+     "t": "multi",
+     "q": "Q1. Which of the following is (are) true concerning energy?",
+     "opts": [
+      "Energy has mass and takes up space.",
+      "Energy can be kinetic and move matter.",
+      "Chemical energy is potential energy stored in chemical bonds.",
+      "Mechanical energy is indirectly involved in moving matter.",
+      "Radiant energy directly involves electromagnetic waves."
+     ],
+     "cs": [
+      1,
+      2,
+      4
+     ],
+     "tip": "b, c, e."
+    },
+    {
+     "t": "multi",
+     "q": "Q2. Pick out the correct match(es) of element and number of valence electrons. Draw a planetary model of each atom to help you choose the best answer.",
+     "opts": [
+      "Carbon—6",
+      "Calcium—2",
+      "Iodine—7",
+      "Oxygen—6",
+      "Sodium—2"
+     ],
+     "cs": [
+      1,
+      2,
+      3
+     ],
+     "tip": "Calcium 2, iodine 7, oxygen 6 (carbon has 4; sodium has 1). The book’s answer key lists “b, c, d, f”; there is no option f, so b, c, d."
+    },
+    {
+     "t": "multi",
+     "q": "Q3. Important functions of water include which of the following?",
+     "opts": [
+      "Provides cushioning",
+      "Acts as a transport medium",
+      "Participates in chemical reactions",
+      "Acts as a solvent for sugars, salts, and other solutes",
+      "Reduces temperature fluctuations"
+     ],
+     "cs": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "tip": "All of them."
+    },
+    {
+     "t": "mcq",
+     "q": "Q4. Acidic substances include which of the following?",
+     "opts": [
+      "Blood",
+      "Water",
+      "Gastric juice",
+      "Egg white",
+      "Lye"
+     ],
+     "c": 2,
+     "tip": "Gastric juice (pH 2)."
+    },
+    {
+     "t": "multi",
+     "q": "Q5. Glucose is to starch as…",
+     "opts": [
+      "a steroid is to a lipid.",
+      "a nucleotide is to a nucleic acid.",
+      "an amino acid is to a protein.",
+      "a polypeptide is to an amino acid."
+     ],
+     "cs": [
+      1,
+      2
+     ],
+     "tip": "Monomer : polymer."
+    },
+    {
+     "t": "mcq",
+     "q": "Q6. Which of the following is an acidic amino acid?",
+     "opts": [
+      "Glycine",
+      "Aspartic acid",
+      "Cysteine",
+      "Valine",
+      "Lysine"
+     ],
+     "c": 1,
+     "tip": "Aspartic acid has an extra acid group in its R-group."
+    },
+    {
+     "t": "multi",
+     "q": "Q7. Which of the following molecules is (are) present in RNA but not in DNA?",
+     "opts": [
+      "Ribose",
+      "Deoxyribose",
+      "Phosphate group",
+      "Adenine",
+      "Uracil"
+     ],
+     "cs": [
+      0,
+      4
+     ],
+     "tip": "Ribose and uracil."
+    },
+    {
+     "t": "mcq",
+     "q": "Q8. ATP is not associated with…",
+     "opts": [
+      "a basic nucleotide structure.",
+      "high-energy phosphate bonds.",
+      "deoxyribose.",
+      "inorganic phosphate.",
+      "reversible reactions."
+     ],
+     "c": 2,
+     "tip": "ATP contains ribose, not deoxyribose."
+    },
+    {
+     "t": "mcq",
+     "q": "Q9. The element essential for normal thyroid function is…",
+     "opts": [
+      "iodine.",
+      "iron.",
+      "copper.",
+      "selenium.",
+      "zinc."
+     ],
+     "c": 0,
+     "tip": "Iodine."
+    },
+    {
+     "t": "multi",
+     "q": "Q10. Which of the following is (are) true concerning enzymes?",
+     "opts": [
+      "They are very specific in their activities.",
+      "They cannot be reused.",
+      "They contain active sites.",
+      "They are needed in large amounts in cells."
+     ],
+     "cs": [
+      0,
+      2
+     ],
+     "tip": "a, c."
+    },
+    {
+     "t": "open",
+     "q": "Q11. Why is a study of basic chemistry essential to understanding human physiology?",
+     "a": "Chemical reactions underlie all body processes—movement, digestion, the pumping of the heart, and even thoughts. The body is made up of thousands of chemicals continuously interacting.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q12. Matter occupies space and has mass. Explain how energy must be described in terms of these two factors. Then define energy.",
+     "a": "Energy has no mass and does not take up space; it can be measured only by its effects on matter. Energy is the ability to do work or to put matter into motion.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q13. Explain the relationship between kinetic and potential energy.",
+     "a": "When energy is actually doing work (moving objects) it is kinetic energy; when it is inactive or stored it is potential energy. All forms of energy exhibit both kinetic and potential work capacities; stored (potential) energy becomes kinetic when released.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q14. Identify the energy form involved in each: (a) knee movements when kicking a ball; (b) digesting food; (c) ions moving across cell membranes; (d) UV waves causing sunburn.",
+     "a": "(a) Mechanical; (b) chemical; (c) electrical; (d) radiant.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q15. According to Greek history, a Greek scientist went running through the streets announcing that he had transformed lead into gold. Both lead and gold are elements. On the basis of what you know about the nature of elements, explain why his rejoicing was short-lived.",
+     "a": "Elements are unique substances that cannot be broken down or converted into other substances by ordinary chemical methods, so lead cannot be changed into gold chemically.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q16. Name and provide the atomic symbols of the four elements that make up the bulk of all living matter. Which of these is found primarily in proteins and nucleic acids?",
+     "a": "Oxygen (O), carbon (C), hydrogen (H) and nitrogen (N). Nitrogen is found primarily in proteins and nucleic acids.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q17. All atoms are neutral. Explain the basis of this fact.",
+     "a": "The number of protons (+) in an atom equals its number of electrons (−), so the charges cancel.",
+     "src": "ai"
+    },
+    {
+     "t": "table",
+     "title": "Q18. Fill in the following table to fully describe an atom’s subatomic particles (model answer)",
+     "head": [
+      "Particle",
+      "Position in the atom",
+      "Charge",
+      "Mass"
+     ],
+     "rows": [
+      [
+       "Proton",
+       "Nucleus",
+       "+",
+       "1 amu"
+      ],
+      [
+       "Neutron",
+       "Nucleus",
+       "0",
+       "1 amu"
+      ],
+      [
+       "Electron",
+       "Orbits around the nucleus (electron cloud)",
+       "−",
+       "~0 amu (1/2000)"
+      ]
+     ],
+     "note": "Fill in the table from the book, then compare with this answer (AI-drafted from Table 2.2)."
+    },
+    {
+     "t": "open",
+     "q": "Q19. Define radioactivity. If an element has three isotopes, which of them (the lightest, the one with an intermediate mass, or the heaviest) is most likely to be a radioisotope, and why?",
+     "a": "Radioactivity is the spontaneous decay of unstable atoms, ejecting particles (alpha or beta) or electromagnetic energy (gamma rays) from the nucleus. The heaviest isotope is most likely a radioisotope, because the “glue” holding heavier nuclei together is weaker.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q20. Define molecule as it relates to molecular substances and compounds.",
+     "a": "A molecule is two or more atoms chemically bound together. If the atoms are the same, it is a molecule of an element (molecular substance); if different, it is a molecule of a compound.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q21. Explain the basis of ionic bonding.",
+     "a": "Electrons are completely transferred from one atom to another, forming oppositely charged ions (cation and anion) that attract each other.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q22. What are hydrogen bonds, and how are they important in the body?",
+     "a": "Extremely weak bonds in which a hydrogen atom bound to an electron-hungry N or O atom is attracted by another such atom. They give water its surface tension and maintain the 3D structure of proteins and DNA.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q23. Being polar, water molecules play a very important role in chemical reactions. Explain the polar nature of water molecules.",
+     "a": "Water is V-shaped; oxygen attracts the shared electrons more strongly, so the oxygen end is slightly negative (δ−) and the hydrogen end slightly positive (δ+).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q24. The formation of sodium chloride, common table salt, is an example of ionic bonding. Explain why.",
+     "a": "Sodium loses its single valence electron to become Na+; chlorine gains it to become Cl−. The oppositely charged ions attract and form NaCl.",
+     "src": "ai"
+    },
+    {
+     "t": "match",
+     "title": "Q25. Identify each reaction as synthesis, decomposition or exchange",
+     "pairs": [
+      [
+       "2H2 + O2 → 2H2O",
+       "Synthesis"
+      ],
+      [
+       "MgCl2 → Mg2+ + 2Cl−",
+       "Decomposition"
+      ],
+      [
+       "Zn + CuCl2 → ZnCl2 + Cu",
+       "Exchange"
+      ],
+      [
+       "Li2CO3 → Li2O + CO2",
+       "Decomposition"
+      ]
+     ]
+    },
+    {
+     "t": "open",
+     "q": "Q26. Distinguish inorganic from organic compounds, and list the major categories of each in the body.",
+     "a": "Organic compounds contain carbon (carbohydrates, lipids, proteins, nucleic acids); inorganic compounds generally lack carbon (water, salts, many acids and bases).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q27. Salts, acids, and bases are electrolytes. What is an electrolyte?",
+     "a": "A substance that conducts an electrical current when dissolved in water.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q28. Define pH. The pH range of blood is from 7.35 to 7.45. Circle the correct answer: This is slightly (acidic / basic).",
+     "a": "pH is a measure of the relative concentration of hydrogen (and hydroxide) ions. Blood pH is slightly basic (alkaline), since it is above 7.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q29. Explain why a pH value of 6.3 is 1000 times less acidic than a pH of 3.3.",
+     "a": "Each pH unit is a tenfold change in H+; three units = 10 × 10 × 10 = 1000-fold, and the higher pH has fewer H+.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q30. Define monosaccharide, disaccharide, and polysaccharide. Give at least two examples of each. What is the primary function of carbohydrates in the body?",
+     "a": "Monosaccharides (glucose, fructose), disaccharides (sucrose, lactose), polysaccharides (starch, glycogen). Carbohydrates are the major, readily usable energy source for ATP formation.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q31. What are the general structures of triglycerides, phospholipids, and steroids? Give one or two important uses of each of these lipid types in the body.",
+     "a": "Triglycerides: glycerol + three fatty acids (energy storage, insulation). Phospholipids: glycerol + two fatty acids + phosphate head (cell membranes). Steroids: four interlocking carbon rings (cholesterol → hormones, vitamin D, bile salts).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q32. The building block of proteins is the amino acid. Draw a diagram of the structure of a generalized amino acid. What is the importance of the R-group?",
+     "a": "Draw a central carbon with an amine group (NH2), an acid group (COOH), a hydrogen and an R-group. The R-group makes each amino acid chemically unique.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q33. Name the two protein classes based on structure and function in the body, and give two examples of each.",
+     "a": "Fibrous (structural): collagen, keratin. Globular (functional): enzymes, antibodies, hormones, hemoglobin.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q34. Define enzyme, and describe enzyme action.",
+     "a": "Enzymes are functional proteins that act as biological catalysts. Substrates bind to the enzyme’s active site to form an enzyme-substrate complex, undergo structural change to become a product, and the enzyme is released unchanged.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q35. Virtually no chemical reaction can occur in the body in the absence of enzymes. How might excessively high body temperature interfere with enzyme activity?",
+     "a": "Heat breaks the fragile hydrogen bonds, denaturing the enzyme so its active site loses shape and it can no longer function.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q36. How is the secondary structure of a protein molecule established? How does this differ from the way the tertiary structure is established?",
+     "a": "Secondary structure (α-helix or β-pleated sheet) is formed by hydrogen bonds between parts of the amino acid chain. Tertiary structure is the further folding into a compact globular shape, maintained by covalent and hydrogen bonds between amino acids often far apart in the chain.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q37. What is ATP’s central role in the body?",
+     "a": "ATP is the universal energy compound; energy released from glucose oxidation is captured in its high-energy phosphate bonds and used immediately for cellular work.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q38. Explain why you can “stack” water slightly above the rim of a glass if you pour the water in very carefully.",
+     "a": "Hydrogen bonds between polar water molecules create high surface tension.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q39. Water is a precious natural resource all over the world, and it is said that supplies are dwindling. Desalinization (salt removal) of ocean water has been recommended as a solution to the problem. Why shouldn’t we drink salt water?",
+     "a": "Salts are electrolytes that dissociate into ions; excess salt in the body disturbs electrolyte and water balance, which would disrupt nerve, muscle and other functions.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q40. Explain the unique chemical makeup and characteristics of phospholipids and what they have to do with the terms hydrophilic and hydrophobic.",
+     "a": "A phospholipid has a polar, negatively charged phosphate head (hydrophilic) and two nonpolar fatty acid tails (hydrophobic). This lets phospholipids in cell membranes be selective about what enters or leaves.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c2_l17",
+   "title": "Critical Thinking & Clinical Application",
+   "icon": "🩺",
+   "sub": "p. 87",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Critical Thinking and Clinical Application Questions",
+     "blocks": [
+      {
+       "p": "Answer each case, then reveal the sample answer. (Sample answers are AI-drafted from the chapter text; verify with your instructor.)"
+      }
+     ]
+    },
+    {
+     "t": "open",
+     "q": "Q41. Several antibiotics act by binding to certain essential enzymes in the target bacteria. How might these antibiotics influence the chemical reaction controlled by the enzyme? What might be the effect on the bacteria? On the person taking the antibiotic prescription?",
+     "a": "Binding to the enzyme blocks its active site, so the reaction it controls stops. The bacteria cannot carry out essential reactions and die or stop growing, so the infection clears and the person recovers.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q42. Mrs. Roberts, who is in a diabetic coma, has just been admitted to Noble Hospital. Her blood pH indicates that she is in severe acidosis (blood pH in the acid range), and the medical staff quickly institute measures to bring her blood pH back within normal limits. Note the normal pH of blood, and discuss why severe acidosis is a problem.",
+     "a": "Normal blood pH is 7.35–7.45. When blood pH falls into the acid range, the oxygen that hemoglobin can carry to body cells decreases rapidly to dangerously low levels; proteins also denature. A change of more than a few tenths of a pH unit can be fatal.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q43. Stephen wants to bring some changes in his diet in order to make it more heart healthy. His friend advises him to choose the fats in his diet correctly. How can he improve his intake of fats? Why are some fats good for the heart and some are not?",
+     "a": "Choose unsaturated fats (e.g., olive oil) and omega-3 fatty acids from cold-water fish, and limit trans fats and saturated animal fats. Trans fats raise “bad” cholesterol and lower “good” cholesterol, increasing heart disease risk.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q44. Pediatricians become concerned about the potential for brain damage when an infant’s temperature approaches 105°F. Which class of organic molecules is most likely to be damaged by high temperature? Explain why.",
+     "a": "Proteins (especially globular proteins such as enzymes). Their hydrogen bonds are fragile and easily broken by heat, so they denature and lose function.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q45. The genetic error that causes sickle-cell anemia begins at the DNA level and results in the synthesis of hemoglobin with one amino acid difference compared to normal hemoglobin. Explain how changing one amino acid could affect hemoglobin function.",
+     "a": "A change in primary structure alters the R-group, where hydrogen bonds can form, and thus the protein’s folding and three-dimensional shape. Because a protein’s function depends on its specific shape, hemoglobin function is impaired.",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
