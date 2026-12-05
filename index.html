@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>LemmaMed</title>
-<link rel="icon" type="image/png" href="https://raw.githubusercontent.com/tantan885-sudo/magurl_ImageBD/refs/heads/main/nobg.png">
+<link rel="icon" type="image/png" href="https://raw.githubusercontent.com/tantan885-sudo/LemmaMed/refs/heads/main/1000036421.png">
 <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f8fb;--card:#fff;--tx:#0f172a;--mu:#64748b;--bd:#e2e8f0;--br:#0ea5e9;--brd:#0369a1;--brl:#e0f2fe;--gr:#22c55e;--grd:#15803d;--rd:#f43f5e;--rl:#ffe4e6;--gl:#dcfce7;
@@ -160,7 +160,12 @@ function addChapter(d){
  D[k].forEach(u=>{if(!S.done.includes(u.id)&&(S.unitProgress[u.id]||0)>=100)S.unitProgress[u.id]=0});
  return true;
 }
-function refreshLessons(){if(!$('home').classList.contains('hide'))renderPath()}
+let lessonRefreshPending=false;
+function refreshLessons(){
+ if(lessonRefreshPending)return;
+ lessonRefreshPending=true;
+ requestAnimationFrame(()=>{lessonRefreshPending=false;if(!$('home').classList.contains('hide'))renderPath()});
+}
 async function loadLessons(){
  const base=LESSON_BASE||'lessons/';
  let cached={};
@@ -168,20 +173,28 @@ async function loadLessons(){
  Object.values(cached).forEach(addChapter);
  if(Object.keys(D).length&&!D[S.level])S.level=LV()[0][0];
  refreshLessons();
+ const requests=new Map();
+ function fetchChapter(f){
+  if(requests.has(f))return requests.get(f);
+  const request=(async()=>{
+   try{
+    const x=await fetch(base+f,{cache:'no-cache'});if(!x.ok)throw new Error(f);
+    const d=await x.json();if(addChapter(d)){cached[f]=d;refreshLessons()}
+   }catch(e){}
+  })();
+  requests.set(f,request);
+  return request;
+ }
+ Object.keys(cached).forEach(fetchChapter);
  try{
   const r=await fetch(base+'manifest.json',{cache:'no-cache'});
   if(!r.ok)throw new Error('manifest');
   const m=await r.json();
   if(!Array.isArray(m.chapters))throw new Error('manifest');
-  const files=m.chapters.filter(f=>typeof f==='string');
-  await Promise.all(files.map(async f=>{
-   try{
-    const x=await fetch(base+f,{cache:'no-cache'});if(!x.ok)throw new Error(f);
-    const d=await x.json();if(addChapter(d)){cached[f]=d;refreshLessons()}
-   }catch(e){}
-  }));
-  try{localStorage.setItem(LESSON_CACHE_KEY,JSON.stringify({base,chapters:cached}))}catch(e){}
+  m.chapters.filter(f=>typeof f==='string').forEach(fetchChapter);
  }catch(e){}
+ await Promise.all(requests.values());
+ try{localStorage.setItem(LESSON_CACHE_KEY,JSON.stringify({base,chapters:cached}))}catch(e){}
  lessonsLoading=false;
  if(!Object.keys(D).length)toast('មិនអាចទាញមេរៀនបានទេ សូមពិនិត្យអ៊ីនធឺណិត!');
  else if(!D[S.level])S.level=LV()[0][0];
