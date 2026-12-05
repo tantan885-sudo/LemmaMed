@@ -150,12 +150,12 @@ button:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}
 const LESSON_BASE='';
 const D={};            // D['C1'] = [lessons of Chapter 1]
 const CH_META={};      // CH_META['C1'] = {number,title,km,objectives,source}
-function convertChapter(d){const c=d.chapter;return d.lessons.map(l=>({id:l.id,unitNumber:c.number,unitTitle:c.title,ref:'Chapter '+c.number,title:l.title,sub:l.sub||'',icon:l.icon||'📖',steps:l.steps}))}
+function convertChapter(d){const c=d.chapter;return d.lessons.map(l=>({id:l.id,unitNumber:c.number,unitTitle:c.title,ref:'Chapter '+c.number,title:l.title,sub:l.sub||'',icon:l.icon||'📖',steps:l.steps||[]}))}
 const LV=()=>Object.keys(CH_META).sort((a,b)=>CH_META[a].number-CH_META[b].number).map(k=>[k,CH_META[k].number,CH_META[k].km||CH_META[k].title]);
 const LESSON_CACHE_KEY='lemmamed_lessons_v1';
 let lessonsLoading=true;
 function addChapter(d){
- if(!d||!d.chapter||!Number.isFinite(d.chapter.number)||!Array.isArray(d.lessons)||!d.lessons.every(l=>l&&Array.isArray(l.steps)))return false;
+ if(!d||!d.chapter||!Number.isFinite(d.chapter.number)||!Array.isArray(d.lessons)return false;
  const k='C'+d.chapter.number;CH_META[k]=d.chapter;D[k]=convertChapter(d);
  D[k].forEach(u=>{if(!S.done.includes(u.id)&&(S.unitProgress[u.id]||0)>=100)S.unitProgress[u.id]=0});
  return true;
