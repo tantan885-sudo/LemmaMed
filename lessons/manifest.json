@@ -1,1 +1,9 @@
-{"chapters":["ch01_human_body.json","ch02_basic_chemistry.json","ch03_cells_tissues.json","ch04_skin_body_membranes.json","ch05_skeletal_system"]}
+{
+  "chapters": [
+    "ch01_human_body.json",
+    "ch02_basic_chemistry.json",
+    "ch03_cells_tissues.json",
+    "ch04_skin_body_membranes.json",
+    "ch05_skeletal_system.json"
+  ]
+}
