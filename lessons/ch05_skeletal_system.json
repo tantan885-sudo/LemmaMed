@@ -1,0 +1,5538 @@
+{
+ "chapter": {
+  "number": 5,
+  "title": "The Skeletal System",
+  "km": "The Skeletal System",
+  "objectives": [
+   "Describe the functions and classification of bones and the structure of a long bone",
+   "Explain bone formation, growth, remodeling and fracture repair",
+   "Identify the bones of the axial and appendicular skeleton",
+   "Classify joints and describe the structure of synovial joints",
+   "Describe developmental aspects of the skeleton, osteoporosis and arthritis"
+  ],
+  "source": "Marieb & Keller, Essentials of Human Anatomy & Physiology, 12th ed. (Global Edition), Chapter 5, pp. 160–206"
+ },
+ "lessons": [
+  {
+   "id": "c5_l1",
+   "title": "Bones: An Overview and Functions of the Skeleton",
+   "icon": "🦴",
+   "sub": "pp. 160–161",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Chapter 5 preview: What, Why & How",
+     "blocks": [
+      {
+       "h": "What"
+      },
+      {
+       "p": "The skeletal system is the internal frame of the body and includes bones, cartilages, and joints."
+      },
+      {
+       "h": "How"
+      },
+      {
+       "p": "In addition to providing structure, bones articulate, or come together, at joints to allow body movement."
+      },
+      {
+       "h": "Why"
+      },
+      {
+       "p": "The skeleton is essential for protecting organs, producing blood cells, storing essential minerals, and anchoring skeletal muscles so that their contractions cause body movements."
+      }
+     ]
+    },
+    {
+     "t": "read",
+     "title": "Introduction and Functions of the Bones",
+     "blocks": [
+      {
+       "h": "The skeletal system"
+      },
+      {
+       "p": "The word skeleton comes from a Greek word meaning “dried-up body”, yet the living skeleton is light, strong and well proportioned. It protects the body and permits motion. Humans are unusual in having very long legs compared with the arms, a peculiar foot, and a grasping hand with an opposable thumb."
+      },
+      {
+       "p": "The skeletal system includes the bones plus joints, cartilages and ligaments (fibrous cords that bind bones together at joints). It has two divisions: the axial skeleton, the bones that form the longitudinal axis of the body, and the appendicular skeleton, the bones of the limbs and the girdles that attach them to the axial skeleton. Joints give the skeleton flexibility."
+      },
+      {
+       "li": [
+        "Name the two subdivisions of the skeleton (axial and appendicular).",
+        "List at least three functions of the skeletal system.",
+        "Name the four main classifications of bones."
+       ]
+      },
+      {
+       "p": "Expressions such as “bone tired”, “dry as a bone” or “bag of bones” are inaccurate: fatigue is felt by the brain, living bones are far from dry, and without bones we would creep along the ground like slugs with no definite shape."
+      },
+      {
+       "h": "Functions of the bones"
+      },
+      {
+       "li": [
+        "Support: bones are the “steel girders” of the body; leg bones act as pillars, and the rib cage supports the thoracic wall.",
+        "Protection: the skull encloses the brain, the vertebrae surround the spinal cord, and the rib cage protects the thoracic organs.",
+        "Movement: skeletal muscles attached to bones by tendons use the bones as levers.",
+        "Storage: fat is stored in the marrow cavities; bone stores minerals, mainly calcium and phosphorus. A small amount of Ca2+ must always be in the blood for nerve conduction, muscle contraction and blood clotting, and hormones control the movement of calcium into and out of bone.",
+        "Blood cell formation (hematopoiesis): occurs in the marrow cavities of certain bones."
+       ]
+      },
+      {
+       "p": "Imagine your bones turned to putty, or formed a rigid metal frame with no joints: both would be disastrous. The skeletal system provides support and protection while still allowing movement."
+      }
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Skeleton",
+       "fr": "Squelette",
+       "km": "គ្រោងឆ្អឹង"
+      },
+      {
+       "en": "Skeletal system",
+       "fr": "Système squelettique",
+       "km": "ប្រព័ន្ធគ្រោងឆ្អឹង"
+      },
+      {
+       "en": "Axial skeleton",
+       "fr": "Squelette axial",
+       "km": "គ្រោងឆ្អឹងអ័ក្ស"
+      },
+      {
+       "en": "Appendicular skeleton",
+       "fr": "Squelette appendiculaire",
+       "km": "គ្រោងឆ្អឹងអវយវៈ"
+      },
+      {
+       "en": "Joint (articulation)",
+       "fr": "Articulation",
+       "km": "សន្លាក់"
+      },
+      {
+       "en": "Ligament",
+       "fr": "Ligament",
+       "km": "សរសៃចងសន្លាក់"
+      },
+      {
+       "en": "Hematopoiesis",
+       "fr": "Hématopoïèse",
+       "km": "ការបង្កើតកោសិកាឈាម"
+      },
+      {
+       "en": "Bone marrow",
+       "fr": "Moelle osseuse",
+       "km": "ខួរឆ្អឹង"
+      },
+      {
+       "en": "Calcium",
+       "fr": "Calcium",
+       "km": "កាល់ស្យូម"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The axial skeleton includes…",
+     "opts": [
+      "the skull, vertebral column and thoracic cage",
+      "the limbs and girdles",
+      "only the skull",
+      "only the vertebrae"
+     ],
+     "c": 0,
+     "tip": "The axial skeleton forms the long axis of the body."
+    },
+    {
+     "t": "mcq",
+     "q": "Which is NOT a function of the skeleton?",
+     "opts": [
+      "Digestion of food",
+      "Support",
+      "Protection of organs",
+      "Storage of calcium"
+     ],
+     "c": 0,
+     "tip": "Support, protection, movement, storage and blood cell formation."
+    },
+    {
+     "t": "mcq",
+     "q": "Skeletal muscles use bones as…",
+     "opts": [
+      "levers",
+      "filters",
+      "hormone factories",
+      "insulators"
+     ],
+     "c": 0,
+     "tip": "Muscles attach to bones by tendons and pull on them."
+    },
+    {
+     "t": "mcq",
+     "q": "Blood cells are formed in…",
+     "opts": [
+      "the marrow cavities of certain bones",
+      "the periosteum",
+      "articular cartilage",
+      "the compact bone matrix"
+     ],
+     "c": 0,
+     "tip": "This process is called hematopoiesis."
+    },
+    {
+     "t": "mcq",
+     "q": "Most of the body’s calcium is stored in…",
+     "opts": [
+      "the bones",
+      "the blood",
+      "the muscles",
+      "the liver"
+     ],
+     "c": 0,
+     "tip": "Bones are the mineral storehouse (calcium and phosphorus)."
+    },
+    {
+     "t": "tf",
+     "q": "Living bones are dry and lifeless structures.",
+     "a": false,
+     "tip": "Bone is a dynamic, living tissue."
+    },
+    {
+     "t": "open",
+     "q": "What is the relationship between muscle function and bones?",
+     "a": "Muscles use bones as levers to bring about body movements.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What are two possible functions of a bone’s marrow cavity?",
+     "a": "Red bone marrow is the site of hematopoiesis (blood cell formation), and yellow bone marrow is a storage site for fat.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Why must a small amount of calcium always be present in the blood?",
+     "a": "Calcium ions are needed for nerves to transmit messages, for muscles to contract, and for blood to clot.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l2",
+   "title": "Classification of Bones",
+   "icon": "🧩",
+   "sub": "pp. 161–162",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Classification of Bones",
+     "blocks": [
+      {
+       "h": "Two types of bone tissue"
+      },
+      {
+       "p": "The adult skeleton has 206 bones. There are two types of osseous (bone) tissue: compact bone is dense, smooth and homogeneous, whereas spongy bone has a spiky, open appearance like a sponge."
+      },
+      {
+       "cap": "Figure 5.1 Flat bones consist of a layer of spongy bone sandwiched between two thin layers of compact bone."
+      },
+      {
+       "h": "Classification by shape"
+      },
+      {
+       "p": "Bones vary greatly in size and shape: the pea-sized pisiform bone of the wrist versus the femur, nearly 2 feet long with a large ball-shaped head. The shape of each bone suits its job. By shape, bones fall into four groups: long, short, flat and irregular."
+      },
+      {
+       "cap": "Figure 5.2 Classification of bones on the basis of shape: (a) long bone (humerus), (b) flat bone (sternum), (c) short bone (talus), (d) irregular bone (vertebra)."
+      },
+      {
+       "li": [
+        "Long bones are longer than wide, with a shaft and enlarged ends; mostly compact bone with spongy bone at the ends. All limb bones except the patella and the wrist and ankle bones are long bones.",
+        "Flat bones are thin, flattened and usually curved: two thin layers of compact bone sandwich a layer of spongy bone. Most skull bones, the ribs and the sternum.",
+        "Short bones are cube-shaped, mostly spongy bone with a compact outer layer: the wrist and ankle bones. Sesamoid bones form within tendons; the patella is the best known.",
+        "Irregular bones fit none of the other categories, e.g. the vertebrae; like short bones they are mainly spongy bone with a compact outer layer."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Four classes of bones at a glance",
+     "head": [
+      "Class",
+      "Structure",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Long",
+       "Shaft with two enlarged ends; mostly compact bone, spongy bone at the ends",
+       "Humerus, femur, bones of the limbs (except patella, wrist, ankle)"
+      ],
+      [
+       "Short",
+       "Cube-shaped; mostly spongy bone, thin compact outer layer",
+       "Carpals, tarsals; sesamoid bones such as the patella"
+      ],
+      [
+       "Flat",
+       "Thin, flattened, usually curved; spongy bone between two compact layers",
+       "Most skull bones, ribs, sternum"
+      ],
+      [
+       "Irregular",
+       "Complex shapes; mainly spongy bone with a compact outer layer",
+       "Vertebrae, hip bones"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Compact bone",
+       "fr": "Os compact",
+       "km": "ឆ្អឹងក្រាស់"
+      },
+      {
+       "en": "Spongy bone",
+       "fr": "Os spongieux",
+       "km": "ឆ្អឹងអេប៉ុង"
+      },
+      {
+       "en": "Long bone",
+       "fr": "Os long",
+       "km": "ឆ្អឹងវែង"
+      },
+      {
+       "en": "Short bone",
+       "fr": "Os court",
+       "km": "ឆ្អឹងខ្លី"
+      },
+      {
+       "en": "Flat bone",
+       "fr": "Os plat",
+       "km": "ឆ្អឹងសំប៉ែត"
+      },
+      {
+       "en": "Irregular bone",
+       "fr": "Os irrégulier",
+       "km": "ឆ្អឹងមិនទៀងទាត់"
+      },
+      {
+       "en": "Sesamoid bone",
+       "fr": "Os sésamoïde",
+       "km": "ឆ្អឹងសេសាមអ៊ីត"
+      },
+      {
+       "en": "Patella",
+       "fr": "Rotule",
+       "km": "ឆ្អឹងចានជង្គង់"
+      },
+      {
+       "en": "Osseous tissue",
+       "fr": "Tissu osseux",
+       "km": "ជាលិកាឆ្អឹង"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "How many bones are in the adult skeleton?",
+     "opts": [
+      "206",
+      "150",
+      "300",
+      "106"
+     ],
+     "c": 0,
+     "tip": "The adult skeleton has 206 bones."
+    },
+    {
+     "t": "mcq",
+     "q": "Which bone tissue looks smooth and homogeneous?",
+     "opts": [
+      "Compact bone",
+      "Spongy bone",
+      "Cartilage",
+      "Marrow"
+     ],
+     "c": 0,
+     "tip": "Spongy bone looks open and spiky."
+    },
+    {
+     "t": "mcq",
+     "q": "The vertebrae are classified as…",
+     "opts": [
+      "irregular bones",
+      "long bones",
+      "flat bones",
+      "short bones"
+     ],
+     "c": 0,
+     "tip": "They are mainly spongy bone with an outer layer of compact bone."
+    },
+    {
+     "t": "mcq",
+     "q": "The wrist and ankle bones are…",
+     "opts": [
+      "short bones",
+      "long bones",
+      "flat bones",
+      "irregular bones"
+     ],
+     "c": 0,
+     "tip": "Cube-shaped, mostly spongy bone."
+    },
+    {
+     "t": "mcq",
+     "q": "The patella is a special type of short bone called a…",
+     "opts": [
+      "sesamoid bone",
+      "flat bone",
+      "long bone",
+      "suture"
+     ],
+     "c": 0,
+     "tip": "Sesamoid bones form within tendons."
+    },
+    {
+     "t": "mcq",
+     "q": "Flat bones consist of…",
+     "opts": [
+      "spongy bone sandwiched between two thin layers of compact bone",
+      "only spongy bone",
+      "only compact bone",
+      "cartilage"
+     ],
+     "c": 0,
+     "tip": "Figure 5.1."
+    },
+    {
+     "t": "open",
+     "q": "Where are most long bones found in the body?",
+     "a": "Most long bones are found in the limbs.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What type of bone are the ribs and skull bones?",
+     "a": "They are flat bones.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Why is the femur classified as a long bone?",
+     "a": "It is much longer than it is wide and has a shaft with enlarged ends; it is mostly compact bone with spongy bone at the ends.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l3",
+   "title": "Structure of Bone: Gross Anatomy and Bone Markings",
+   "icon": "📏",
+   "sub": "pp. 162–166",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Gross Anatomy of a Long Bone",
+     "blocks": [
+      {
+       "h": "Parts of a long bone"
+      },
+      {
+       "p": "Bones are organs: besides bone tissue they contain fibrous tissue, cartilage, adipose tissue and blood. In a long bone, the diaphysis (shaft) makes up most of the length and is compact bone. It is covered and protected by the periosteum, a fibrous connective tissue membrane, secured to the bone by perforating (Sharpey’s) fibers."
+      },
+      {
+       "p": "The epiphyses are the ends of a long bone. Each has a thin layer of compact bone enclosing spongy bone. Instead of periosteum, articular cartilage (glassy hyaline cartilage) covers the outside; it provides a smooth surface that reduces friction at the joint, like a wet marble floor."
+      },
+      {
+       "p": "In an adult, a thin epiphyseal line marks the remnant of the epiphyseal plate, the hyaline cartilage plate responsible for lengthwise growth of a young bone. By the end of puberty hormones stop long-bone growth and the plates are replaced by bone."
+      },
+      {
+       "p": "The inner surface of the shaft is lined by endosteum. The cavity of the shaft, the medullary cavity, holds red marrow (makes blood cells) in infants. Children’s bones contain red marrow until about 6–7 years, when it is gradually replaced by yellow marrow (stores fat). In adults, red marrow is limited to the spongy bone of the axial skeleton, the hip bones, and the epiphyses of the humerus and femur."
+      },
+      {
+       "cap": "Figure 5.3 Structure of a long bone (humerus). Labels: proximal epiphysis, articular cartilage, spongy bone, epiphyseal line, periosteum, compact bone, medullary cavity (lined by endosteum), diaphysis, distal epiphysis, yellow marrow, perforating (Sharpey’s) fibers, nutrient arteries."
+      },
+      {
+       "h": "Bone markings"
+      },
+      {
+       "p": "Bone surfaces are not smooth; they have bumps, holes and ridges called bone markings. They show where muscles, tendons and ligaments attach and where blood vessels and nerves pass. There are two categories: projections (processes) that grow out of the bone, and depressions or cavities that are indentations. Memory trick: terms beginning with T are projections; terms beginning with F (except facet) are depressions."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 5.1 Bone markings",
+     "head": [
+      "Marking",
+      "Description",
+      "Category"
+     ],
+     "rows": [
+      [
+       "Tuberosity",
+       "Large, rounded projection; may be roughened",
+       "Projection: muscle/ligament attachment"
+      ],
+      [
+       "Crest",
+       "Narrow ridge of bone; usually prominent",
+       "Projection: muscle/ligament attachment"
+      ],
+      [
+       "Trochanter",
+       "Very large, blunt, irregular process (only on the femur)",
+       "Projection: muscle/ligament attachment"
+      ],
+      [
+       "Line",
+       "Narrow ridge of bone, less prominent than a crest",
+       "Projection: muscle/ligament attachment"
+      ],
+      [
+       "Tubercle",
+       "Small rounded projection or process",
+       "Projection: muscle/ligament attachment"
+      ],
+      [
+       "Epicondyle",
+       "Raised area on or above a condyle",
+       "Projection: muscle/ligament attachment"
+      ],
+      [
+       "Spine",
+       "Sharp, slender, often pointed projection",
+       "Projection: muscle/ligament attachment"
+      ],
+      [
+       "Process",
+       "Any bony prominence",
+       "Projection: muscle/ligament attachment"
+      ],
+      [
+       "Head",
+       "Bony expansion carried on a narrow neck",
+       "Projection that forms a joint"
+      ],
+      [
+       "Facet",
+       "Smooth, nearly flat articular surface",
+       "Projection that forms a joint"
+      ],
+      [
+       "Condyle",
+       "Rounded articular projection",
+       "Projection that forms a joint"
+      ],
+      [
+       "Ramus",
+       "Armlike bar of bone",
+       "Projection that forms a joint"
+      ],
+      [
+       "Groove",
+       "Furrow",
+       "Depression/opening: passage for vessels and nerves"
+      ],
+      [
+       "Fissure",
+       "Narrow, slitlike opening",
+       "Depression/opening: passage for vessels and nerves"
+      ],
+      [
+       "Foramen",
+       "Round or oval opening through a bone",
+       "Depression/opening: passage for vessels and nerves"
+      ],
+      [
+       "Notch",
+       "Indentation at the edge of a structure",
+       "Depression/opening: passage for vessels and nerves"
+      ],
+      [
+       "Meatus",
+       "Canal- or tunnel-like passageway",
+       "Other depression/opening"
+      ],
+      [
+       "Sinus",
+       "Air-filled cavity within a bone, lined with mucous membrane",
+       "Other depression/opening"
+      ],
+      [
+       "Fossa",
+       "Shallow, basinlike depression, often an articular surface",
+       "Other depression/opening"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Diaphysis",
+       "fr": "Diaphyse",
+       "km": "ដងឆ្អឹង (ឌីអាហ្វីស)"
+      },
+      {
+       "en": "Epiphysis",
+       "fr": "Épiphyse",
+       "km": "ចុងឆ្អឹង (អេពីហ្វីស)"
+      },
+      {
+       "en": "Periosteum",
+       "fr": "Périoste",
+       "km": "ភ្នាសស្រោបឆ្អឹង"
+      },
+      {
+       "en": "Endosteum",
+       "fr": "Endoste",
+       "km": "ភ្នាសក្នុងឆ្អឹង"
+      },
+      {
+       "en": "Medullary cavity",
+       "fr": "Cavité médullaire",
+       "km": "ប្រហោងខួរឆ្អឹង"
+      },
+      {
+       "en": "Red marrow",
+       "fr": "Moelle rouge",
+       "km": "ខួរឆ្អឹងក្រហម"
+      },
+      {
+       "en": "Yellow marrow",
+       "fr": "Moelle jaune",
+       "km": "ខួរឆ្អឹងលឿង"
+      },
+      {
+       "en": "Articular cartilage",
+       "fr": "Cartilage articulaire",
+       "km": "ឆ្អឹងខ្ចីសន្លាក់"
+      },
+      {
+       "en": "Epiphyseal plate",
+       "fr": "Plaque épiphysaire",
+       "km": "ចានលូតលាស់ឆ្អឹង"
+      },
+      {
+       "en": "Epiphyseal line",
+       "fr": "Ligne épiphysaire",
+       "km": "បន្ទាត់ចុងឆ្អឹង"
+      },
+      {
+       "en": "Perforating (Sharpey’s) fibers",
+       "fr": "Fibres perforantes (de Sharpey)",
+       "km": "សរសៃជ្រាបចូល (សារ៉ាភី)"
+      },
+      {
+       "en": "Bone markings",
+       "fr": "Reliefs osseux",
+       "km": "ស្នាមលើឆ្អឹង"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The shaft of a long bone is called the…",
+     "opts": [
+      "diaphysis",
+      "epiphysis",
+      "periosteum",
+      "endosteum"
+     ],
+     "c": 0,
+     "tip": "Shaft = diaphysis; ends = epiphyses."
+    },
+    {
+     "t": "mcq",
+     "q": "The epiphyseal line is a remnant of…",
+     "opts": [
+      "the epiphyseal plate",
+      "the periosteum",
+      "the medullary cavity",
+      "the articular capsule"
+     ],
+     "c": 0,
+     "tip": "The plate of hyaline cartilage in a growing bone."
+    },
+    {
+     "t": "mcq",
+     "q": "The articular cartilage covers…",
+     "opts": [
+      "the external surface of the epiphyses",
+      "the diaphysis",
+      "the marrow cavity",
+      "the periosteum"
+     ],
+     "c": 0,
+     "tip": "It reduces friction at joints."
+    },
+    {
+     "t": "mcq",
+     "q": "In adults, yellow marrow is found in…",
+     "opts": [
+      "the medullary cavity of the shaft",
+      "the epiphyseal plate",
+      "the periosteum",
+      "the articular cartilage"
+     ],
+     "c": 0,
+     "tip": "It stores fat (adipose tissue)."
+    },
+    {
+     "t": "mcq",
+     "q": "Which bone marking is a very large, blunt process found only on the femur?",
+     "opts": [
+      "Trochanter",
+      "Tubercle",
+      "Spine",
+      "Crest"
+     ],
+     "c": 0,
+     "tip": "Greater and lesser trochanters."
+    },
+    {
+     "t": "mcq",
+     "q": "A foramen is…",
+     "opts": [
+      "a round or oval opening through a bone",
+      "a sharp projection",
+      "a smooth articular surface",
+      "a ridge"
+     ],
+     "c": 0,
+     "tip": "It lets vessels and nerves pass."
+    },
+    {
+     "t": "mcq",
+     "q": "Fibers that secure the periosteum to the underlying bone are…",
+     "opts": [
+      "perforating (Sharpey’s) fibers",
+      "canaliculi",
+      "lamellae",
+      "trabeculae"
+     ],
+     "c": 0,
+     "tip": "Hundreds of connective tissue fibers."
+    },
+    {
+     "t": "tf",
+     "q": "All terms beginning with T (tuberosity, trochanter, tubercle) are depressions.",
+     "a": false,
+     "tip": "T terms are projections; F terms (fossa, fissure, foramen) are depressions."
+    },
+    {
+     "t": "open",
+     "q": "What is the anatomical name for the shaft of a long bone? For its ends?",
+     "a": "The shaft is the diaphysis; the bone ends are the epiphyses.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Why do bone surfaces have markings?",
+     "a": "They show where muscles, tendons and ligaments attach and where blood vessels and nerves pass.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l4",
+   "title": "Microscopic Anatomy of Bone",
+   "icon": "🔭",
+   "sub": "pp. 163–167",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Microscopic Anatomy and Chemical Composition of Bone",
+     "blocks": [
+      {
+       "h": "Spongy and compact bone"
+      },
+      {
+       "p": "Spongy bone is built of small needlelike pieces of bone called trabeculae, with open spaces filled by marrow, blood vessels and nerves."
+      },
+      {
+       "p": "In compact bone, mature bone cells (osteocytes) lie within the matrix in tiny cavities called lacunae. The lacunae are arranged in concentric circles called lamellae around central (Haversian) canals. One central canal with its rings of matrix is an osteon (Haversian system), the structural and functional unit of compact bone."
+      },
+      {
+       "p": "Central canals run lengthwise and carry blood vessels and nerves. Tiny canaliculi radiate from the central canals to all lacunae, forming a transport system that connects bone cells to nutrient supply and waste removal through the hard matrix. Because of this network, bone cells are well nourished and bone injuries heal quickly. Perforating (Volkmann’s) canals run at right angles to the shaft and central canals and complete the communication pathway from the outside to the inside of the bone."
+      },
+      {
+       "cap": "Figure 5.4 Microscopic structure of bone. Labels: trabeculae of spongy bone, perforating (Volkmann’s) canal, central (Haversian) canal, periosteum, lamella, osteon, osteocyte, canaliculus, lacuna, bone matrix, interstitial lamellae, blood vessels."
+      },
+      {
+       "h": "Why bone is hard yet flexible"
+      },
+      {
+       "p": "Bone is one of the hardest materials in the body yet is light and resists tension and other forces. Calcium salts in the matrix give hardness and resist compression. The organic parts, especially collagen fibers, give flexibility and great tensile strength (the ability to be stretched without breaking)."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Microscopic structures of bone",
+     "head": [
+      "Structure",
+      "Description / function"
+     ],
+     "rows": [
+      [
+       "Trabeculae",
+       "Needlelike bony pieces of spongy bone; spaces hold marrow, vessels and nerves"
+      ],
+      [
+       "Osteon (Haversian system)",
+       "Central canal plus concentric lamellae; the structural and functional unit of compact bone"
+      ],
+      [
+       "Central (Haversian) canal",
+       "Runs lengthwise; carries blood vessels and nerves"
+      ],
+      [
+       "Perforating (Volkmann’s) canal",
+       "Runs at right angles to the central canals and the shaft; links the outside of the bone to the interior"
+      ],
+      [
+       "Lamellae",
+       "Concentric rings of matrix around a central canal"
+      ],
+      [
+       "Lacunae",
+       "Small cavities in the matrix that contain osteocytes"
+      ],
+      [
+       "Canaliculi",
+       "Tiny canals linking lacunae to the central canal; supply nutrients and remove wastes"
+      ],
+      [
+       "Calcium salts",
+       "Hardness; resist compression"
+      ],
+      [
+       "Organic matrix (collagen)",
+       "Flexibility; tensile strength"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Trabeculae",
+       "fr": "Trabécules",
+       "km": "ត្រាបេគុយឡេ"
+      },
+      {
+       "en": "Osteocyte",
+       "fr": "Ostéocyte",
+       "km": "កោសិកាឆ្អឹង"
+      },
+      {
+       "en": "Lacuna",
+       "fr": "Lacune",
+       "km": "ប្រហោងតូច (ឡាគូណា)"
+      },
+      {
+       "en": "Lamella",
+       "fr": "Lamelle",
+       "km": "ស្រទាប់ (ឡាមេឡា)"
+      },
+      {
+       "en": "Central (Haversian) canal",
+       "fr": "Canal central (de Havers)",
+       "km": "បំពង់កណ្តាល (ហាវើស)"
+      },
+      {
+       "en": "Osteon (Haversian system)",
+       "fr": "Ostéon (système de Havers)",
+       "km": "អូស្តេអុង (ប្រព័ន្ធហាវើស)"
+      },
+      {
+       "en": "Canaliculus",
+       "fr": "Canalicule",
+       "km": "បំពង់តូច (កាណាលីគូលុស)"
+      },
+      {
+       "en": "Perforating (Volkmann’s) canal",
+       "fr": "Canal perforant (de Volkmann)",
+       "km": "បំពង់ជ្រាបចូល (វ៉ុលមែន)"
+      },
+      {
+       "en": "Bone matrix",
+       "fr": "Matrice osseuse",
+       "km": "ម៉ាទ្រីសឆ្អឹង"
+      },
+      {
+       "en": "Collagen fiber",
+       "fr": "Fibre de collagène",
+       "km": "សរសៃកូឡាជែន"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The structural and functional unit of compact bone is the…",
+     "opts": [
+      "osteon",
+      "trabecula",
+      "lacuna",
+      "periosteum"
+     ],
+     "c": 0,
+     "tip": "Central canal plus its concentric lamellae."
+    },
+    {
+     "t": "mcq",
+     "q": "Osteocytes are located in…",
+     "opts": [
+      "lacunae",
+      "central canals",
+      "canaliculi",
+      "the periosteum"
+     ],
+     "c": 0,
+     "tip": "Tiny cavities in the bone matrix."
+    },
+    {
+     "t": "mcq",
+     "q": "Canaliculi are important because they…",
+     "opts": [
+      "carry nutrients to bone cells through the hard matrix",
+      "store fat",
+      "make blood cells",
+      "produce hormones"
+     ],
+     "c": 0,
+     "tip": "They connect lacunae with the central canal."
+    },
+    {
+     "t": "mcq",
+     "q": "Spongy bone is composed of…",
+     "opts": [
+      "trabeculae",
+      "osteons",
+      "lamellae only",
+      "fibrocartilage"
+     ],
+     "c": 0,
+     "tip": "Needlelike pieces of bone with marrow-filled spaces."
+    },
+    {
+     "t": "mcq",
+     "q": "Which component of bone matrix gives flexibility and tensile strength?",
+     "opts": [
+      "Collagen fibers",
+      "Calcium salts",
+      "Water",
+      "Fat"
+     ],
+     "c": 0,
+     "tip": "Calcium salts give hardness."
+    },
+    {
+     "t": "mcq",
+     "q": "Calcium salts in the matrix make bone…",
+     "opts": [
+      "hard and resistant to compression",
+      "flexible",
+      "soft",
+      "elastic"
+     ],
+     "c": 0,
+     "tip": "Organic parts give flexibility."
+    },
+    {
+     "t": "tf",
+     "q": "Perforating (Volkmann’s) canals run parallel to the central canals.",
+     "a": false,
+     "tip": "They run at right angles to the shaft and the central canals."
+    },
+    {
+     "t": "open",
+     "q": "How does the structure of compact bone differ from the structure of spongy bone?",
+     "a": "Compact bone appears solid and very dense with few holes. Spongy bone looks like the cross-beams of a house with lots of space between the bone spicules (trabeculae).",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What is the importance of canaliculi?",
+     "a": "They carry nutrients to the bone cells.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Explain how bone can be both hard and flexible.",
+     "a": "Calcium salts in the matrix provide hardness and resist compression, while the organic components, especially collagen fibers, provide flexibility and tensile strength.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l5",
+   "title": "Bone Formation and Growth",
+   "icon": "🌱",
+   "sub": "pp. 167–168",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Bone Formation and Growth",
+     "blocks": [
+      {
+       "p": "The skeleton is made of two strong supportive tissues, cartilage and bone. In embryos it is mainly hyaline cartilage; in young children most cartilage has been replaced by bone. Cartilage remains only in a few places such as the bridge of the nose, parts of the ribs and the joints."
+      },
+      {
+       "p": "Except for flat bones, which form on fibrous membranes, most bones develop using hyaline cartilage structures as models. This process of bone formation is ossification and has two major phases. First, the hyaline cartilage model is covered with bone matrix (a bone collar) by bone-building cells called osteoblasts. Then, in the fetus, the enclosed cartilage model is replaced by bone and its center is digested away, opening a medullary cavity."
+      },
+      {
+       "cap": "Figure 5.5 Stages of long-bone formation in an embryo, fetus and young child. Labels: hyaline cartilage model, bone collar, medullary cavity, new bone forming, epiphyseal plate cartilage, articular cartilage, spongy bone, new center of bone growth, invading blood vessels."
+      },
+      {
+       "h": "Growth in length"
+      },
+      {
+       "p": "By birth, most cartilage models have become bone except for two regions: the articular cartilages and the epiphyseal plates. For a bone to lengthen, new cartilage forms continuously on the joint-facing side of the articular cartilage and on the side of the epiphyseal plate facing the bone end, while the old cartilage next to the medullary cavity is broken down and replaced by bone matrix."
+      },
+      {
+       "cap": "Figure 5.6 Growth and remodeling of long bones: cartilage grows, then is replaced by bone at the articular cartilages and epiphyseal plates."
+      },
+      {
+       "h": "Growth in width"
+      },
+      {
+       "p": "Growing bones also widen. Osteoblasts in the periosteum add bone matrix to the outside of the diaphysis while osteoclasts in the endosteum remove bone from the inner face of the shaft wall, enlarging the medullary cavity. Because both occur at about the same rate, the circumference expands. This is appositional growth. Growth in length and in diameter is controlled by hormones, mainly growth hormone and, at puberty, the sex hormones; it ends in adolescence when the epiphyseal plates are completely converted to bone."
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Put the steps of long-bone formation in order",
+     "items": [
+      "Hyaline cartilage model forms",
+      "Osteoblasts cover the model with a bone collar",
+      "The cartilage model is replaced by bone",
+      "The center is digested, forming a medullary cavity",
+      "Cartilage persists only at articular cartilages and epiphyseal plates"
+     ],
+     "tip": "Embryo → fetus → child."
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Ossification",
+       "fr": "Ossification",
+       "km": "ដំណើរការកកើតឆ្អឹង"
+      },
+      {
+       "en": "Osteoblast",
+       "fr": "Ostéoblaste",
+       "km": "កោសិកាបង្កើតឆ្អឹង (អូស្តេអូប្លាស)"
+      },
+      {
+       "en": "Osteoclast",
+       "fr": "Ostéoclaste",
+       "km": "កោសិកាបំផ្លាញឆ្អឹង (អូស្តេអូក្លាស)"
+      },
+      {
+       "en": "Hyaline cartilage",
+       "fr": "Cartilage hyalin",
+       "km": "ឆ្អឹងខ្ចីហ៊ីយ៉ាឡាំង"
+      },
+      {
+       "en": "Bone collar",
+       "fr": "Manchon osseux",
+       "km": "កងឆ្អឹងព័ទ្ធ"
+      },
+      {
+       "en": "Appositional growth",
+       "fr": "Croissance en épaisseur",
+       "km": "ការលូតលាស់ក្រាស់ឆ្អឹង"
+      },
+      {
+       "en": "Growth hormone",
+       "fr": "Hormone de croissance",
+       "km": "អ័រម៉ូនលូតលាស់"
+      },
+      {
+       "en": "Sex hormones",
+       "fr": "Hormones sexuelles",
+       "km": "អ័រម៉ូនភេទ"
+      },
+      {
+       "en": "Fibrous membrane",
+       "fr": "Membrane fibreuse",
+       "km": "ភ្នាសសរសៃ"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "In the embryo, the skeleton is mostly made of…",
+     "opts": [
+      "hyaline cartilage",
+      "compact bone",
+      "spongy bone",
+      "fat"
+     ],
+     "c": 0,
+     "tip": "Cartilage is later replaced by bone."
+    },
+    {
+     "t": "mcq",
+     "q": "Flat bones of the skull form on…",
+     "opts": [
+      "fibrous membranes",
+      "hyaline cartilage models",
+      "muscle",
+      "tendons"
+     ],
+     "c": 0,
+     "tip": "Most other bones use hyaline cartilage models."
+    },
+    {
+     "t": "mcq",
+     "q": "Bone-building cells are…",
+     "opts": [
+      "osteoblasts",
+      "osteoclasts",
+      "chondrocytes",
+      "fibroblasts"
+     ],
+     "c": 0,
+     "tip": "They lay down bone matrix."
+    },
+    {
+     "t": "mcq",
+     "q": "Bones widen by…",
+     "opts": [
+      "appositional growth",
+      "epiphyseal growth",
+      "filtration",
+      "fibrosis"
+     ],
+     "c": 0,
+     "tip": "Osteoblasts in the periosteum add matrix; osteoclasts in the endosteum remove it."
+    },
+    {
+     "t": "mcq",
+     "q": "After birth, hyaline cartilage persists mainly at…",
+     "opts": [
+      "articular cartilages and epiphyseal plates",
+      "the diaphysis",
+      "the periosteum",
+      "the compact bone"
+     ],
+     "c": 0,
+     "tip": "These allow growth in length."
+    },
+    {
+     "t": "mcq",
+     "q": "Which hormones control bone growth?",
+     "opts": [
+      "Growth hormone and (at puberty) sex hormones",
+      "Insulin only",
+      "Adrenaline only",
+      "Thyroxine only"
+     ],
+     "c": 0,
+     "tip": "Growth ends when the epiphyseal plates ossify."
+    },
+    {
+     "t": "tf",
+     "q": "Epiphyseal plates remain active throughout adult life.",
+     "a": false,
+     "tip": "They are completely converted to bone at the end of adolescence."
+    },
+    {
+     "t": "open",
+     "q": "Bones don’t begin as bones. What do they begin as?",
+     "a": "Membranes or cartilage.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "How does a long bone grow in length?",
+     "a": "New cartilage forms on the joint side of the articular cartilage and on the bone-end side of the epiphyseal plate, while old cartilage next to the medullary cavity is broken down and replaced by bone.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Which cells widen a growing bone, and where are they found?",
+     "a": "Osteoblasts in the periosteum add bone matrix to the outside, and osteoclasts in the endosteum remove bone from the inside of the shaft wall, enlarging the medullary cavity.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l6",
+   "title": "Bone Remodeling and Rickets",
+   "icon": "🔄",
+   "sub": "pp. 168–170",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Bone Remodeling",
+     "blocks": [
+      {
+       "p": "Bone is not lifeless: it is a dynamic, active tissue that is remodeled continually in response to two factors: (1) the calcium ion level in the blood and (2) the pull of gravity and muscles on the skeleton."
+      },
+      {
+       "h": "Calcium and PTH"
+      },
+      {
+       "p": "When blood calcium drops below its homeostatic level, the parathyroid glands release parathyroid hormone (PTH). PTH activates osteoclasts, giant bone-destroying cells, which break down bone matrix and release calcium ions into the blood. When blood calcium is too high (hypercalcemia), osteoblasts deposit calcium in the bone matrix as hard calcium salts."
+      },
+      {
+       "h": "Mechanical stress"
+      },
+      {
+       "p": "Remodeling keeps bones proportioned and strong as the body grows and makes bones thicker with large projections where bulky muscles attach. At such sites osteoblasts lay down new matrix and become trapped within it; trapped osteoblasts become osteocytes. By contrast, the bones of bedridden or inactive people lose mass and atrophy because they are not stressed."
+      },
+      {
+       "p": "The two mechanisms work together: PTH determines when bone is broken down or formed (according to blood calcium needs), and muscle pull and gravity determine where."
+      },
+      {
+       "h": "Homeostatic Imbalance 5.1: Rickets"
+      },
+      {
+       "p": "Rickets is a disease of children in which the bones fail to calcify. The bones soften and the weight-bearing leg bones become bowed. It is usually due to a lack of calcium in the diet or of vitamin D, which is needed to absorb calcium into the bloodstream. It is uncommon in the United States because milk and bread are fortified with vitamin D, but it remains a problem in other parts of the world."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Controls of bone remodeling",
+     "head": [
+      "Stimulus",
+      "Receptor / cells",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Low blood calcium",
+       "Parathyroid glands release PTH",
+       "Osteoclasts break down bone matrix → calcium released into blood"
+      ],
+      [
+       "High blood calcium (hypercalcemia)",
+       "Osteoblasts",
+       "Calcium deposited in bone matrix as calcium salts"
+      ],
+      [
+       "Muscle pull and gravity (mechanical stress)",
+       "Osteoblasts / osteoclasts",
+       "Bone thickens and forms projections where stress is greatest"
+      ],
+      [
+       "Inactivity or bed rest",
+       "—",
+       "Bone loses mass and atrophies"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Remodeling",
+       "fr": "Remodelage",
+       "km": "ការកែទម្រង់ឆ្អឹង"
+      },
+      {
+       "en": "Parathyroid hormone (PTH)",
+       "fr": "Parathormone (PTH)",
+       "km": "អ័រម៉ូនប៉ារ៉ាទីរ៉ូអ៊ីត (PTH)"
+      },
+      {
+       "en": "Parathyroid gland",
+       "fr": "Glande parathyroïde",
+       "km": "ក្រពេញប៉ារ៉ាទីរ៉ូអ៊ីត"
+      },
+      {
+       "en": "Hypercalcemia",
+       "fr": "Hypercalcémie",
+       "km": "កាល់ស្យូមក្នុងឈាមខ្ពស់"
+      },
+      {
+       "en": "Rickets",
+       "fr": "Rachitisme",
+       "km": "ជំងឺរីគេត (ឆ្អឹងទន់ក្នុងកុមារ)"
+      },
+      {
+       "en": "Vitamin D",
+       "fr": "Vitamine D",
+       "km": "វីតាមីន D"
+      },
+      {
+       "en": "Atrophy",
+       "fr": "Atrophie",
+       "km": "ការស្វិត"
+      },
+      {
+       "en": "Mechanical stress",
+       "fr": "Contrainte mécanique",
+       "km": "សម្ពាធមេកានិក"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "PTH is released when blood calcium is…",
+     "opts": [
+      "low",
+      "high",
+      "normal",
+      "absent"
+     ],
+     "c": 0,
+     "tip": "PTH activates osteoclasts to release calcium."
+    },
+    {
+     "t": "mcq",
+     "q": "Osteoclasts are…",
+     "opts": [
+      "bone-destroying cells",
+      "bone-building cells",
+      "mature bone cells",
+      "cartilage cells"
+     ],
+     "c": 0,
+     "tip": "They break down matrix."
+    },
+    {
+     "t": "mcq",
+     "q": "Hypercalcemia stimulates…",
+     "opts": [
+      "osteoblasts to deposit calcium in bone",
+      "osteoclasts to release calcium",
+      "parathyroid secretion",
+      "bone atrophy"
+     ],
+     "c": 0,
+     "tip": "Excess blood calcium is stored in bone."
+    },
+    {
+     "t": "mcq",
+     "q": "Rickets is usually caused by…",
+     "opts": [
+      "lack of calcium or vitamin D",
+      "excess exercise",
+      "excess PTH only",
+      "a fracture"
+     ],
+     "c": 0,
+     "tip": "Bones fail to calcify and bow."
+    },
+    {
+     "t": "mcq",
+     "q": "Which factor determines WHERE bone is added or removed?",
+     "opts": [
+      "Muscle pull and gravity",
+      "PTH",
+      "Insulin",
+      "Vitamin C"
+     ],
+     "c": 0,
+     "tip": "PTH determines when; stress determines where."
+    },
+    {
+     "t": "mcq",
+     "q": "Bones of bedridden people tend to…",
+     "opts": [
+      "lose mass and atrophy",
+      "become thicker",
+      "become harder",
+      "grow longer"
+     ],
+     "c": 0,
+     "tip": "They are no longer stressed."
+    },
+    {
+     "t": "tf",
+     "q": "Bone is a static tissue that never changes after growth ends.",
+     "a": false,
+     "tip": "Bone is remodeled continually."
+    },
+    {
+     "t": "open",
+     "q": "Which stimulus—PTH or mechanical forces—is more important in maintaining blood calcium than in maintaining bone strength?",
+     "a": "The hormonal stimulus (PTH) maintains blood calcium homeostasis.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "If osteoclasts in a long bone are more active than osteoblasts, what change in bone mass is likely to occur?",
+     "a": "Bones will become thinner and weaker because osteoclasts are bone-destroying cells.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Why do rickets patients have bowed legs?",
+     "a": "Without enough calcium or vitamin D the bones fail to calcify, so they soften and the weight-bearing leg bones bend under the body’s weight.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l7",
+   "title": "Bone Fractures and Repair",
+   "icon": "🩹",
+   "sub": "pp. 170–172",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Bone Fractures",
+     "blocks": [
+      {
+       "h": "Homeostatic Imbalance 5.2"
+      },
+      {
+       "p": "For their low mass, bones are very strong, yet they can fracture (break) at any age. In youth most fractures result from exceptional trauma (football, skating, skiing, automobile accidents); in old age bones thin and weaken, so fractures are more frequent."
+      },
+      {
+       "p": "A fracture in which the bone breaks cleanly but does not penetrate the skin is a closed (simple) fracture. If the broken ends penetrate the skin, it is an open (compound) fracture."
+      },
+      {
+       "p": "Treatment is reduction (realignment of the broken ends) followed by immobilization. In a closed reduction the physician coaxes the ends back by hand; in an open reduction surgery is done and the ends are secured with pins or wires. A cast or traction then immobilizes the bone. A simple fracture heals in 6–8 weeks but takes longer in large bones and in older people because of poorer circulation."
+      },
+      {
+       "h": "Four stages of repair (Figure 5.7)"
+      },
+      {
+       "li": [
+        "1. A hematoma forms: ruptured blood vessels form a blood-filled swelling; bone cells deprived of nutrition die.",
+        "2. A fibrocartilage callus forms: new capillaries (granulation tissue) grow into the clot, phagocytes dispose of dead tissue, and internal (endosteum) and external (periosteum) calluses of cartilage matrix, bone matrix and collagen fibers splint the break.",
+        "3. The bony callus forms: osteoblasts and osteoclasts migrate in and multiply, and the fibrocartilage callus is gradually replaced by a bony callus of spongy bone.",
+        "4. Bone remodeling occurs: over weeks to months the bony callus is remodeled in response to mechanical stress, forming a strong permanent patch."
+       ]
+      },
+      {
+       "cap": "Figure 5.7 Stages in the healing of a bone fracture: hematoma forms; fibrocartilage callus forms; bony callus forms; bone remodeling occurs."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 5.2 Common types of fractures",
+     "head": [
+      "Fracture type",
+      "Description",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Comminuted",
+       "Bone breaks into three or more fragments",
+       "Particularly common in older people, whose bones are more brittle"
+      ],
+      [
+       "Compression",
+       "Bone is crushed",
+       "Common in porous (osteoporotic) bones of older people"
+      ],
+      [
+       "Depressed",
+       "Broken bone portion is pressed inward",
+       "Typical of skull fracture"
+      ],
+      [
+       "Impacted",
+       "Broken bone ends are forced into each other",
+       "Commonly occurs when someone tries to break a fall with outstretched arms"
+      ],
+      [
+       "Spiral",
+       "Ragged break caused by excessive twisting forces",
+       "Common sports fracture"
+      ],
+      [
+       "Greenstick",
+       "Bone breaks incompletely, like a green twig",
+       "Common in children, whose bones are more flexible"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Put the four stages of fracture repair in order",
+     "items": [
+      "Hematoma forms",
+      "Fibrocartilage callus forms",
+      "Bony callus forms",
+      "Bone remodeling occurs"
+     ],
+     "tip": "Hematoma → fibrocartilage callus → bony callus → remodeling."
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Fracture",
+       "fr": "Fracture",
+       "km": "ការបាក់ឆ្អឹង"
+      },
+      {
+       "en": "Closed (simple) fracture",
+       "fr": "Fracture fermée (simple)",
+       "km": "ការបាក់ឆ្អឹងបិទ"
+      },
+      {
+       "en": "Open (compound) fracture",
+       "fr": "Fracture ouverte (compliquée)",
+       "km": "ការបាក់ឆ្អឹងបើក"
+      },
+      {
+       "en": "Reduction",
+       "fr": "Réduction",
+       "km": "ការតម្រឹមឆ្អឹង"
+      },
+      {
+       "en": "Hematoma",
+       "fr": "Hématome",
+       "km": "ដុំឈាមកក (ហេម៉ាតូម)"
+      },
+      {
+       "en": "Callus",
+       "fr": "Cal",
+       "km": "កាលុស"
+      },
+      {
+       "en": "Granulation tissue",
+       "fr": "Tissu de granulation",
+       "km": "ជាលិកាគ្រាប់ (ហ្គ្រានូឡាស្យុង)"
+      },
+      {
+       "en": "Comminuted fracture",
+       "fr": "Fracture comminutive",
+       "km": "ការបាក់ឆ្អឹងជាច្រើនកំណាត់"
+      },
+      {
+       "en": "Greenstick fracture",
+       "fr": "Fracture en bois vert",
+       "km": "ការបាក់ឆ្អឹងមិនដាច់ស្រឡះ"
+      },
+      {
+       "en": "Spiral fracture",
+       "fr": "Fracture spiroïde",
+       "km": "ការបាក់ឆ្អឹងវិល"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "A fracture that penetrates the skin is…",
+     "opts": [
+      "open (compound)",
+      "closed (simple)",
+      "greenstick",
+      "impacted"
+     ],
+     "c": 0,
+     "tip": "Closed fractures do not break the skin."
+    },
+    {
+     "t": "mcq",
+     "q": "Realignment of the broken bone ends is called…",
+     "opts": [
+      "reduction",
+      "remodeling",
+      "ossification",
+      "callus"
+     ],
+     "c": 0,
+     "tip": "Closed or open reduction."
+    },
+    {
+     "t": "mcq",
+     "q": "The first stage of fracture repair is formation of…",
+     "opts": [
+      "a hematoma",
+      "a bony callus",
+      "a fibrocartilage callus",
+      "remodeled bone"
+     ],
+     "c": 0,
+     "tip": "A blood-filled swelling."
+    },
+    {
+     "t": "mcq",
+     "q": "Which fracture is common in children whose bones are flexible?",
+     "opts": [
+      "Greenstick",
+      "Comminuted",
+      "Compression",
+      "Depressed"
+     ],
+     "c": 0,
+     "tip": "The bone breaks incompletely like a green twig."
+    },
+    {
+     "t": "mcq",
+     "q": "Which fracture is typical of the skull?",
+     "opts": [
+      "Depressed",
+      "Spiral",
+      "Greenstick",
+      "Impacted"
+     ],
+     "c": 0,
+     "tip": "The broken portion is pressed inward."
+    },
+    {
+     "t": "mcq",
+     "q": "The bony callus is made of…",
+     "opts": [
+      "spongy bone",
+      "hyaline cartilage",
+      "fat",
+      "elastic tissue"
+     ],
+     "c": 0,
+     "tip": "It replaces the fibrocartilage callus."
+    },
+    {
+     "t": "tf",
+     "q": "A simple fracture usually heals in 6–8 weeks.",
+     "a": true,
+     "tip": "It takes longer in large bones and in older people."
+    },
+    {
+     "t": "open",
+     "q": "What is a fracture? What two fracture types are particularly common in older people?",
+     "a": "A fracture is a break in a bone. Compression and comminuted fractures are common in the elderly.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Why do fractures heal more slowly in older people?",
+     "a": "Their circulation is poorer, so the repair tissue receives less blood supply.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Describe the difference between closed and open reduction.",
+     "a": "In closed reduction the physician manipulates the bone ends back into position by hand; in open reduction surgery is used and the ends are secured with pins or wires.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l8",
+   "title": "Axial Skeleton: The Skull and Cranial Bones",
+   "icon": "💀",
+   "sub": "pp. 172–176",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Axial Skeleton and the Cranium",
+     "blocks": [
+      {
+       "h": "Axial skeleton"
+      },
+      {
+       "p": "The axial skeleton forms the long axis of the body and has three parts: the skull, the vertebral column and the thoracic cage. Many regional body terms match bone names; for example, the carpal region contains the carpals (wrist bones)."
+      },
+      {
+       "cap": "Figure 5.8 The human skeleton: axial skeleton (green) and appendicular skeleton (gold). Labels include skull, cranium, facial bones, vertebral column, thoracic cage, clavicle, scapula, humerus, radius, ulna, carpals, metacarpals, phalanges, pelvic girdle, femur, patella, tibia, fibula, tarsals, metatarsals."
+      },
+      {
+       "li": [
+        "On a skull or diagram, identify and name the bones of the skull and the four major skull sutures.",
+        "Describe how a newborn’s skull differs from an adult’s, and the function of fontanels."
+       ]
+      },
+      {
+       "h": "The skull"
+      },
+      {
+       "p": "The skull is formed by two sets of bones: the cranium, which encloses and protects the brain, and the facial bones, which form a cradle for the eyes and allow facial muscles to show feelings. All skull bones but one are joined by sutures, interlocking immovable joints. Only the mandible is attached by a freely movable joint."
+      },
+      {
+       "h": "Cranium"
+      },
+      {
+       "p": "The boxlike cranium has eight large flat bones. All are single except the paired parietal and temporal bones."
+      },
+      {
+       "li": [
+        "Frontal bone: forehead, bony projections under the eyebrows, and the superior part of each orbit.",
+        "Parietal bones (paired): most of the superior and lateral walls of the cranium. They meet at the sagittal suture; the coronal suture is where they meet the frontal bone.",
+        "Temporal bones (paired): inferior to the parietals, joined at the squamous sutures. Markings: external acoustic meatus (canal to the eardrum), styloid process (needlelike; neck muscles attach), zygomatic process (joins the cheekbone), mastoid process (full of air cavities, the mastoid sinuses; attachment for neck muscles), jugular foramen (jugular vein), internal acoustic meatus (cranial nerves VII and VIII), carotid canal (internal carotid artery).",
+        "Occipital bone: the most posterior cranial bone; forms the base and back wall of the skull and joins the parietals at the lambdoid suture. The foramen magnum lets the spinal cord connect with the brain; the occipital condyles rest on the first vertebra.",
+        "Sphenoid bone: butterfly-shaped, spans the skull width. The sella turcica holds the pituitary gland; the foramen ovale passes cranial nerve V; the optic canal passes the optic nerve; the superior orbital fissure passes nerves III, IV and VI; the center holds the sphenoidal sinuses.",
+        "Ethmoid bone: irregular; anterior to the sphenoid, forms the roof of the nasal cavity and part of the medial orbit walls. The crista galli (“cock’s comb”) anchors the brain’s outer covering; the cribriform plates have small holes for olfactory nerve fibers; the superior and middle nasal conchae form part of the lateral nasal wall."
+       ]
+      },
+      {
+       "h": "Mastoiditis"
+      },
+      {
+       "p": "The mastoid sinuses are so close to the middle ear, a high-risk infection site, that they may also become infected (mastoiditis), and because they are near the brain the infection may spread to the brain."
+      },
+      {
+       "cap": "Figures 5.9–5.12 Human skull in lateral, superior, inferior, anterior and posterior views. Q: What bone articulates with every other facial bone? A: The maxilla."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Cranial bones",
+     "head": [
+      "Bone",
+      "Number",
+      "Key features"
+     ],
+     "rows": [
+      [
+       "Frontal",
+       "1",
+       "Forehead, supraorbital margins, superior orbits"
+      ],
+      [
+       "Parietal",
+       "2",
+       "Superior and lateral cranium; sagittal and coronal sutures"
+      ],
+      [
+       "Temporal",
+       "2",
+       "External acoustic meatus, styloid, zygomatic and mastoid processes; jugular foramen; carotid canal"
+      ],
+      [
+       "Occipital",
+       "1",
+       "Foramen magnum, occipital condyles; lambdoid suture"
+      ],
+      [
+       "Sphenoid",
+       "1",
+       "Sella turcica, foramen ovale, optic canal, superior orbital fissure, sphenoidal sinuses"
+      ],
+      [
+       "Ethmoid",
+       "1",
+       "Crista galli, cribriform plates, superior and middle nasal conchae"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "The four major skull sutures",
+     "head": [
+      "Suture",
+      "Bones joined"
+     ],
+     "rows": [
+      [
+       "Coronal",
+       "Parietal bones with the frontal bone"
+      ],
+      [
+       "Sagittal",
+       "The two parietal bones at the midline"
+      ],
+      [
+       "Lambdoid",
+       "Parietal bones with the occipital bone"
+      ],
+      [
+       "Squamous",
+       "Temporal bones with the parietal bones"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Skull",
+       "fr": "Crâne (squelette de la tête)",
+       "km": "លលាដ៍ក្បាល"
+      },
+      {
+       "en": "Cranium",
+       "fr": "Neurocrâne",
+       "km": "ឆ្អឹងស្រោបខួរក្បាល (គ្រ៉ានីញ៉ូម)"
+      },
+      {
+       "en": "Suture",
+       "fr": "Suture",
+       "km": "ថ្នេរលលាដ៍ក្បាល"
+      },
+      {
+       "en": "Frontal bone",
+       "fr": "Os frontal",
+       "km": "ឆ្អឹងថ្ងាស"
+      },
+      {
+       "en": "Parietal bone",
+       "fr": "Os pariétal",
+       "km": "ឆ្អឹងកំពូលក្បាល (ប៉ារីអ៊ីតាល់)"
+      },
+      {
+       "en": "Temporal bone",
+       "fr": "Os temporal",
+       "km": "ឆ្អឹងថែមព័រ៉ាល់ (ជ្រុងក្បាល)"
+      },
+      {
+       "en": "Occipital bone",
+       "fr": "Os occipital",
+       "km": "ឆ្អឹងក្រោយក្បាល (អុកស៊ីពីតាល់)"
+      },
+      {
+       "en": "Sphenoid bone",
+       "fr": "Os sphénoïde",
+       "km": "ឆ្អឹងស្ពីណូអ៊ីត"
+      },
+      {
+       "en": "Ethmoid bone",
+       "fr": "Os ethmoïde",
+       "km": "ឆ្អឹងអេតម៉ូអ៊ីត"
+      },
+      {
+       "en": "Foramen magnum",
+       "fr": "Foramen magnum (grand trou occipital)",
+       "km": "ប្រហោងធំ (ហ្វូរ៉ាមេនម៉ាញ៉ូម)"
+      },
+      {
+       "en": "Sella turcica",
+       "fr": "Selle turcique",
+       "km": "ស៊ែឡាទួកស៊ីកា"
+      },
+      {
+       "en": "Mastoid process",
+       "fr": "Processus mastoïde",
+       "km": "ចំណោតម៉ាស្តូអ៊ីត"
+      },
+      {
+       "en": "Styloid process",
+       "fr": "Processus styloïde",
+       "km": "ចំណោតស្ទីឡូអ៊ីត"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "How many bones form the cranium?",
+     "opts": [
+      "8",
+      "14",
+      "6",
+      "12"
+     ],
+     "c": 0,
+     "tip": "Frontal, occipital, ethmoid, sphenoid + paired parietal and temporal."
+    },
+    {
+     "t": "mcq",
+     "q": "The only skull bone joined by a freely movable joint is the…",
+     "opts": [
+      "mandible",
+      "maxilla",
+      "occipital",
+      "sphenoid"
+     ],
+     "c": 0,
+     "tip": "All the others are joined by sutures."
+    },
+    {
+     "t": "mcq",
+     "q": "The foramen magnum is found in the…",
+     "opts": [
+      "occipital bone",
+      "frontal bone",
+      "sphenoid bone",
+      "ethmoid bone"
+     ],
+     "c": 0,
+     "tip": "The spinal cord connects with the brain through it."
+    },
+    {
+     "t": "mcq",
+     "q": "The pituitary gland sits in the sella turcica of the…",
+     "opts": [
+      "sphenoid bone",
+      "ethmoid bone",
+      "temporal bone",
+      "parietal bone"
+     ],
+     "c": 0,
+     "tip": "“Turk’s saddle”."
+    },
+    {
+     "t": "mcq",
+     "q": "Olfactory nerve fibers pass through the…",
+     "opts": [
+      "cribriform plates of the ethmoid bone",
+      "optic canal",
+      "foramen ovale",
+      "jugular foramen"
+     ],
+     "c": 0,
+     "tip": "They carry impulses from the smell receptors."
+    },
+    {
+     "t": "mcq",
+     "q": "The suture between the parietal bones and the frontal bone is the…",
+     "opts": [
+      "coronal suture",
+      "sagittal suture",
+      "lambdoid suture",
+      "squamous suture"
+     ],
+     "c": 0,
+     "tip": "Sagittal = between the two parietals."
+    },
+    {
+     "t": "mcq",
+     "q": "The jugular vein passes through the…",
+     "opts": [
+      "jugular foramen",
+      "carotid canal",
+      "optic canal",
+      "foramen ovale"
+     ],
+     "c": 0,
+     "tip": "At the junction of the occipital and temporal bones."
+    },
+    {
+     "t": "tf",
+     "q": "The mastoid sinuses are close to the middle ear, so ear infections can spread to them.",
+     "a": true,
+     "tip": "This is mastoiditis."
+    },
+    {
+     "t": "open",
+     "q": "What are the three main parts of the axial skeleton?",
+     "a": "The skull, the vertebral column and the bony thorax (thoracic cage).",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which bones are connected by the coronal suture? By the sagittal suture?",
+     "a": "The frontal bone joins the parietals at the coronal suture. The parietals join one another at the sagittal suture.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which bone has the cribriform plate and crista galli?",
+     "a": "The ethmoid bone.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c5_l9",
+   "title": "Facial Bones, Paranasal Sinuses and the Hyoid Bone",
+   "icon": "😀",
+   "sub": "pp. 176–178",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Facial Bones",
+     "blocks": [
+      {
+       "p": "Fourteen bones make up the face. Twelve are paired; only the mandible and the vomer are single."
+      },
+      {
+       "li": [
+        "Maxillae: fuse to form the upper jaw. All facial bones except the mandible join the maxillae, so they are the “keystone” bones of the face. They carry the upper teeth in the alveolar process. Their palatine processes form the anterior part of the hard palate. They contain sinuses that drain into the nose.",
+        "Palatine bones (paired): lie posterior to the palatine processes of the maxillae and form the posterior hard palate. Failure of these or the palatine processes to fuse results in cleft palate.",
+        "Zygomatic bones: the cheekbones; part of the lateral orbit walls.",
+        "Lacrimal bones: fingernail-sized bones of the medial orbit wall; each has a groove for the passage of tears.",
+        "Nasal bones: small rectangular bones forming the bridge of the nose (the lower nose is hyaline cartilage).",
+        "Vomer: single median bone of the nasal cavity (“plow”); forms the inferior part of the bony nasal septum.",
+        "Inferior nasal conchae: thin curved bones projecting from the lateral nasal walls (the superior and middle conchae belong to the ethmoid).",
+        "Mandible: the lower jaw, the largest and strongest facial bone. It forms the only freely movable joints of the skull with the temporal bones (feel them just in front of the ears as you open your mouth). The body forms the chin; two rami connect to the temporal bones; the lower teeth sit in alveoli of the alveolar process."
+       ]
+      },
+      {
+       "h": "Paranasal sinuses"
+      },
+      {
+       "p": "Sinuses in the frontal, ethmoid, sphenoid and maxillary bones surround the nasal cavity (hence “paranasal”). They lighten the skull and amplify the voice."
+      },
+      {
+       "cap": "Figure 5.13 Paranasal sinuses: frontal, ethmoid, sphenoidal and maxillary sinuses (anterior and medial views)."
+      },
+      {
+       "h": "Homeostatic Imbalance 5.3: Sinusitis"
+      },
+      {
+       "p": "The mucosa lining the sinuses is continuous with that of the nose and throat, so infections spread into the sinuses and cause sinusitis; the usual result is a headache or upper jaw pain."
+      },
+      {
+       "h": "The hyoid bone"
+      },
+      {
+       "p": "Though not part of the skull, the hyoid bone lies close to the mandible and temporal bones. It is the only bone of the body that does not articulate with any other bone. It is suspended about 2 cm above the larynx, anchored by ligaments to the styloid processes of the temporal bones. Horseshoe-shaped with a body and two pairs of horns, it is a movable base for the tongue and attachment for neck muscles that raise and lower the larynx during swallowing and speaking."
+      },
+      {
+       "cap": "Figure 5.14 The hyoid bone, anterior view: body, greater horn, lesser horn."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "The 14 facial bones",
+     "head": [
+      "Bone",
+      "Number",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Maxilla",
+       "2",
+       "Upper jaw; keystone of the face; alveolar and palatine processes; maxillary sinus"
+      ],
+      [
+       "Palatine",
+       "2",
+       "Posterior part of the hard palate"
+      ],
+      [
+       "Zygomatic",
+       "2",
+       "Cheekbones; lateral orbit"
+      ],
+      [
+       "Lacrimal",
+       "2",
+       "Medial orbit; groove for tears"
+      ],
+      [
+       "Nasal",
+       "2",
+       "Bridge of the nose"
+      ],
+      [
+       "Inferior nasal concha",
+       "2",
+       "Lateral nasal wall"
+      ],
+      [
+       "Vomer",
+       "1",
+       "Inferior part of the nasal septum"
+      ],
+      [
+       "Mandible",
+       "1",
+       "Lower jaw; only movable skull joint (with temporal bone)"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Facial bones",
+       "fr": "Os de la face",
+       "km": "ឆ្អឹងមុខ"
+      },
+      {
+       "en": "Maxilla",
+       "fr": "Maxillaire",
+       "km": "ឆ្អឹងថ្គាមលើ"
+      },
+      {
+       "en": "Mandible",
+       "fr": "Mandibule",
+       "km": "ឆ្អឹងថ្គាមក្រោម"
+      },
+      {
+       "en": "Zygomatic bone",
+       "fr": "Os zygomatique",
+       "km": "ឆ្អឹងថ្ពាល់"
+      },
+      {
+       "en": "Palatine bone",
+       "fr": "Os palatin",
+       "km": "ឆ្អឹងក្រអូមមាត់ (ប៉ាឡាទីន)"
+      },
+      {
+       "en": "Lacrimal bone",
+       "fr": "Os lacrymal",
+       "km": "ឆ្អឹងទឹកភ្នែក"
+      },
+      {
+       "en": "Nasal bone",
+       "fr": "Os nasal",
+       "km": "ឆ្អឹងច្រមុះ"
+      },
+      {
+       "en": "Vomer",
+       "fr": "Vomer",
+       "km": "ឆ្អឹងវ៉ូមឺ"
+      },
+      {
+       "en": "Inferior nasal concha",
+       "fr": "Cornet nasal inférieur",
+       "km": "ឆ្អឹងកន្ទុយច្រមុះក្រោម"
+      },
+      {
+       "en": "Paranasal sinuses",
+       "fr": "Sinus paranasaux",
+       "km": "ប្រហោងខ្យល់ជុំវិញច្រមុះ"
+      },
+      {
+       "en": "Hyoid bone",
+       "fr": "Os hyoïde",
+       "km": "ឆ្អឹងអ៊ីអូអ៊ីត"
+      },
+      {
+       "en": "Cleft palate",
+       "fr": "Fente palatine",
+       "km": "ក្រអូមមាត់ស្រយ៉ក"
+      },
+      {
+       "en": "Sinusitis",
+       "fr": "Sinusite",
+       "km": "រលាកប្រហោងខ្យល់ច្រមុះ"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "How many facial bones are there?",
+     "opts": [
+      "14",
+      "8",
+      "12",
+      "6"
+     ],
+     "c": 0,
+     "tip": "Twelve paired + mandible + vomer (single)."
+    },
+    {
+     "t": "mcq",
+     "q": "The “keystone” bones of the face are the…",
+     "opts": [
+      "maxillae",
+      "zygomatics",
+      "nasals",
+      "lacrimals"
+     ],
+     "c": 0,
+     "tip": "All facial bones except the mandible join the maxillae."
+    },
+    {
+     "t": "mcq",
+     "q": "The largest and strongest facial bone is the…",
+     "opts": [
+      "mandible",
+      "maxilla",
+      "zygomatic",
+      "vomer"
+     ],
+     "c": 0,
+     "tip": "It forms the chin and lower jaw."
+    },
+    {
+     "t": "mcq",
+     "q": "The bone that does not articulate with any other bone is the…",
+     "opts": [
+      "hyoid",
+      "vomer",
+      "lacrimal",
+      "mandible"
+     ],
+     "c": 0,
+     "tip": "It is anchored by ligaments to the styloid processes."
+    },
+    {
+     "t": "mcq",
+     "q": "A groove for the passage of tears is found on the…",
+     "opts": [
+      "lacrimal bone",
+      "nasal bone",
+      "vomer",
+      "palatine bone"
+     ],
+     "c": 0,
+     "tip": "Lacrima = tear."
+    },
+    {
+     "t": "mcq",
+     "q": "Failure of the palatine processes to fuse medially results in…",
+     "opts": [
+      "cleft palate",
+      "sinusitis",
+      "mastoiditis",
+      "scoliosis"
+     ],
+     "c": 0,
+     "tip": "A congenital condition."
+    },
+    {
+     "t": "mcq",
+     "q": "Which bone forms the inferior part of the bony nasal septum?",
+     "opts": [
+      "Vomer",
+      "Ethmoid concha",
+      "Nasal bone",
+      "Maxilla"
+     ],
+     "c": 0,
+     "tip": "Vomer means “plow”."
+    },
+    {
+     "t": "tf",
+     "q": "The mandible forms the only freely movable joints in the skull.",
+     "a": true,
+     "tip": "Temporomandibular joints, found in front of the ears."
+    },
+    {
+     "t": "open",
+     "q": "Johnny was vigorously exercising the only joints in the skull that are freely movable. What would you guess he was doing?",
+     "a": "Eating or talking. These are the temporomandibular joints.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which skull bone(s) form the “keystone of the face”?",
+     "a": "The maxillae.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What is the function of the paranasal sinuses?",
+     "a": "They lighten the skull bones and amplify the sounds we make when we speak.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l10",
+   "title": "The Vertebral Column (Spine)",
+   "icon": "🧍",
+   "sub": "pp. 178–182",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Vertebral Column: Structure and Curvatures",
+     "blocks": [
+      {
+       "li": [
+        "Name the parts of a typical vertebra and explain how cervical, thoracic and lumbar vertebrae differ.",
+        "Discuss the importance of intervertebral discs and spinal curvatures.",
+        "Explain how scoliosis, lordosis and kyphosis differ."
+       ]
+      },
+      {
+       "p": "The vertebral column (spine) extends from the skull, which it supports, to the pelvis, where it transmits body weight to the lower limbs. It is not a rigid rod: it is formed from 26 irregular bones connected by ligaments into a flexible, curved structure. It encloses and protects the spinal cord."
+      },
+      {
+       "p": "Before birth there are 33 separate vertebrae; 9 fuse to form the sacrum and the coccyx. Of the 24 single bones, 7 neck vertebrae are cervical, the next 12 are thoracic and the remaining 5 of the lower back are lumbar. Meal times (7 a.m., 12 noon, 5 p.m.) help recall these numbers."
+      },
+      {
+       "cap": "Figure 5.15 The vertebral column: cervical (C1–C7), thoracic (T1–T12), lumbar (L1–L5), sacral and coccygeal regions; thin discs in the thoracic region allow flexibility, thick discs in the lumbar region reduce it."
+      },
+      {
+       "h": "Intervertebral discs"
+      },
+      {
+       "p": "Vertebrae are separated by pads of flexible fibrocartilage, the intervertebral discs, which cushion the vertebrae, absorb shock and allow flexibility. In young people discs are about 90% water, spongy and compressible; with age the water content falls and the discs become harder and less compressible."
+      },
+      {
+       "h": "Homeostatic Imbalance 5.4: Herniated disc"
+      },
+      {
+       "p": "Drying of the discs and weakening of the ligaments predisposes older people to herniated (“slipped”) discs; exceptional twisting forces can also cause it. If the protruding disc presses on the spinal cord or spinal nerves, numbness and excruciating pain can result."
+      },
+      {
+       "h": "Spinal curvatures"
+      },
+      {
+       "p": "The discs and the S-shaped spine prevent shock to the head when we walk or run. The thoracic and sacral curvatures are primary curvatures because they are present at birth; together they give the newborn a C-shaped spine. The cervical and lumbar curvatures are secondary curvatures: the cervical appears when the baby begins to raise its head, and the lumbar when the baby begins to walk. In adults the secondary curvatures help center the body weight over the lower limbs."
+      },
+      {
+       "cap": "Figure 5.16 The C-shaped spine typical of a newborn."
+      },
+      {
+       "h": "Homeostatic Imbalance 5.5: Abnormal curvatures"
+      },
+      {
+       "p": "Scoliosis is an abnormal lateral (side-to-side) curvature; kyphosis is an exaggerated thoracic curvature (hunchback); lordosis is an exaggerated lumbar curvature (swayback). They may be congenital or result from disease, poor posture, unequal muscle pull or injury. Treatment includes braces, casts or surgery."
+      }
+     ]
+    },
+    {
+     "t": "read",
+     "title": "Structure of Vertebrae",
+     "blocks": [
+      {
+       "h": "A typical vertebra (Figure 5.17)"
+      },
+      {
+       "li": [
+        "Body (centrum): disclike, weight-bearing part, facing anteriorly.",
+        "Vertebral arch: formed by the laminae and pedicles joining the body.",
+        "Vertebral foramen: canal through which the spinal cord passes.",
+        "Transverse processes: two lateral projections.",
+        "Spinous process: single posterior projection (the fused laminae).",
+        "Superior and inferior articular processes: paired projections that form joints with adjacent vertebrae."
+       ]
+      },
+      {
+       "h": "Regional characteristics (Figure 5.18)"
+      },
+      {
+       "li": [
+        "Cervical vertebrae (C1–C7): C1 (atlas) has no body; its superior surfaces receive the occipital condyles, allowing you to nod “yes”. C2 (axis) has a large upright dens that is the pivot for the atlas and skull, allowing you to say “no”. C3–C7 are the smallest and lightest with short, bifid (two-branched) spinous processes and foramina in the transverse processes for the vertebral arteries; foramina in a transverse process identify a cervical vertebra.",
+        "Thoracic vertebrae (T1–T12): larger; the only vertebrae that articulate with ribs. Heart-shaped body with costal facets; long spinous process hooking downward (giraffe head).",
+        "Lumbar vertebrae (L1–L5): massive, kidney-shaped bodies; short hatchet-shaped spinous processes (moose head); the sturdiest because most stress occurs in the lumbar region.",
+        "Sacrum: five fused vertebrae; articulates with L5 above and the coccyx below. The ala articulates with the hip bone at the sacroiliac joint. It forms the posterior wall of the pelvis and has the median sacral crest and posterior sacral foramina.",
+        "Coccyx: fused 3–5 tiny vertebrae; the human “tailbone”, a remnant of the tail of other vertebrates."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Regional characteristics of vertebrae",
+     "head": [
+      "Region",
+      "Number",
+      "Distinguishing features"
+     ],
+     "rows": [
+      [
+       "Cervical",
+       "7 (C1–C7)",
+       "Smallest; transverse foramina; short bifid spinous process; atlas (no body) and axis (dens)"
+      ],
+      [
+       "Thoracic",
+       "12 (T1–T12)",
+       "Costal facets for ribs; long downward spinous process; heart-shaped body"
+      ],
+      [
+       "Lumbar",
+       "5 (L1–L5)",
+       "Massive kidney-shaped body; short hatchet-shaped spinous process; most weight-bearing"
+      ],
+      [
+       "Sacral",
+       "5 fused",
+       "Sacrum; forms posterior pelvic wall; articulates with hip bones"
+      ],
+      [
+       "Coccygeal",
+       "3–5 fused",
+       "Coccyx (tailbone)"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Spinal curvatures",
+     "head": [
+      "Curvature",
+      "Region",
+      "Present at birth?",
+      "Appears when…"
+     ],
+     "rows": [
+      [
+       "Primary",
+       "Thoracic and sacral",
+       "Yes",
+       "Present at birth (C-shaped spine)"
+      ],
+      [
+       "Secondary",
+       "Cervical",
+       "No",
+       "Baby lifts its head"
+      ],
+      [
+       "Secondary",
+       "Lumbar",
+       "No",
+       "Baby begins to walk"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Vertebral column (spine)",
+       "fr": "Colonne vertébrale",
+       "km": "ឆ្អឹងកងខ្នង"
+      },
+      {
+       "en": "Vertebra",
+       "fr": "Vertèbre",
+       "km": "ឆ្អឹងកង"
+      },
+      {
+       "en": "Intervertebral disc",
+       "fr": "Disque intervertébral",
+       "km": "ថាសរវាងឆ្អឹងកង"
+      },
+      {
+       "en": "Herniated (slipped) disc",
+       "fr": "Hernie discale",
+       "km": "ថាសរអិល (ហឺនី)"
+      },
+      {
+       "en": "Cervical vertebrae",
+       "fr": "Vertèbres cervicales",
+       "km": "ឆ្អឹងកងក"
+      },
+      {
+       "en": "Thoracic vertebrae",
+       "fr": "Vertèbres thoraciques",
+       "km": "ឆ្អឹងកងទ្រូង"
+      },
+      {
+       "en": "Lumbar vertebrae",
+       "fr": "Vertèbres lombaires",
+       "km": "ឆ្អឹងកងចង្កេះ"
+      },
+      {
+       "en": "Sacrum",
+       "fr": "Sacrum",
+       "km": "ឆ្អឹងសាក្រូម"
+      },
+      {
+       "en": "Coccyx",
+       "fr": "Coccyx",
+       "km": "ឆ្អឹងកន្ទុយ"
+      },
+      {
+       "en": "Atlas",
+       "fr": "Atlas",
+       "km": "អាត្លាស (C1)"
+      },
+      {
+       "en": "Axis",
+       "fr": "Axis",
+       "km": "អាក់ស៊ីស (C2)"
+      },
+      {
+       "en": "Dens",
+       "fr": "Dent de l’axis",
+       "km": "ធ្មេញអាក់ស៊ីស"
+      },
+      {
+       "en": "Scoliosis",
+       "fr": "Scoliose",
+       "km": "ឆ្អឹងខ្នងកោងចំហៀង"
+      },
+      {
+       "en": "Kyphosis",
+       "fr": "Cyphose",
+       "km": "ឆ្អឹងខ្នងកោងក្រោយ (ខ្នងកោង)"
+      },
+      {
+       "en": "Lordosis",
+       "fr": "Lordose",
+       "km": "ឆ្អឹងខ្នងកោងមុខ (ចង្កេះកោង)"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The adult vertebral column contains how many separate bones?",
+     "opts": [
+      "26",
+      "33",
+      "24",
+      "31"
+     ],
+     "c": 0,
+     "tip": "24 vertebrae + sacrum + coccyx."
+    },
+    {
+     "t": "mcq",
+     "q": "How many cervical, thoracic and lumbar vertebrae are there?",
+     "opts": [
+      "7, 12, 5",
+      "12, 7, 5",
+      "5, 12, 7",
+      "7, 5, 12"
+     ],
+     "c": 0,
+     "tip": "Meal times: 7 a.m., 12 noon, 5 p.m."
+    },
+    {
+     "t": "mcq",
+     "q": "Intervertebral discs are made of…",
+     "opts": [
+      "fibrocartilage",
+      "hyaline cartilage",
+      "compact bone",
+      "elastic cartilage"
+     ],
+     "c": 0,
+     "tip": "They cushion and absorb shock."
+    },
+    {
+     "t": "mcq",
+     "q": "Which curvatures are primary curvatures?",
+     "opts": [
+      "Thoracic and sacral",
+      "Cervical and lumbar",
+      "Cervical and thoracic",
+      "Lumbar and sacral"
+     ],
+     "c": 0,
+     "tip": "Present at birth."
+    },
+    {
+     "t": "mcq",
+     "q": "Foramina in the transverse processes identify a…",
+     "opts": [
+      "cervical vertebra",
+      "thoracic vertebra",
+      "lumbar vertebra",
+      "sacral vertebra"
+     ],
+     "c": 0,
+     "tip": "Vertebral arteries pass through them."
+    },
+    {
+     "t": "mcq",
+     "q": "Which vertebrae articulate with the ribs?",
+     "opts": [
+      "Thoracic",
+      "Cervical",
+      "Lumbar",
+      "Coccygeal"
+     ],
+     "c": 0,
+     "tip": "They have costal facets."
+    },
+    {
+     "t": "mcq",
+     "q": "An exaggerated lumbar curvature (swayback) is…",
+     "opts": [
+      "lordosis",
+      "kyphosis",
+      "scoliosis",
+      "herniation"
+     ],
+     "c": 0,
+     "tip": "Kyphosis = exaggerated thoracic curve."
+    },
+    {
+     "t": "mcq",
+     "q": "The atlas (C1)…",
+     "opts": [
+      "has no body",
+      "has a dens",
+      "has costal facets",
+      "is the largest lumbar vertebra"
+     ],
+     "c": 0,
+     "tip": "It allows you to nod “yes”."
+    },
+    {
+     "t": "tf",
+     "q": "The cervical curvature develops when a baby begins to walk.",
+     "a": false,
+     "tip": "Cervical = lifts head; lumbar = begins to walk."
+    },
+    {
+     "t": "open",
+     "q": "What are the five major regions of the vertebral column?",
+     "a": "Cervical, thoracic, lumbar, sacral and coccygeal.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "How can you distinguish a lumbar vertebra from a cervical vertebra?",
+     "a": "All typical cervical vertebrae are small, have holes (foramina) in their transverse processes and a split spinous process. Lumbar vertebrae are large and blocklike with a blunt spinous process that projects straight back; they have a large body and no foramina in the transverse processes.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which spinal curvatures are present at birth?",
+     "a": "The thoracic and sacral curvatures.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "How does the shape of a newborn baby’s spine differ from that of an adult?",
+     "a": "At birth the spine is an arc (C-shaped), whereas an adult’s spine has two additional curvatures and is S-shaped.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c5_l11",
+   "title": "The Thoracic Cage",
+   "icon": "🫁",
+   "sub": "pp. 182–184",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Thoracic Cage: Sternum and Ribs",
+     "blocks": [
+      {
+       "li": [
+        "Name the components of the thoracic cage.",
+        "Describe how a true rib differs from a false rib."
+       ]
+      },
+      {
+       "p": "The sternum, ribs and thoracic vertebrae form the bony thorax, commonly called the thoracic cage, a protective cage of slender bones and cartilages around the heart, lungs and major blood vessels."
+      },
+      {
+       "cap": "Figure 5.20 The bony thorax: jugular notch, manubrium, sternal angle, body, xiphisternal joint, xiphoid process, true ribs, false ribs, floating ribs, costal cartilage, intercostal spaces."
+      },
+      {
+       "h": "Sternum"
+      },
+      {
+       "p": "The sternum (breastbone) is a flat bone formed by the fusion of the manubrium, body and xiphoid process. It attaches directly to the first seven pairs of ribs by costal cartilages. It has three landmarks:"
+      },
+      {
+       "li": [
+        "Jugular notch: the concave upper border of the manubrium; easily palpated, generally at the level of the third thoracic vertebra.",
+        "Sternal angle: the transverse ridge where the manubrium meets the body, at the level of the second ribs; a reference point for counting ribs and finding the second intercostal space to listen to heart valves.",
+        "Xiphisternal joint: where the body and xiphoid fuse, at the level of the ninth thoracic vertebra."
+       ]
+      },
+      {
+       "p": "Because the sternum is close to the surface, samples of blood-forming (hematopoietic) tissue can be taken from its marrow to diagnose blood diseases (sternal puncture). Since the heart lies right behind it, the physician must take care not to penetrate beyond the sternum."
+      },
+      {
+       "h": "Ribs"
+      },
+      {
+       "p": "Twelve pairs of ribs form the walls of the bony thorax. All articulate posteriorly with the vertebral column and curve downward and forward. The true ribs (pairs 1–7) attach directly to the sternum by costal cartilages. The false ribs (pairs 8–12) attach indirectly to the sternum or not at all. The last two pairs lack any sternal attachment and are also called floating ribs. The intercostal spaces between the ribs are filled with the intercostal muscles."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Ribs",
+     "head": [
+      "Type",
+      "Pairs",
+      "Attachment to the sternum"
+     ],
+     "rows": [
+      [
+       "True ribs",
+       "1–7",
+       "Directly, by their own costal cartilages"
+      ],
+      [
+       "False ribs",
+       "8–12",
+       "Indirectly (via the costal cartilage of a superior rib) or not at all"
+      ],
+      [
+       "Floating ribs",
+       "11–12 (last two pairs of false ribs)",
+       "None"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Sternal landmarks",
+     "head": [
+      "Landmark",
+      "Level",
+      "Use"
+     ],
+     "rows": [
+      [
+       "Jugular notch",
+       "About T3",
+       "Palpable upper border of the manubrium"
+      ],
+      [
+       "Sternal angle",
+       "Level of rib 2",
+       "Reference point for counting ribs; second intercostal space for heart valves"
+      ],
+      [
+       "Xiphisternal joint",
+       "About T9",
+       "Junction of body and xiphoid process"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Thoracic cage (bony thorax)",
+       "fr": "Cage thoracique",
+       "km": "ទ្រូងឆ្អឹង (ទ្រូងឆ្អឹងជំនី)"
+      },
+      {
+       "en": "Sternum",
+       "fr": "Sternum",
+       "km": "ឆ្អឹងទ្រូង"
+      },
+      {
+       "en": "Manubrium",
+       "fr": "Manubrium",
+       "km": "ម៉ានូប្រ៊ីញ៉ូម"
+      },
+      {
+       "en": "Xiphoid process",
+       "fr": "Processus xiphoïde",
+       "km": "ឆ្អឹងចុងទ្រូង (ស៊ីហ្វូអ៊ីត)"
+      },
+      {
+       "en": "Rib",
+       "fr": "Côte",
+       "km": "ឆ្អឹងជំនី"
+      },
+      {
+       "en": "True ribs",
+       "fr": "Côtes vraies",
+       "km": "ឆ្អឹងជំនីពិត"
+      },
+      {
+       "en": "False ribs",
+       "fr": "Fausses côtes",
+       "km": "ឆ្អឹងជំនីក្លែង"
+      },
+      {
+       "en": "Floating ribs",
+       "fr": "Côtes flottantes",
+       "km": "ឆ្អឹងជំនីអណ្តែត"
+      },
+      {
+       "en": "Costal cartilage",
+       "fr": "Cartilage costal",
+       "km": "ឆ្អឹងខ្ចីជំនី"
+      },
+      {
+       "en": "Intercostal space",
+       "fr": "Espace intercostal",
+       "km": "ចន្លោះជំនី"
+      },
+      {
+       "en": "Sternal puncture",
+       "fr": "Ponction sternale",
+       "km": "ការចាក់យកខួរឆ្អឹងទ្រូង"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The sternum is formed by fusion of…",
+     "opts": [
+      "manubrium, body and xiphoid process",
+      "clavicle and scapula",
+      "atlas and axis",
+      "ilium and ischium"
+     ],
+     "c": 0,
+     "tip": "Three parts."
+    },
+    {
+     "t": "mcq",
+     "q": "True ribs are…",
+     "opts": [
+      "pairs 1–7",
+      "pairs 8–12",
+      "pairs 11–12",
+      "pairs 5–10"
+     ],
+     "c": 0,
+     "tip": "They attach directly to the sternum."
+    },
+    {
+     "t": "mcq",
+     "q": "Floating ribs are…",
+     "opts": [
+      "the last two pairs",
+      "the first two pairs",
+      "pairs 7 and 8",
+      "all false ribs"
+     ],
+     "c": 0,
+     "tip": "They lack any sternal attachment."
+    },
+    {
+     "t": "mcq",
+     "q": "The sternal angle is at the level of the…",
+     "opts": [
+      "second rib",
+      "first rib",
+      "ninth thoracic vertebra",
+      "clavicle"
+     ],
+     "c": 0,
+     "tip": "Used to find the second intercostal space."
+    },
+    {
+     "t": "mcq",
+     "q": "The third group of bones in the thoracic cage, besides ribs and sternum, is the…",
+     "opts": [
+      "thoracic vertebrae",
+      "clavicles",
+      "lumbar vertebrae",
+      "scapulae"
+     ],
+     "c": 0,
+     "tip": "The thoracic cage = sternum + ribs + thoracic vertebrae."
+    },
+    {
+     "t": "mcq",
+     "q": "A sternal puncture is used to sample…",
+     "opts": [
+      "blood-forming marrow",
+      "cerebrospinal fluid",
+      "synovial fluid",
+      "lung tissue"
+     ],
+     "c": 0,
+     "tip": "The sternum is close to the surface."
+    },
+    {
+     "t": "tf",
+     "q": "All ribs articulate with the vertebral column posteriorly.",
+     "a": true,
+     "tip": "Anteriorly they differ: true, false, floating."
+    },
+    {
+     "t": "open",
+     "q": "What is a true rib? A false rib?",
+     "a": "A true rib is attached directly to the sternum by its own costal cartilage. A false rib attaches indirectly (by the costal cartilage of a superior rib) or not at all.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Besides the ribs and sternum, there is a third group of bones forming the thoracic cage. What is it?",
+     "a": "The (thoracic) vertebrae.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What is the function of the intercostal muscles?",
+     "a": "They fill the intercostal spaces between the ribs and help move the rib cage during breathing.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l12",
+   "title": "Appendicular Skeleton: Shoulder Girdle and Upper Limb",
+   "icon": "💪",
+   "sub": "pp. 184–189",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Appendicular Skeleton and Shoulder Girdle",
+     "blocks": [
+      {
+       "li": [
+        "Identify the bones of the shoulder and pelvic girdles and their attached limbs.",
+        "Describe the main differences between a male and a female pelvis."
+       ]
+      },
+      {
+       "p": "The appendicular skeleton has 126 bones: the bones of the limbs (appendages) and the pectoral and pelvic girdles that attach the limbs to the axial skeleton."
+      },
+      {
+       "h": "Shoulder (pectoral) girdle"
+      },
+      {
+       "p": "Each shoulder girdle consists of a clavicle and a scapula. The clavicles (collarbones) are slender, doubly curved bones attached medially to the manubrium and laterally to the scapula at the shoulder joint. The clavicle braces the arm away from the top of the thorax and helps prevent dislocation; if it breaks, the whole shoulder caves in medially."
+      },
+      {
+       "p": "The scapulae (shoulder blades) are flared “wings” loosely held by trunk muscles and not attached directly to the axial skeleton. Each triangular scapula has three borders (superior, medial/vertebral, lateral/axillary) and three angles (superior, inferior, lateral). The glenoid cavity, a shallow socket in the lateral angle, receives the head of the humerus. Two processes: the acromion (enlarged lateral end of the spine, joining the clavicle at the acromioclavicular joint) and the beaklike coracoid process (anchors arm muscles). The suprascapular notch is a nerve passageway."
+      },
+      {
+       "cap": "Figure 5.21 Bones of the shoulder girdle: articulated girdle, right clavicle (superior and inferior views), right scapula (posterior and anterior views)."
+      },
+      {
+       "p": "The shoulder girdle is light and allows exceptional freedom of movement because (1) it attaches to the axial skeleton at only one point, the sternoclavicular joint, (2) the loose scapular attachment lets it slide on the thorax, and (3) the glenoid cavity is shallow and poorly reinforced by ligaments. The drawback is easy dislocation."
+      }
+     ]
+    },
+    {
+     "t": "read",
+     "title": "Bones of the Upper Limb",
+     "blocks": [
+      {
+       "p": "Each upper limb has 30 bones: arm, forearm and hand."
+      },
+      {
+       "h": "Arm: humerus"
+      },
+      {
+       "p": "The humerus is a typical long bone. Proximally the rounded head fits into the glenoid cavity; just below is the anatomical neck. The greater and lesser tubercles (muscle attachment) are separated by the intertubercular sulcus. The surgical neck, just distal to the tubercles, is the most frequently fractured part. The deltoid tuberosity at mid-shaft receives the deltoid muscle, and the radial groove on the posterior shaft marks the course of the radial nerve. Distally are the medial trochlea (spool-like) and the lateral capitulum (ball-like), both articulating with forearm bones; the coronoid fossa (anterior) and olecranon fossa (posterior) accommodate processes of the ulna when the elbow bends, and the medial and lateral epicondyles flank them."
+      },
+      {
+       "cap": "Figure 5.22 Bones of the right arm and forearm: humerus (anterior and posterior views), radius and ulna."
+      },
+      {
+       "h": "Forearm: radius and ulna"
+      },
+      {
+       "p": "In the anatomical position the radius is the lateral (thumb-side) bone and the ulna is the medial (little-finger-side) bone. They articulate at the proximal and distal radioulnar joints and are connected along their length by the interosseous membrane. Both have a styloid process distally. The disc-shaped head of the radius articulates with the capitulum; just below is the radial tuberosity (biceps tendon). The ulna’s proximal end has the anterior coronoid process and posterior olecranon, separated by the trochlear notch, which grips the trochlea of the humerus."
+      },
+      {
+       "h": "Hand"
+      },
+      {
+       "p": "The hand skeleton has carpals, metacarpals and phalanges. The 8 carpals, in two rows of four, form the wrist (carpus) and are bound by ligaments that restrict movement. The 5 metacarpals form the palm (numbered 1–5 from the thumb); their heads are the “knuckles” in a clenched fist. Each hand has 14 phalanges: three per finger (proximal, middle, distal) except the thumb, which has two."
+      },
+      {
+       "cap": "Figure 5.23 Bones of the right hand, anterior view: carpals (scaphoid, lunate, triquetrum, pisiform; trapezium, trapezoid, capitate, hamate), metacarpals, phalanges."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Bones of the upper limb",
+     "head": [
+      "Region",
+      "Bone(s)",
+      "Number",
+      "Key features"
+     ],
+     "rows": [
+      [
+       "Shoulder girdle",
+       "Clavicle, scapula",
+       "2 per side",
+       "Clavicle braces; scapula has glenoid cavity, acromion, coracoid process"
+      ],
+      [
+       "Arm",
+       "Humerus",
+       "1",
+       "Head, tubercles, surgical neck, deltoid tuberosity, trochlea, capitulum"
+      ],
+      [
+       "Forearm",
+       "Radius (lateral) and ulna (medial)",
+       "2",
+       "Styloid processes; radial tuberosity; olecranon, coronoid process, trochlear notch"
+      ],
+      [
+       "Wrist",
+       "Carpals",
+       "8",
+       "Two rows of four"
+      ],
+      [
+       "Palm",
+       "Metacarpals",
+       "5",
+       "Heads form the knuckles"
+      ],
+      [
+       "Fingers",
+       "Phalanges",
+       "14",
+       "Three per finger, two in the thumb"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Pectoral (shoulder) girdle",
+       "fr": "Ceinture scapulaire",
+       "km": "ខ្សែក្រវ៉ាត់ស្មា"
+      },
+      {
+       "en": "Clavicle",
+       "fr": "Clavicule",
+       "km": "ឆ្អឹងក្លាវីគុល (ឆ្អឹងកអាវ)"
+      },
+      {
+       "en": "Scapula",
+       "fr": "Scapula (omoplate)",
+       "km": "ឆ្អឹងស្កាពុយឡា (ឆ្អឹងផ្ទាំងស្មា)"
+      },
+      {
+       "en": "Glenoid cavity",
+       "fr": "Cavité glénoïde",
+       "km": "ប្រហោងក្លេនូអ៊ីត"
+      },
+      {
+       "en": "Acromion",
+       "fr": "Acromion",
+       "km": "អាក្រូមីយ៉ុង"
+      },
+      {
+       "en": "Coracoid process",
+       "fr": "Processus coracoïde",
+       "km": "ចំណោតកូរ៉ាកូអ៊ីត"
+      },
+      {
+       "en": "Humerus",
+       "fr": "Humérus",
+       "km": "ឆ្អឹងដើមដៃ (ហ៊ូមឺរុស)"
+      },
+      {
+       "en": "Radius",
+       "fr": "Radius",
+       "km": "ឆ្អឹងរ៉ាឌីយុស (ឆ្អឹងកំភួនដៃខាងមេដៃ)"
+      },
+      {
+       "en": "Ulna",
+       "fr": "Ulna (cubitus)",
+       "km": "ឆ្អឹងអ៊ុលណា (ឆ្អឹងកំភួនដៃខាងម្រាមតូច)"
+      },
+      {
+       "en": "Carpals",
+       "fr": "Os du carpe",
+       "km": "ឆ្អឹងកដៃ"
+      },
+      {
+       "en": "Metacarpals",
+       "fr": "Métacarpiens",
+       "km": "ឆ្អឹងបាតដៃ"
+      },
+      {
+       "en": "Phalanges",
+       "fr": "Phalanges",
+       "km": "ឆ្អឹងម្រាម"
+      },
+      {
+       "en": "Olecranon",
+       "fr": "Olécrâne",
+       "km": "អូលេក្រានុន (ចុងកែងដៃ)"
+      },
+      {
+       "en": "Interosseous membrane",
+       "fr": "Membrane interosseuse",
+       "km": "ភ្នាសរវាងឆ្អឹង"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Each pectoral girdle consists of…",
+     "opts": [
+      "a clavicle and a scapula",
+      "a humerus and a radius",
+      "two coxal bones",
+      "a sternum and a rib"
+     ],
+     "c": 0,
+     "tip": "Pectoral = shoulder girdle."
+    },
+    {
+     "t": "mcq",
+     "q": "The single point where the shoulder girdle attaches to the axial skeleton is the…",
+     "opts": [
+      "sternoclavicular joint",
+      "acromioclavicular joint",
+      "glenoid cavity",
+      "scapular spine"
+     ],
+     "c": 0,
+     "tip": "Clavicle to the manubrium."
+    },
+    {
+     "t": "mcq",
+     "q": "The shallow socket that receives the head of the humerus is the…",
+     "opts": [
+      "glenoid cavity",
+      "acetabulum",
+      "olecranon fossa",
+      "trochlear notch"
+     ],
+     "c": 0,
+     "tip": "In the lateral angle of the scapula."
+    },
+    {
+     "t": "mcq",
+     "q": "The most frequently fractured part of the humerus is the…",
+     "opts": [
+      "surgical neck",
+      "anatomical neck",
+      "trochlea",
+      "capitulum"
+     ],
+     "c": 0,
+     "tip": "Just distal to the tubercles."
+    },
+    {
+     "t": "mcq",
+     "q": "In anatomical position, the radius is the…",
+     "opts": [
+      "lateral (thumb-side) bone",
+      "medial bone",
+      "only arm bone",
+      "carpal"
+     ],
+     "c": 0,
+     "tip": "The ulna is medial."
+    },
+    {
+     "t": "mcq",
+     "q": "How many carpals are in each wrist?",
+     "opts": [
+      "8",
+      "7",
+      "5",
+      "14"
+     ],
+     "c": 0,
+     "tip": "Two rows of four."
+    },
+    {
+     "t": "mcq",
+     "q": "The thumb has how many phalanges?",
+     "opts": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "c": 0,
+     "tip": "Each hand has 14 phalanges in total."
+    },
+    {
+     "t": "mcq",
+     "q": "The coracoid process and the acromion are parts of the…",
+     "opts": [
+      "scapula",
+      "clavicle",
+      "humerus",
+      "sternum"
+     ],
+     "c": 0,
+     "tip": "The acromion joins the clavicle."
+    },
+    {
+     "t": "tf",
+     "q": "The scapulae are directly attached to the axial skeleton.",
+     "a": false,
+     "tip": "They are loosely held in place by trunk muscles."
+    },
+    {
+     "t": "open",
+     "q": "Contrast the general function of the axial skeleton with that of the appendicular skeleton.",
+     "a": "The axial skeleton forms the body axis and protects the brain and viscera. The appendicular skeleton allows mobility and manipulation of the external environment.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What is the single point of attachment of the shoulder girdle to the axial skeleton?",
+     "a": "The clavicle attaches medially to the sternum.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Where are the carpals found, and what type of bone are they?",
+     "a": "Carpals are the short bones found in the wrist.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which bones of the upper limb have a styloid process?",
+     "a": "The radius and the ulna.",
+     "src": "book"
+    }
+   ]
+  },
+  {
+   "id": "c5_l13",
+   "title": "Pelvic Girdle: Male and Female Pelvis",
+   "icon": "⚖️",
+   "sub": "pp. 189–191",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Bones of the Pelvic Girdle",
+     "blocks": [
+      {
+       "p": "The pelvic girdle is formed by two coxal (hip) bones and the sacrum. With the coccyx, it forms the pelvis. Note that “pelvic girdle” (coxal bones + sacrum) and “pelvis” (coxal bones + sacrum + coccyx) differ slightly."
+      },
+      {
+       "cap": "Figure 5.24 The bony pelvis: articulated pelvis, coxal bone showing the fusion of ilium, ischium and pubis at the acetabulum, and comparison of male and female pelves."
+      },
+      {
+       "p": "The pelvic bones are large and heavy and securely attached to the axial skeleton through the sacrum. The sockets for the thigh bones are deep and strongly reinforced by ligaments. Weight bearing is the main function, since the upper body weight rests on the pelvis. The reproductive organs, urinary bladder and part of the large intestine lie inside the pelvis and are protected by it."
+      },
+      {
+       "h": "The three bones of each hip bone"
+      },
+      {
+       "li": [
+        "Ilium: large flaring bone forming most of the hip bone; joins the sacrum at the sacroiliac joint. The upper edge of the ala is the iliac crest, an important landmark for intramuscular injections; it ends in the anterior and posterior superior iliac spines.",
+        "Ischium: the “sit-down bone”, the most inferior part. The ischial tuberosity bears body weight when sitting; the ischial spine narrows the pelvic outlet (important in childbirth); the greater sciatic notch passes the large sciatic nerve and blood vessels, so buttock injections must be given well away from it.",
+        "Pubis: the most anterior and inferior part. The pubic and ischial rami enclose the obturator foramen (passage for vessels and nerves to the anterior thigh). The two pubic bones meet anteriorly at the pubic symphysis, a cartilaginous joint."
+       ]
+      },
+      {
+       "p": "The three bones fuse at the deep acetabulum (“vinegar cup”), which receives the head of the femur."
+      },
+      {
+       "h": "False and true pelvis"
+      },
+      {
+       "p": "The false pelvis lies superior to the true pelvis, medial to the flaring ilia. The true pelvis is surrounded by bone, inferior to the pelvic brim. The dimensions of the female true pelvis, especially the inlet and the outlet (measured between the ischial spines), are critical for childbirth and are measured by the obstetrician."
+      },
+      {
+       "h": "Male and female pelvis"
+      },
+      {
+       "li": [
+        "The female inlet is larger and more circular.",
+        "The female pelvis is shallower, with lighter and thinner bones.",
+        "The female ilia flare more laterally.",
+        "The female sacrum is shorter and less curved.",
+        "The female ischial spines are shorter and farther apart, so the outlet is larger.",
+        "The female pubic arch is more rounded because its angle is greater."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Male versus female pelvis",
+     "head": [
+      "Feature",
+      "Female",
+      "Male"
+     ],
+     "rows": [
+      [
+       "Inlet",
+       "Larger, more circular",
+       "Narrower, heart-shaped"
+      ],
+      [
+       "Overall shape and bones",
+       "Shallower; lighter and thinner",
+       "Deeper; heavier and thicker"
+      ],
+      [
+       "Ilia",
+       "Flare more laterally",
+       "Flare less"
+      ],
+      [
+       "Sacrum",
+       "Shorter, less curved",
+       "Longer, more curved"
+      ],
+      [
+       "Ischial spines",
+       "Shorter, farther apart (larger outlet)",
+       "Longer, closer together"
+      ],
+      [
+       "Pubic arch",
+       "More rounded; greater angle",
+       "Narrower, more acute angle"
+      ]
+     ],
+     "note": "Male features are given as the opposite of the female characteristics listed in the text."
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Pelvic girdle",
+       "fr": "Ceinture pelvienne",
+       "km": "ខ្សែក្រវ៉ាត់ត្រគាក"
+      },
+      {
+       "en": "Coxal (hip) bone",
+       "fr": "Os coxal",
+       "km": "ឆ្អឹងត្រគាក"
+      },
+      {
+       "en": "Pelvis",
+       "fr": "Bassin",
+       "km": "អាងត្រគាក"
+      },
+      {
+       "en": "Ilium",
+       "fr": "Ilion",
+       "km": "ឆ្អឹងអ៊ីលីញ៉ូម"
+      },
+      {
+       "en": "Ischium",
+       "fr": "Ischion",
+       "km": "ឆ្អឹងអ៊ីស្ក្យូម"
+      },
+      {
+       "en": "Pubis",
+       "fr": "Pubis",
+       "km": "ឆ្អឹងប៊ូប៊ីស"
+      },
+      {
+       "en": "Acetabulum",
+       "fr": "Acétabulum",
+       "km": "ប្រហោងត្រគាក (អាសេតាប៊ូលុំ)"
+      },
+      {
+       "en": "Iliac crest",
+       "fr": "Crête iliaque",
+       "km": "ស្នាមលើឆ្អឹងអ៊ីលីញ៉ូម (អ៊ីលីអាកក្រេស្ត)"
+      },
+      {
+       "en": "Pubic symphysis",
+       "fr": "Symphyse pubienne",
+       "km": "ស៊ីមហ្វីស៊ីសប៊ូប៊ីក"
+      },
+      {
+       "en": "Obturator foramen",
+       "fr": "Foramen obturé",
+       "km": "ប្រហោងអូប៊ឺទុយរ៉ាទ័រ"
+      },
+      {
+       "en": "Sacroiliac joint",
+       "fr": "Articulation sacro-iliaque",
+       "km": "សន្លាក់សាក្រូអ៊ីលីអាក់"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Each hip bone is formed by the fusion of…",
+     "opts": [
+      "ilium, ischium and pubis",
+      "clavicle, scapula, humerus",
+      "femur, tibia, fibula",
+      "sacrum, coccyx, ilium"
+     ],
+     "c": 0,
+     "tip": "They fuse at the acetabulum."
+    },
+    {
+     "t": "mcq",
+     "q": "The “sit-down bone” is the…",
+     "opts": [
+      "ischium",
+      "ilium",
+      "pubis",
+      "sacrum"
+     ],
+     "c": 0,
+     "tip": "The ischial tuberosity receives body weight."
+    },
+    {
+     "t": "mcq",
+     "q": "The largest part of the hip bone is the…",
+     "opts": [
+      "ilium",
+      "ischium",
+      "pubis",
+      "coccyx"
+     ],
+     "c": 0,
+     "tip": "It is a large, flaring bone."
+    },
+    {
+     "t": "mcq",
+     "q": "The acetabulum receives the head of the…",
+     "opts": [
+      "femur",
+      "humerus",
+      "tibia",
+      "radius"
+     ],
+     "c": 0,
+     "tip": "“Vinegar cup”."
+    },
+    {
+     "t": "mcq",
+     "q": "Which feature is typical of the female pelvis?",
+     "opts": [
+      "A larger, more circular inlet",
+      "A longer, more curved sacrum",
+      "Longer ischial spines close together",
+      "Heavier, thicker bones"
+     ],
+     "c": 0,
+     "tip": "Adapted for childbirth."
+    },
+    {
+     "t": "mcq",
+     "q": "The greater sciatic notch passes…",
+     "opts": [
+      "the sciatic nerve and blood vessels",
+      "the spinal cord",
+      "the aorta",
+      "the tibia"
+     ],
+     "c": 0,
+     "tip": "Buttock injections must avoid this area."
+    },
+    {
+     "t": "mcq",
+     "q": "The pubic symphysis is a…",
+     "opts": [
+      "cartilaginous joint",
+      "synovial joint",
+      "fibrous suture",
+      "ball-and-socket joint"
+     ],
+     "c": 0,
+     "tip": "The two pubic bones meet anteriorly."
+    },
+    {
+     "t": "tf",
+     "q": "Weight bearing is the most important function of the pelvic girdle.",
+     "a": true,
+     "tip": "The upper body’s weight rests on the pelvis."
+    },
+    {
+     "t": "open",
+     "q": "What three bones form the hip bone? What bones form the pelvic girdle?",
+     "a": "The ilium, ischium and pubis form the hip bone. Each pelvic girdle is formed by two coxal (hip) bones and the sacrum.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Describe three ways the bony pelvis of a woman differs from that of a man.",
+     "a": "The female pelvis is broader and lighter, has a less acute (wider) pubic angle, a wider inlet and outlet, and shorter ischial spines.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Why is the true pelvis important in obstetrics?",
+     "a": "The infant’s head must pass through it during birth, so the dimensions of the inlet and outlet are measured by the obstetrician.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l14",
+   "title": "Bones of the Lower Limb",
+   "icon": "🦵",
+   "sub": "pp. 191–193",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Lower Limb: Thigh, Leg and Foot",
+     "blocks": [
+      {
+       "p": "The lower limbs carry the entire body weight when we stand, so their bones are much thicker and stronger than the comparable bones of the upper limbs. The three segments are the thigh, leg and foot."
+      },
+      {
+       "h": "Thigh: femur"
+      },
+      {
+       "p": "The femur is the only bone of the thigh and the heaviest, strongest and longest bone of the body. Proximally it has a ball-like head, a neck, and the greater and lesser trochanters (joined by the intertrochanteric line anteriorly and crest posteriorly). The gluteal tuberosity on the shaft and these markings are muscle attachment sites. The head articulates with the acetabulum. The femur’s surgical neck is a common fracture site, especially in old age."
+      },
+      {
+       "p": "The femur slants medially so the knees lie under the center of gravity; this is more noticeable in women with their wider pelvis. Distally the lateral and medial condyles articulate with the tibia; they are separated posteriorly by the intercondylar fossa. Anteriorly the smooth patellar surface forms a joint with the patella (kneecap)."
+      },
+      {
+       "cap": "Figure 5.25 Bones of the right thigh and leg: femur (anterior and posterior views), tibia and fibula (anterior view)."
+      },
+      {
+       "h": "Leg: tibia and fibula"
+      },
+      {
+       "p": "The tibia (shinbone) and fibula are connected along their length by an interosseous membrane. The tibia is larger and medial. Its proximal medial and lateral condyles, separated by the intercondylar eminence, articulate with the femur at the knee. The patellar ligament attaches to the tibial tuberosity. Distally the medial malleolus forms the inner ankle bulge. The anterior border is a sharp ridge unprotected by muscle and easily felt under the skin."
+      },
+      {
+       "p": "The fibula is thin and sticklike, lies lateral to the tibia and joins it proximally and distally. It has no part in forming the knee joint. Its distal end, the lateral malleolus, forms the outer ankle."
+      },
+      {
+       "h": "Foot"
+      },
+      {
+       "p": "The foot (tarsals, metatarsals, phalanges) supports the body weight and acts as a lever to propel the body forward. The tarsus, the posterior half of the foot, has 7 tarsal bones. Weight is carried mostly by the two largest, the calcaneus (heel bone) and the talus (“ankle”), which lies on the calcaneus, articulates with the tibia and allows pointing of the toes. Five metatarsals form the sole and 14 phalanges form the toes (three per toe, two in the great toe)."
+      },
+      {
+       "cap": "Figure 5.26 Bones of the right foot, superior view: tarsals (calcaneus, talus, cuboid, navicular, medial, intermediate and lateral cuneiforms), metatarsals, phalanges."
+      },
+      {
+       "p": "The foot bones form three strong arches: two longitudinal (medial and lateral) and one transverse. Ligaments and tendons hold the arches in position while still allowing some give. Weak arches are called “fallen arches” or flat feet."
+      },
+      {
+       "cap": "Figure 5.27 Arches of the foot."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Bones of the lower limb",
+     "head": [
+      "Region",
+      "Bone(s)",
+      "Number",
+      "Key features"
+     ],
+     "rows": [
+      [
+       "Hip",
+       "Coxal bone",
+       "—",
+       "Acetabulum receives femur head"
+      ],
+      [
+       "Thigh",
+       "Femur",
+       "1",
+       "Head, neck, greater/lesser trochanters, gluteal tuberosity, condyles, intercondylar fossa, patellar surface"
+      ],
+      [
+       "Knee",
+       "Patella",
+       "1",
+       "Sesamoid bone in the patellar ligament"
+      ],
+      [
+       "Leg",
+       "Tibia (medial) and fibula (lateral)",
+       "2",
+       "Tibial tuberosity, medial malleolus; lateral malleolus"
+      ],
+      [
+       "Ankle/heel",
+       "Tarsals",
+       "7",
+       "Calcaneus and talus bear the weight"
+      ],
+      [
+       "Sole",
+       "Metatarsals",
+       "5",
+       "Form the sole"
+      ],
+      [
+       "Toes",
+       "Phalanges",
+       "14",
+       "Three per toe, two in the great toe"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Femur",
+       "fr": "Fémur",
+       "km": "ឆ្អឹងភ្លៅ"
+      },
+      {
+       "en": "Greater trochanter",
+       "fr": "Grand trochanter",
+       "km": "ទ្រូខែនទ័រធំ"
+      },
+      {
+       "en": "Patella",
+       "fr": "Rotule",
+       "km": "ឆ្អឹងចានជង្គង់"
+      },
+      {
+       "en": "Tibia",
+       "fr": "Tibia",
+       "km": "ឆ្អឹងទីប្យ៉ា (កំភួនជើងធំ)"
+      },
+      {
+       "en": "Fibula",
+       "fr": "Fibula (péroné)",
+       "km": "ឆ្អឹងហ្វីប៊ុយឡា (កំភួនជើងតូច)"
+      },
+      {
+       "en": "Medial malleolus",
+       "fr": "Malléole médiale",
+       "km": "ម៉ាឡេអូលុសខាងក្នុង"
+      },
+      {
+       "en": "Lateral malleolus",
+       "fr": "Malléole latérale",
+       "km": "ម៉ាឡេអូលុសខាងក្រៅ"
+      },
+      {
+       "en": "Tarsals",
+       "fr": "Os du tarse",
+       "km": "ឆ្អឹងកជើង"
+      },
+      {
+       "en": "Metatarsals",
+       "fr": "Métatarsiens",
+       "km": "ឆ្អឹងបាតជើង"
+      },
+      {
+       "en": "Calcaneus",
+       "fr": "Calcanéus",
+       "km": "ឆ្អឹងកែងជើង"
+      },
+      {
+       "en": "Talus",
+       "fr": "Talus",
+       "km": "ឆ្អឹងតាឡូស"
+      },
+      {
+       "en": "Arches of the foot",
+       "fr": "Voûtes plantaires",
+       "km": "ក្លោងបាតជើង"
+      },
+      {
+       "en": "Flat feet (fallen arches)",
+       "fr": "Pied plat",
+       "km": "ជើងសំប៉ែត"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The longest, heaviest and strongest bone of the body is the…",
+     "opts": [
+      "femur",
+      "tibia",
+      "humerus",
+      "fibula"
+     ],
+     "c": 0,
+     "tip": "The only bone of the thigh."
+    },
+    {
+     "t": "mcq",
+     "q": "The two bones of the leg are…",
+     "opts": [
+      "tibia and fibula",
+      "femur and tibia",
+      "radius and ulna",
+      "tarsals and metatarsals"
+     ],
+     "c": 0,
+     "tip": "They are joined by an interosseous membrane."
+    },
+    {
+     "t": "mcq",
+     "q": "Which bone allows us to “point our toes”?",
+     "opts": [
+      "Talus",
+      "Calcaneus",
+      "Fibula",
+      "Patella"
+     ],
+     "c": 0,
+     "tip": "It lies superior to the calcaneus."
+    },
+    {
+     "t": "mcq",
+     "q": "The heel bone is the…",
+     "opts": [
+      "calcaneus",
+      "talus",
+      "cuboid",
+      "navicular"
+     ],
+     "c": 0,
+     "tip": "Largest tarsal."
+    },
+    {
+     "t": "mcq",
+     "q": "The fibula takes part in forming…",
+     "opts": [
+      "the ankle (lateral malleolus) but not the knee joint",
+      "the knee joint",
+      "the hip joint",
+      "the arch of the foot"
+     ],
+     "c": 0,
+     "tip": "Thin and sticklike."
+    },
+    {
+     "t": "mcq",
+     "q": "How many tarsal bones are in each foot?",
+     "opts": [
+      "7",
+      "5",
+      "8",
+      "14"
+     ],
+     "c": 0,
+     "tip": "The tarsus is the posterior half of the foot."
+    },
+    {
+     "t": "mcq",
+     "q": "The foot has how many arches?",
+     "opts": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "c": 0,
+     "tip": "Two longitudinal and one transverse."
+    },
+    {
+     "t": "mcq",
+     "q": "Which bone of the lower limb has an intertrochanteric line, crest and an intercondylar fossa?",
+     "opts": [
+      "Femur",
+      "Tibia",
+      "Fibula",
+      "Talus"
+     ],
+     "c": 0,
+     "tip": "These are all markings of the femur."
+    },
+    {
+     "t": "tf",
+     "q": "The femur slants medially so the knees line up with the body’s center of gravity.",
+     "a": true,
+     "tip": "This is more noticeable in women."
+    },
+    {
+     "t": "open",
+     "q": "What two bones form the skeleton of the leg?",
+     "a": "The tibia and the fibula.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which bone allows us to “point our toes”?",
+     "a": "The talus.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which bone of the lower limb has an intertrochanteric line and crest and an intercondylar fossa?",
+     "a": "The femur.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Name the bones of the tarsus.",
+     "a": "Calcaneus, talus, cuboid, navicular and the three cuneiforms (medial, intermediate, lateral): seven bones in all.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l15",
+   "title": "A Closer Look: Replacing Damaged Joints",
+   "icon": "🔩",
+   "sub": "p. 193",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Joint Replacement: Prostheses and New Techniques",
+     "blocks": [
+      {
+       "p": "Joint prostheses (artificial joints) developed in a flash, in less than 60 years. More than 1 million knee and hip replacement surgeries are done each year, mostly because of the destructive effects of osteoarthritis or rheumatoid arthritis."
+      },
+      {
+       "p": "Making a durable, mobile joint needs a material that is strong, nontoxic, resistant to the corrosive organic acids in blood and that will not trigger an immune response. In 1963 the English orthopedic surgeon Sir John Charnley performed the first total hip replacement with a modern prosthesis: a metal ball on a stem (the femoral head) and a cup-shaped polyethylene plastic socket (the acetabulum), anchored to the pelvis with polymethyl methacrylate bone cement. Knee prostheses followed, and replacements now exist for many other joints."
+      },
+      {
+       "p": "Total hip and knee replacements last over 20 years in elderly patients who do not stress the joint excessively, but may not last as long in younger (45–60), more active people, because the prostheses work loose over time. Solutions include stronger cement, robot-assisted surgery (ROBODOC, which uses a CT scan to drill a better-fitting hole for the femoral prosthesis), and uncemented prostheses to which bone gradually grows (but with a longer recovery). CAD/CAM techniques have reduced the time and cost of making individualized joints."
+      },
+      {
+       "h": "Regeneration techniques using the patient’s own tissue"
+      },
+      {
+       "li": [
+        "Osteochondral grafting: healthy bone and cartilage from one body part are transplanted to the injured joint.",
+        "Autologous chondrocyte implantation: healthy chondrocytes are removed, cultured in the lab and implanted at the damaged site.",
+        "Stem cell regeneration: undifferentiated stem cells from bone marrow are placed in a gel and packed into the damaged area."
+       ]
+      },
+      {
+       "p": "These techniques offer hope for younger patients because they could delay or avoid the need for a prosthesis."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Joint repair options",
+     "head": [
+      "Option",
+      "Principle",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Total hip replacement",
+       "Metal ball + polyethylene socket fixed with bone cement",
+       "First done in 1963 (Charnley)"
+      ],
+      [
+       "Knee prosthesis",
+       "Artificial knee components",
+       "Follows hip prosthesis"
+      ],
+      [
+       "Robot-assisted surgery (ROBODOC)",
+       "CT scan guides precise drilling",
+       "Better fit and alignment of the femoral prosthesis"
+      ],
+      [
+       "Osteochondral grafting",
+       "Transplant of bone and cartilage",
+       "Patient’s own tissue"
+      ],
+      [
+       "Autologous chondrocyte implantation",
+       "Cultured chondrocytes implanted",
+       "Patient’s own cells"
+      ],
+      [
+       "Stem cell regeneration",
+       "Marrow stem cells in a gel packed into the defect",
+       "Patient’s own cells"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Prosthesis",
+       "fr": "Prothèse",
+       "km": "សន្លាក់សិប្បនិម្មិត"
+      },
+      {
+       "en": "Total hip replacement",
+       "fr": "Arthroplastie totale de hanche",
+       "km": "ការជំនួសសន្លាក់ត្រគាកទាំងមូល"
+      },
+      {
+       "en": "Bone cement",
+       "fr": "Ciment osseux",
+       "km": "ស៊ីម៉ងត៍ឆ្អឹង"
+      },
+      {
+       "en": "Chondrocyte",
+       "fr": "Chondrocyte",
+       "km": "កោសិកាឆ្អឹងខ្ចី"
+      },
+      {
+       "en": "Stem cell",
+       "fr": "Cellule souche",
+       "km": "កោសិកាដើម"
+      },
+      {
+       "en": "Osteoarthritis",
+       "fr": "Arthrose",
+       "km": "រលាកសន្លាក់ពុកផុយ"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Who performed the first total hip replacement in 1963?",
+     "opts": [
+      "Sir John Charnley",
+      "Robert Hooke",
+      "Louis Pasteur",
+      "Hippocrates"
+     ],
+     "c": 0,
+     "tip": "An English orthopedic surgeon."
+    },
+    {
+     "t": "mcq",
+     "q": "Joint replacements are done mostly because of…",
+     "opts": [
+      "osteoarthritis or rheumatoid arthritis",
+      "rickets",
+      "scoliosis",
+      "hematomas"
+     ],
+     "c": 0,
+     "tip": "Over 1 million knee and hip operations a year."
+    },
+    {
+     "t": "mcq",
+     "q": "Why may prostheses not last as long in young active people?",
+     "opts": [
+      "They work loose over time",
+      "They dissolve",
+      "They cause rickets",
+      "They stop PTH release"
+     ],
+     "c": 0,
+     "tip": "Stress loosens them."
+    },
+    {
+     "t": "mcq",
+     "q": "In autologous chondrocyte implantation, cells are…",
+     "opts": [
+      "removed, cultured in the lab and implanted",
+      "taken from a donor animal",
+      "replaced by plastic",
+      "never reused"
+     ],
+     "c": 0,
+     "tip": "The patient’s own cells."
+    },
+    {
+     "t": "tf",
+     "q": "ROBODOC uses a CT scan to drill a better-fitting hole for the femoral prosthesis.",
+     "a": true,
+     "tip": "It improves alignment."
+    },
+    {
+     "t": "open",
+     "q": "List three regeneration techniques that use the patient’s own tissues.",
+     "a": "Osteochondral grafting, autologous chondrocyte implantation and stem cell regeneration.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l16",
+   "title": "Joints: Classification and Structure",
+   "icon": "🔗",
+   "sub": "pp. 192–196",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Joints (Articulations)",
+     "blocks": [
+      {
+       "li": [
+        "Name the three major structural categories of joints and compare the amount of movement allowed by each."
+       ]
+      },
+      {
+       "p": "With one exception, the hyoid, every bone forms a joint with at least one other bone. Joints (articulations) hold the bones together securely but also give the rigid skeleton mobility. With fewer joints we would move like robots, yet the bone-binding function matters as much as mobility: the immovable skull joints form a snug enclosure for the brain."
+      },
+      {
+       "h": "Two classification schemes"
+      },
+      {
+       "p": "Functional classification (amount of movement): synarthroses (immovable), amphiarthroses (slightly movable) and diarthroses (freely movable). Immovable and slightly movable joints are mainly in the axial skeleton, where firm attachment and protection are priorities; freely movable joints predominate in the limbs."
+      },
+      {
+       "p": "Structural classification (what lies between the bones): fibrous, cartilaginous and synovial joints. As a rule fibrous joints are immovable and synovial joints freely movable; cartilaginous joints are mostly amphiarthrotic."
+      },
+      {
+       "cap": "Figure 5.28 Types of joints: fibrous (a, b), cartilaginous (c–e), synovial (f–h)."
+      },
+      {
+       "h": "Fibrous joints"
+      },
+      {
+       "p": "Bones are united by fibrous tissue. Sutures of the skull are interlocking edges bound by connective tissue fibers (no movement). Gomphoses are peg-in-socket joints where teeth meet the jaw bones. In syndesmoses the connecting fibers are longer than in sutures, so there is more give; the joint between the distal tibia and fibula is an example."
+      },
+      {
+       "h": "Cartilaginous joints"
+      },
+      {
+       "p": "Bones are united by cartilage. Synchondroses are immovable joints linked by hyaline cartilage: the epiphyseal plates of growing long bones and the joints between ribs 1–7 and the sternum. Symphyses are slightly movable joints linked by discs of fibrocartilage: the intervertebral discs and the pubic symphysis."
+      },
+      {
+       "h": "Synovial joints"
+      },
+      {
+       "p": "The articulating bone ends are separated by a joint cavity containing synovial fluid. All limb joints are synovial. All synovial joints have four features:"
+      },
+      {
+       "li": [
+        "Articular cartilage: hyaline cartilage covering the bone ends.",
+        "Articular capsule: a sleeve of fibrous connective tissue lined with a smooth synovial membrane.",
+        "Joint cavity: enclosed by the capsule and filled with lubricating synovial fluid secreted by the synovial membrane.",
+        "Reinforcing ligaments: the fibrous capsule layer is usually reinforced by ligaments."
+       ]
+      },
+      {
+       "cap": "Figure 5.29 General structure of a synovial joint."
+      },
+      {
+       "p": "Bursae and tendon sheaths are not strictly part of synovial joints but are closely associated. They are “bags of lubricant” that cushion and act like ball bearings to reduce friction. Bursae are flattened fibrous sacs lined with synovial membrane and containing a thin film of synovial fluid, found where ligaments, muscles, skin, tendons or bones rub together. A tendon sheath is an elongated bursa that wraps around a tendon like a bun around a hot dog."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Table 5.3 Summary of joint classes",
+     "head": [
+      "Class",
+      "Subtype",
+      "Movement",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Fibrous",
+       "Suture",
+       "Immovable (synarthrosis)",
+       "Skull sutures"
+      ],
+      [
+       "Fibrous",
+       "Syndesmosis",
+       "Immovable to slightly movable",
+       "Distal tibiofibular joint"
+      ],
+      [
+       "Fibrous",
+       "Gomphosis",
+       "Immovable",
+       "Teeth in sockets"
+      ],
+      [
+       "Cartilaginous",
+       "Synchondrosis (hyaline cartilage)",
+       "Immovable",
+       "Epiphyseal plates; ribs 1–7 with the sternum"
+      ],
+      [
+       "Cartilaginous",
+       "Symphysis (fibrocartilage disc)",
+       "Slightly movable (amphiarthrosis)",
+       "Intervertebral discs; pubic symphysis"
+      ],
+      [
+       "Synovial",
+       "Plane, hinge, pivot, condylar, saddle, ball-and-socket",
+       "Freely movable (diarthrosis)",
+       "All limb joints"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Joint (articulation)",
+       "fr": "Articulation",
+       "km": "សន្លាក់"
+      },
+      {
+       "en": "Synarthrosis",
+       "fr": "Synarthrose",
+       "km": "សន្លាក់មិនចល័ត"
+      },
+      {
+       "en": "Amphiarthrosis",
+       "fr": "Amphiarthrose",
+       "km": "សន្លាក់ចល័តបន្តិច"
+      },
+      {
+       "en": "Diarthrosis",
+       "fr": "Diarthrose",
+       "km": "សន្លាក់ចល័តសេរី"
+      },
+      {
+       "en": "Fibrous joint",
+       "fr": "Articulation fibreuse",
+       "km": "សន្លាក់សរសៃ"
+      },
+      {
+       "en": "Cartilaginous joint",
+       "fr": "Articulation cartilagineuse",
+       "km": "សន្លាក់ឆ្អឹងខ្ចី"
+      },
+      {
+       "en": "Synovial joint",
+       "fr": "Articulation synoviale",
+       "km": "សន្លាក់ស៊ីណូវីយ៉ាល់"
+      },
+      {
+       "en": "Synovial fluid",
+       "fr": "Liquide synovial",
+       "km": "ទឹកស៊ីណូវីយ៉ាល់"
+      },
+      {
+       "en": "Synovial membrane",
+       "fr": "Membrane synoviale",
+       "km": "ភ្នាសស៊ីណូវីយ៉ាល់"
+      },
+      {
+       "en": "Articular capsule",
+       "fr": "Capsule articulaire",
+       "km": "ថង់សន្លាក់"
+      },
+      {
+       "en": "Joint cavity",
+       "fr": "Cavité articulaire",
+       "km": "ប្រហោងសន្លាក់"
+      },
+      {
+       "en": "Bursa",
+       "fr": "Bourse séreuse",
+       "km": "ថង់ប៊ួរសា"
+      },
+      {
+       "en": "Tendon sheath",
+       "fr": "Gaine tendineuse",
+       "km": "ស្រោមសរសៃពួរ"
+      },
+      {
+       "en": "Suture",
+       "fr": "Suture",
+       "km": "ថ្នេរ"
+      },
+      {
+       "en": "Syndesmosis",
+       "fr": "Syndesmose",
+       "km": "ស៊ីនដេស្មូស៊ីស"
+      },
+      {
+       "en": "Synchondrosis",
+       "fr": "Synchondrose",
+       "km": "ស៊ីនខុនដ្រូស៊ីស"
+      },
+      {
+       "en": "Symphysis",
+       "fr": "Symphyse",
+       "km": "ស៊ីមហ្វីស៊ីស"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Immovable joints are called…",
+     "opts": [
+      "synarthroses",
+      "amphiarthroses",
+      "diarthroses",
+      "bursae"
+     ],
+     "c": 0,
+     "tip": "Slightly movable = amphiarthroses; freely movable = diarthroses."
+    },
+    {
+     "t": "mcq",
+     "q": "The best examples of fibrous joints are the…",
+     "opts": [
+      "sutures of the skull",
+      "intervertebral discs",
+      "hip joints",
+      "knee joints"
+     ],
+     "c": 0,
+     "tip": "Interlocking edges bound by fibers."
+    },
+    {
+     "t": "mcq",
+     "q": "Intervertebral discs and the pubic symphysis are…",
+     "opts": [
+      "symphyses",
+      "synchondroses",
+      "sutures",
+      "synovial joints"
+     ],
+     "c": 0,
+     "tip": "Fibrocartilage discs; slightly movable."
+    },
+    {
+     "t": "mcq",
+     "q": "Epiphyseal plates are examples of…",
+     "opts": [
+      "synchondroses",
+      "syndesmoses",
+      "symphyses",
+      "gomphoses"
+     ],
+     "c": 0,
+     "tip": "Hyaline cartilage; immovable."
+    },
+    {
+     "t": "mcq",
+     "q": "Which is NOT a feature of all synovial joints?",
+     "opts": [
+      "Fibrocartilage disc",
+      "Articular cartilage",
+      "Joint cavity",
+      "Articular capsule"
+     ],
+     "c": 0,
+     "tip": "The four features: articular cartilage, capsule, cavity, reinforcing ligaments."
+    },
+    {
+     "t": "mcq",
+     "q": "Synovial fluid is secreted by the…",
+     "opts": [
+      "synovial membrane",
+      "periosteum",
+      "articular cartilage",
+      "bursa wall only"
+     ],
+     "c": 0,
+     "tip": "It lines the articular capsule."
+    },
+    {
+     "t": "mcq",
+     "q": "All joints of the limbs are…",
+     "opts": [
+      "synovial joints",
+      "fibrous joints",
+      "symphyses",
+      "sutures"
+     ],
+     "c": 0,
+     "tip": "They are diarthroses."
+    },
+    {
+     "t": "mcq",
+     "q": "Bursae are…",
+     "opts": [
+      "flattened fibrous sacs that reduce friction",
+      "bones",
+      "ligaments",
+      "types of cartilage"
+     ],
+     "c": 0,
+     "tip": "Lined with synovial membrane."
+    },
+    {
+     "t": "tf",
+     "q": "The hyoid is the only bone that forms no joint with another bone.",
+     "a": true,
+     "tip": "Every other bone forms at least one joint."
+    },
+    {
+     "t": "open",
+     "q": "What are the functions of joints?",
+     "a": "Joints connect bones together while allowing flexibility of the body.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What is the major difference between a fibrous joint and a cartilaginous joint?",
+     "a": "The material between the articulating bone ends: connective tissue fibers in fibrous joints and cartilage in cartilaginous joints.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Where is the synovial membrane found, and what is its role?",
+     "a": "It lines a synovial joint capsule and provides a source of lubricating fluid in the joint.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What are bursae and where are they commonly found?",
+     "a": "Flattened fibrous sacs lined with synovial membrane and containing a film of synovial fluid; they are found where ligaments, muscles, skin, tendons or bones rub together.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l17",
+   "title": "Types of Synovial Joints",
+   "icon": "⚙️",
+   "sub": "pp. 196–198",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Types of Synovial Joints Based on Shape",
+     "blocks": [
+      {
+       "p": "The shapes of the articulating surfaces determine the movements allowed. Synovial joints are classified as plane, hinge, pivot, condylar, saddle or ball-and-socket (Figure 5.30)."
+      },
+      {
+       "li": [
+        "Plane joint: essentially flat surfaces allowing short gliding movements. Nonaxial. Example: intercarpal joints of the wrist.",
+        "Hinge joint: a cylindrical end fits into a trough-shaped surface; angular movement in one plane like a door hinge. Uniaxial. Examples: elbow, ankle, interphalangeal joints.",
+        "Pivot joint: a rounded end fits into a sleeve or ring and rotates around its long axis. Uniaxial. Examples: proximal radioulnar joint; atlas and dens of the axis.",
+        "Condylar joint: egg-shaped surface fits an oval concavity; side-to-side and back-and-forth movement but no rotation. Biaxial. Example: knuckle (metacarpophalangeal) joints.",
+        "Saddle joint: each surface has both convex and concave areas like a saddle; biaxial, same movements as condylar. Example: carpometacarpal joint of the thumb, which gives the opposable thumb.",
+        "Ball-and-socket joint: a spherical head fits a round socket; multiaxial, movement in all axes including rotation; the most freely moving. Examples: shoulder and hip."
+       ]
+      },
+      {
+       "p": "The various movements at synovial joints are described in detail in Chapter 6, because they relate to muscle activity."
+      },
+      {
+       "cap": "Figure 5.30 Types of synovial joints: (a) plane, (b) hinge, (c) pivot, (d) condylar, (e) saddle, (f) ball-and-socket."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Synovial joint types",
+     "head": [
+      "Type",
+      "Axes of movement",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Plane",
+       "Nonaxial (gliding)",
+       "Intercarpal and intertarsal joints"
+      ],
+      [
+       "Hinge",
+       "Uniaxial",
+       "Elbow, ankle, interphalangeal joints"
+      ],
+      [
+       "Pivot",
+       "Uniaxial (rotation)",
+       "Proximal radioulnar joint; atlas–dens"
+      ],
+      [
+       "Condylar",
+       "Biaxial",
+       "Knuckles (metacarpophalangeal joints)"
+      ],
+      [
+       "Saddle",
+       "Biaxial",
+       "Carpometacarpal joint of the thumb"
+      ],
+      [
+       "Ball-and-socket",
+       "Multiaxial",
+       "Shoulder and hip"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Joint type ↔ example",
+     "pairs": [
+      [
+       "Hinge",
+       "Elbow"
+      ],
+      [
+       "Pivot",
+       "Atlas and dens of axis"
+      ],
+      [
+       "Condylar",
+       "Knuckles"
+      ],
+      [
+       "Saddle",
+       "Thumb carpometacarpal joint"
+      ],
+      [
+       "Ball-and-socket",
+       "Hip"
+      ],
+      [
+       "Plane",
+       "Intercarpal joints"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Plane joint",
+       "fr": "Articulation plane",
+       "km": "សន្លាក់ផ្ទាល (ផ្ទះសំប៉ែត)"
+      },
+      {
+       "en": "Hinge joint",
+       "fr": "Articulation en charnière (trochléenne)",
+       "km": "សន្លាក់បិទបើក"
+      },
+      {
+       "en": "Pivot joint",
+       "fr": "Articulation trochoïde (en pivot)",
+       "km": "សន្លាក់វិល"
+      },
+      {
+       "en": "Condylar joint",
+       "fr": "Articulation condylaire",
+       "km": "សន្លាក់កុងឌីឡឺ"
+      },
+      {
+       "en": "Saddle joint",
+       "fr": "Articulation en selle",
+       "km": "សន្លាក់ក្បាលសេះ (រាងអាន)"
+      },
+      {
+       "en": "Ball-and-socket joint",
+       "fr": "Articulation sphéroïde (énarthrose)",
+       "km": "សន្លាក់ក្បាលមូលក្នុងប្រហោង"
+      },
+      {
+       "en": "Uniaxial",
+       "fr": "Uniaxial",
+       "km": "មានអ័ក្សមួយ"
+      },
+      {
+       "en": "Biaxial",
+       "fr": "Biaxial",
+       "km": "មានអ័ក្សពីរ"
+      },
+      {
+       "en": "Multiaxial",
+       "fr": "Multiaxial",
+       "km": "មានអ័ក្សច្រើន"
+      },
+      {
+       "en": "Nonaxial",
+       "fr": "Non axial",
+       "km": "គ្មានអ័ក្ស"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The shoulder joint is a…",
+     "opts": [
+      "ball-and-socket joint",
+      "hinge joint",
+      "plane joint",
+      "pivot joint"
+     ],
+     "c": 0,
+     "tip": "Multiaxial, most freely moving."
+    },
+    {
+     "t": "mcq",
+     "q": "The elbow is an example of a…",
+     "opts": [
+      "hinge joint",
+      "saddle joint",
+      "condylar joint",
+      "plane joint"
+     ],
+     "c": 0,
+     "tip": "Uniaxial."
+    },
+    {
+     "t": "mcq",
+     "q": "Which joint allows you to shake your head “no”?",
+     "opts": [
+      "Pivot joint between atlas and axis",
+      "Hinge joint",
+      "Plane joint",
+      "Saddle joint"
+     ],
+     "c": 0,
+     "tip": "The atlas rotates around the dens."
+    },
+    {
+     "t": "mcq",
+     "q": "Knuckle joints are…",
+     "opts": [
+      "condylar (biaxial)",
+      "pivot (uniaxial)",
+      "plane (nonaxial)",
+      "ball-and-socket"
+     ],
+     "c": 0,
+     "tip": "Side-to-side and back-and-forth movement."
+    },
+    {
+     "t": "mcq",
+     "q": "The thumb’s carpometacarpal joint is a…",
+     "opts": [
+      "saddle joint",
+      "hinge joint",
+      "plane joint",
+      "ball-and-socket joint"
+     ],
+     "c": 0,
+     "tip": "It allows opposable thumbs."
+    },
+    {
+     "t": "mcq",
+     "q": "Which joint type allows only gliding movements?",
+     "opts": [
+      "Plane",
+      "Hinge",
+      "Pivot",
+      "Ball-and-socket"
+     ],
+     "c": 0,
+     "tip": "Intercarpal joints."
+    },
+    {
+     "t": "mcq",
+     "q": "Multiaxial joints allow movement…",
+     "opts": [
+      "in all axes including rotation",
+      "in one plane only",
+      "in no plane",
+      "only gliding"
+     ],
+     "c": 0,
+     "tip": "Ball-and-socket joints."
+    },
+    {
+     "t": "tf",
+     "q": "Hinge joints are biaxial.",
+     "a": false,
+     "tip": "Hinge joints are uniaxial; condylar and saddle joints are biaxial."
+    },
+    {
+     "t": "open",
+     "q": "What two joints of the body are ball-and-socket joints? What is the best example of a saddle joint?",
+     "a": "The shoulder and hip joints are ball-and-socket joints. The carpometacarpal joint of the thumb is a saddle joint.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Compare the movements allowed by a hinge joint and a ball-and-socket joint.",
+     "a": "A hinge joint is uniaxial and moves only in one plane like a door hinge; a ball-and-socket joint is multiaxial and allows movement in all axes including rotation.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l18",
+   "title": "Joint Disorders: Dislocation, Sprain and Arthritis",
+   "icon": "🔥",
+   "sub": "pp. 197–199",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Homeostatic Imbalances of Joints",
+     "blocks": [
+      {
+       "h": "Dislocation and sprain"
+      },
+      {
+       "p": "A dislocation occurs when a bone is forced out of its normal position in the joint cavity. Returning it (reduction) should be done only by a physician; untrained attempts to “snap the bone back” usually do more harm. Falling on a knee can cause painful bursitis (“water on the knee”), inflammation of a bursa or synovial membrane. A sprain is damage to the ligaments or tendons reinforcing a joint by excessive stretching or tearing from the bone. Because tendons and ligaments are dense fibrous tissue with a poor blood supply, sprains heal slowly."
+      },
+      {
+       "h": "Arthritis"
+      },
+      {
+       "p": "Arthritis (arth = joint, itis = inflammation) describes over 100 inflammatory or degenerative diseases that damage joints and is the most widespread crippling disease in the United States. All forms begin with pain, stiffness and swelling. Acute forms usually result from bacterial invasion and are treated with antibiotics. Chronic forms include osteoarthritis, rheumatoid arthritis and gouty arthritis."
+      },
+      {
+       "li": [
+        "Osteoarthritis (OA): the most common form; chronic and degenerative, typically in the aged (85% of people in the US eventually develop it). Also called degenerative joint disease or “wear-and-tear” arthritis. Articular cartilage softens, frays and breaks down; exposed bone thickens and bone spurs form, restricting movement. Stiffness on rising that lessens with activity; crunching noise (crepitus). Commonly affects the fingers, cervical and lumbar spine, and the knees and hips. Slow, irreversible, rarely crippling; managed with mild analgesics such as aspirin, moderate activity and rest.",
+        "Rheumatoid arthritis (RA): chronic inflammatory autoimmune disease (the immune system attacks the body’s own tissues). Usually begins at 40–50 years, affects three times as many women as men, and involves many joints symmetrically (fingers, wrists, ankles, feet) with remissions and flare-ups. The synovial membrane inflames and thickens into a pannus that erodes articular cartilage; scar tissue may ossify and fuse the bone ends (ankylosis). Treatment: immunosuppressants (methotrexate), drugs that neutralize inflammatory chemicals (etanercept), aspirin, exercise, cold packs for swelling, heat for morning stiffness; replacement joints as a last resort.",
+        "Gouty arthritis (gout): uric acid, a waste product of nucleic acid metabolism, accumulates in blood and is deposited as needle-shaped crystals in joints, causing an excruciatingly painful attack usually in a single joint, often the great toe. More common in men, rarely before age 30, and runs in families. Untreated gout can fuse the joint. Drugs (colchicine, ibuprofen) prevent attacks; patients should lose weight if obese, avoid foods high in nucleic acids (liver, kidneys, sardines) and avoid alcohol, which inhibits uric acid excretion."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Chronic arthritis compared",
+     "head": [
+      "Feature",
+      "Osteoarthritis",
+      "Rheumatoid arthritis",
+      "Gouty arthritis"
+     ],
+     "rows": [
+      [
+       "Nature",
+       "Degenerative “wear and tear”",
+       "Autoimmune inflammation of synovial membranes",
+       "Uric acid crystals in joints"
+      ],
+      [
+       "Typical patient",
+       "Elderly",
+       "40–50 yrs, 3× more women",
+       "Men, usually after 30; familial"
+      ],
+      [
+       "Joints affected",
+       "Fingers, spine, knees, hips",
+       "Many joints, symmetrical (fingers, wrists, ankles, feet)",
+       "Usually one joint, often the great toe"
+      ],
+      [
+       "Key changes",
+       "Cartilage breakdown, bone spurs, crepitus",
+       "Pannus, cartilage erosion, ankylosis",
+       "Crystal deposits; joint may fuse if untreated"
+      ],
+      [
+       "Management",
+       "Aspirin, moderate activity, rest",
+       "Immunosuppressants, anti-inflammatory drugs, exercise",
+       "Colchicine, ibuprofen, weight loss, diet, avoid alcohol"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Dislocation",
+       "fr": "Luxation",
+       "km": "ការរលាត់សន្លាក់"
+      },
+      {
+       "en": "Sprain",
+       "fr": "Entorse",
+       "km": "ការទ្រេតសន្លាក់ (រមួលសន្លាក់)"
+      },
+      {
+       "en": "Bursitis",
+       "fr": "Bursite",
+       "km": "រលាកថង់ប៊ួរសា"
+      },
+      {
+       "en": "Arthritis",
+       "fr": "Arthrite",
+       "km": "រលាកសន្លាក់"
+      },
+      {
+       "en": "Osteoarthritis (OA)",
+       "fr": "Arthrose",
+       "km": "រលាកសន្លាក់ពុកផុយ (អូស្តេអូអាត្រីត)"
+      },
+      {
+       "en": "Rheumatoid arthritis (RA)",
+       "fr": "Polyarthrite rhumatoïde",
+       "km": "រលាកសន្លាក់រ៉ូម៉ាទីស"
+      },
+      {
+       "en": "Gouty arthritis (gout)",
+       "fr": "Goutte",
+       "km": "ជំងឺហ្គោត"
+      },
+      {
+       "en": "Uric acid",
+       "fr": "Acide urique",
+       "km": "អាស៊ីតអ៊ុយរិក"
+      },
+      {
+       "en": "Autoimmune disease",
+       "fr": "Maladie auto-immune",
+       "km": "ជំងឺអូតូអ៊ីមីន"
+      },
+      {
+       "en": "Pannus",
+       "fr": "Pannus",
+       "km": "ប៉ានុស"
+      },
+      {
+       "en": "Ankylosis",
+       "fr": "Ankylose",
+       "km": "ការជាប់សន្លាក់"
+      },
+      {
+       "en": "Crepitus",
+       "fr": "Crépitation",
+       "km": "សំឡេងក្រេតក្នុងសន្លាក់"
+      },
+      {
+       "en": "Bone spurs",
+       "fr": "Ostéophytes",
+       "km": "ឆ្អឹងដុះលើស"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "The most common form of arthritis is…",
+     "opts": [
+      "osteoarthritis",
+      "rheumatoid arthritis",
+      "gout",
+      "bursitis"
+     ],
+     "c": 0,
+     "tip": "85% of people in the US eventually develop it."
+    },
+    {
+     "t": "mcq",
+     "q": "Rheumatoid arthritis is a(n)…",
+     "opts": [
+      "autoimmune disease",
+      "wear-and-tear disease",
+      "metabolic crystal disease",
+      "bacterial infection"
+     ],
+     "c": 0,
+     "tip": "The immune system attacks the synovial membranes."
+    },
+    {
+     "t": "mcq",
+     "q": "Gout is caused by deposits of…",
+     "opts": [
+      "uric acid crystals",
+      "calcium salts",
+      "cholesterol",
+      "collagen"
+     ],
+     "c": 0,
+     "tip": "Often affects the great toe."
+    },
+    {
+     "t": "mcq",
+     "q": "A sprain is damage to…",
+     "opts": [
+      "ligaments or tendons reinforcing a joint",
+      "bone marrow",
+      "the periosteum only",
+      "the synovial fluid"
+     ],
+     "c": 0,
+     "tip": "They heal slowly because of poor blood supply."
+    },
+    {
+     "t": "mcq",
+     "q": "Bone spurs and crepitus are typical of…",
+     "opts": [
+      "osteoarthritis",
+      "gout",
+      "rheumatoid arthritis",
+      "rickets"
+     ],
+     "c": 0,
+     "tip": "Cartilage softens, frays and breaks down."
+    },
+    {
+     "t": "mcq",
+     "q": "The abnormal tissue that erodes cartilage in RA is the…",
+     "opts": [
+      "pannus",
+      "callus",
+      "osteon",
+      "bursa"
+     ],
+     "c": 0,
+     "tip": "A thickened inflamed synovial membrane."
+    },
+    {
+     "t": "mcq",
+     "q": "Fusion of the bone ends in a joint is called…",
+     "opts": [
+      "ankylosis",
+      "reduction",
+      "crepitus",
+      "remodeling"
+     ],
+     "c": 0,
+     "tip": "May follow RA or untreated gout."
+    },
+    {
+     "t": "tf",
+     "q": "Attempts by untrained people to snap a dislocated bone back are usually helpful.",
+     "a": false,
+     "tip": "Reduction should be done only by a physician."
+    },
+    {
+     "t": "open",
+     "q": "Why do sprains heal slowly?",
+     "a": "Tendons and ligaments are cords of dense fibrous connective tissue with a poor blood supply.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Contrast osteoarthritis and rheumatoid arthritis.",
+     "a": "OA is a degenerative “wear-and-tear” disease of the articular cartilage in the aged; RA is an autoimmune inflammatory disease starting in the synovial membranes, affecting many joints symmetrically, often from age 40–50 and more often in women.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "What dietary and lifestyle advice is given to gout patients?",
+     "a": "Lose weight if obese, avoid foods high in nucleic acids such as liver, kidneys and sardines, and avoid alcohol, which inhibits uric acid excretion.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l19",
+   "title": "Developmental Aspects of the Skeleton",
+   "icon": "👶",
+   "sub": "pp. 199–203",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Skeletal Changes Through Life",
+     "blocks": [
+      {
+       "li": [
+        "Describe the major changes in skeletal development at fetal, infant, youth and adult stages.",
+        "Identify causes of bone and joint problems in the aged."
+       ]
+      },
+      {
+       "h": "Fetus and infant"
+      },
+      {
+       "p": "The first “long bones” of the fetus are hyaline cartilage and the earliest “flat bones” of the skull are fibrous membranes; all are converted to bone as the fetus grows (Figure 5.31). At birth the skull still has fibrous regions called fontanels (“little fountains”, because the baby’s pulse can be felt in these soft spots). The largest is the diamond-shaped anterior fontanel. Fontanels let the fetal skull be compressed slightly during birth and, being flexible, allow the brain to grow in late pregnancy and early infancy; this would be impossible if the cranial bones were fused by sutures."
+      },
+      {
+       "cap": "Figure 5.31 Ossification centers in a 12-week-old fetus. Figure 5.32 The fetal skull with fontanels."
+      },
+      {
+       "h": "Childhood and youth"
+      },
+      {
+       "p": "Changes in childhood are the most dramatic. At birth the cranium is huge relative to the face (“bobble head”); its rapid growth relates to brain growth. By 2 years the skull is three-quarters of its adult size, and by 8–9 years it is almost adult in size and proportion. Between ages 6 and 11 the face grows out from the skull as the jaws enlarge, cheekbones and nose become more prominent, the respiratory passages expand and permanent teeth develop."
+      },
+      {
+       "p": "At birth the head and trunk are proportionately much longer than the lower limbs. The lower limbs grow faster than the trunk, so by age 10 the head and trunk are about the same height as the lower limbs. At puberty the female pelvis broadens for childbearing and the male skeleton becomes more robust. By the end of adolescence the epiphyseal plates are fully ossified and long-bone growth ends."
+      },
+      {
+       "cap": "Figure 5.33 Differences in growth rates determine body proportions."
+      },
+      {
+       "h": "Adulthood and old age"
+      },
+      {
+       "p": "Once adult height is reached, a healthy skeleton changes little until late middle age. Bones must be physically stressed to stay healthy: active people have stronger bones; totally inactive people have thin, fragile bones."
+      },
+      {
+       "h": "Osteoporosis"
+      },
+      {
+       "p": "Osteoporosis is a bone-thinning disease affecting about half of women over 65 and some 20% of men over 70. The ratio of bone formation to breakdown falls as osteoblast activity becomes sluggish. Bones become so fragile that a hug or sneeze can fracture them; the spine and the neck of the femur are most susceptible. Vertebral collapse causes a hunched posture (kyphosis) called dowager’s hump. Estrogen helps maintain bone density, and estrogen deficiency after menopause is strongly implicated. Other contributors: a diet poor in calcium and protein, lack of vitamin D, smoking and insufficient weight-bearing exercise. The most common skeletal problem of the aged is pathologic fractures (spontaneous breaks without apparent injury)."
+      },
+      {
+       "cap": "Figure 5.34 Osteoporotic versus normal bone architecture. Figure 5.35 Vertebral collapse due to osteoporosis: loss of height, tilted rib cage, dowager’s hump, protruding abdomen."
+      },
+      {
+       "p": "Advancing years also affect joints: weight-bearing joints degenerate and osteoarthritis is common, hence the complaint “my joints are getting so stiff”."
+      }
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Skeleton through the life span",
+     "head": [
+      "Stage",
+      "Key changes"
+     ],
+     "rows": [
+      [
+       "Fetus",
+       "Cartilage and fibrous membrane models converted to bone"
+      ],
+      [
+       "Birth / infant",
+       "Fontanels present; cranium large relative to face; rapid skull growth with the brain"
+      ],
+      [
+       "2 years",
+       "Skull about three-quarters of adult size"
+      ],
+      [
+       "8–9 years",
+       "Skull almost adult in size and proportion"
+      ],
+      [
+       "6–11 years",
+       "Face grows out from the skull; permanent teeth develop"
+      ],
+      [
+       "About 10 years",
+       "Head and trunk about equal in height to lower limbs"
+      ],
+      [
+       "Puberty",
+       "Female pelvis broadens; male skeleton more robust"
+      ],
+      [
+       "End of adolescence",
+       "Epiphyseal plates ossify; long-bone growth ends"
+      ],
+      [
+       "Old age",
+       "Osteoporosis, pathologic fractures, degenerative joint changes (osteoarthritis)"
+      ]
+     ]
+    },
+    {
+     "t": "terms",
+     "items": [
+      {
+       "en": "Fontanel",
+       "fr": "Fontanelle",
+       "km": "ក្បាលទន់ទារក (ហ្វុងតានែល)"
+      },
+      {
+       "en": "Anterior fontanel",
+       "fr": "Fontanelle antérieure",
+       "km": "ហ្វុងតានែលមុខ"
+      },
+      {
+       "en": "Osteoporosis",
+       "fr": "Ostéoporose",
+       "km": "ជំងឺពុកឆ្អឹង"
+      },
+      {
+       "en": "Dowager’s hump",
+       "fr": "Bosse de douairière",
+       "km": "ខ្នងកោងចាស់"
+      },
+      {
+       "en": "Pathologic fracture",
+       "fr": "Fracture pathologique",
+       "km": "ការបាក់ឆ្អឹងដោយជំងឺ"
+      },
+      {
+       "en": "Estrogen",
+       "fr": "Œstrogène",
+       "km": "អ័រម៉ូនអ៊ីស្ត្រូហ្សែន"
+      },
+      {
+       "en": "Menopause",
+       "fr": "Ménopause",
+       "km": "អស់រដូវ"
+      },
+      {
+       "en": "Weight-bearing exercise",
+       "fr": "Exercice avec mise en charge",
+       "km": "លំហាត់ទ្រទម្ងន់"
+      }
+     ]
+    },
+    {
+     "t": "mcq",
+     "q": "Fontanels are…",
+     "opts": [
+      "fibrous membranes between the cranial bones at birth",
+      "cartilage plates in long bones",
+      "sinuses",
+      "joints of the pelvis"
+     ],
+     "c": 0,
+     "tip": "The “soft spots” of the baby’s skull."
+    },
+    {
+     "t": "mcq",
+     "q": "The largest fontanel is the…",
+     "opts": [
+      "anterior fontanel",
+      "posterior fontanel",
+      "sphenoidal fontanel",
+      "mastoid fontanel"
+     ],
+     "c": 0,
+     "tip": "Diamond-shaped."
+    },
+    {
+     "t": "mcq",
+     "q": "By age 10, the head and trunk are…",
+     "opts": [
+      "about the same height as the lower limbs",
+      "twice as long as the lower limbs",
+      "half as long as the lower limbs",
+      "fully grown"
+     ],
+     "c": 0,
+     "tip": "The lower limbs grow faster than the trunk."
+    },
+    {
+     "t": "mcq",
+     "q": "Which factor is strongly implicated in postmenopausal osteoporosis?",
+     "opts": [
+      "Estrogen deficiency",
+      "Excess calcium",
+      "Excess exercise",
+      "High vitamin D"
+     ],
+     "c": 0,
+     "tip": "Estrogen helps maintain bone density."
+    },
+    {
+     "t": "mcq",
+     "q": "Long-bone growth ends when…",
+     "opts": [
+      "the epiphyseal plates are fully ossified",
+      "the fontanels close",
+      "the discs dry out",
+      "menopause starts"
+     ],
+     "c": 0,
+     "tip": "By the end of adolescence."
+    },
+    {
+     "t": "mcq",
+     "q": "Which are the most common skeletal problem of the aged?",
+     "opts": [
+      "Pathologic fractures",
+      "Rickets",
+      "Scoliosis from birth",
+      "Cleft palate"
+     ],
+     "c": 0,
+     "tip": "Breaks that occur without apparent injury."
+    },
+    {
+     "t": "mcq",
+     "q": "To remain healthy, bones need…",
+     "opts": [
+      "physical stress",
+      "total rest",
+      "no gravity",
+      "low calcium"
+     ],
+     "c": 0,
+     "tip": "Muscle pull and gravity strengthen bones."
+    },
+    {
+     "t": "tf",
+     "q": "Osteoporosis affects about half of women over 65.",
+     "a": true,
+     "tip": "And roughly 20% of men over 70."
+    },
+    {
+     "t": "open",
+     "q": "Ninety-year-old Mrs. Pelky is groaning in pain after a bear hug from her grandson. What might have happened to her spine, and what bone condition may she have?",
+     "a": "A compression fracture of vertebrae; osteoporosis.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Which two regions of the skeleton grow most rapidly during childhood?",
+     "a": "The lower limbs and the facial skeleton.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "What is the function of fontanels?",
+     "a": "They allow the skull to be compressed during birth and allow the infant’s brain to grow because the cranial bones are not yet fused by sutures.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l20",
+   "title": "Chapter 5 Summary",
+   "icon": "📝",
+   "sub": "pp. 203–205",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Summary",
+     "blocks": [
+      {
+       "h": "Bones: An Overview (pp. 160–172)"
+      },
+      {
+       "p": "1. Bones support and protect organs, act as levers for muscles at joints, and store calcium, fats and other substances. Some contain red marrow, the site of blood cell production."
+      },
+      {
+       "p": "2. Bones are classified as long, short, flat or irregular by shape and by the amount of compact or spongy bone. Bone markings are landmarks showing where muscles attach and where vessels and nerves pass."
+      },
+      {
+       "p": "3. A long bone has a shaft (diaphysis) and two ends (epiphyses). The shaft is compact bone and its cavity contains yellow marrow. The epiphyses are covered with hyaline cartilage and contain spongy bone (with red marrow)."
+      },
+      {
+       "p": "4. The organic parts of the matrix make bone flexible; calcium salts make it hard."
+      },
+      {
+       "p": "5. Bones form in the fetus on hyaline cartilage or fibrous membrane “models”. Epiphyseal plates persist for lengthwise growth in childhood and become inactive (calcify) when adolescence ends."
+      },
+      {
+       "p": "6. Bone shape changes throughout life by remodeling, in response to hormones (e.g. PTH, regulating blood calcium) and mechanical stresses."
+      },
+      {
+       "p": "7. A fracture is a break in a bone. Common types are simple, compound, compression, comminuted and greenstick, and fractures must be reduced and immobilized."
+      },
+      {
+       "h": "Axial Skeleton (pp. 172–184)"
+      },
+      {
+       "p": "1. The skull has cranial and facial bones. Eight cranial bones protect the brain: frontal, occipital, ethmoid, sphenoid and the paired parietals and temporals. The 14 facial bones are paired except the vomer and mandible. The hyoid is suspended in the neck by ligaments."
+      },
+      {
+       "p": "2. The vertebral column has 24 vertebrae, the sacrum and the coccyx: 7 cervical, 12 thoracic and 5 lumbar. Fibrocartilage discs make it flexible. It is C-shaped at birth (thoracic and sacral curvatures); the secondary cervical and lumbar curvatures form when the baby lifts its head and walks; after infancy the spine is S-shaped."
+      },
+      {
+       "p": "3. The bony thorax is formed by the sternum and 12 pairs of ribs, all attached posteriorly to thoracic vertebrae. The first 7 pairs attach directly to the sternum (true ribs); the last 5 attach indirectly or not at all (false ribs). It encloses the lungs, heart and other thoracic organs."
+      },
+      {
+       "h": "Appendicular Skeleton (pp. 184–192)"
+      },
+      {
+       "p": "1. Each shoulder girdle has a scapula and a clavicle and attaches the upper limb to the axial skeleton. It is light and poorly reinforced, giving the upper limbs great freedom."
+      },
+      {
+       "p": "2. The upper limb bones: humerus (arm), radius and ulna (forearm), carpals, metacarpals and phalanges (hand)."
+      },
+      {
+       "p": "3. The pelvic girdle is the two coxal bones plus the sacrum; each hip bone is fused ilium, ischium and pubis. It is securely attached to the vertebral column, has deep sockets for the thigh bones, and transfers the upper body’s weight to the lower limbs. The female pelvis is lighter and broader with larger inlet and outlet."
+      },
+      {
+       "p": "4. The lower limb bones: femur (thigh), tibia and fibula (leg), tarsals, metatarsals and phalanges (foot)."
+      },
+      {
+       "h": "Joints (pp. 192–199)"
+      },
+      {
+       "p": "1. Joints hold bones together and allow movement."
+      },
+      {
+       "p": "2. Functional categories: synarthroses (immovable), amphiarthroses (slightly movable), diarthroses (freely movable)."
+      },
+      {
+       "p": "3. Structural categories: fibrous, cartilaginous and synovial, depending on the substance separating the bones."
+      },
+      {
+       "p": "4. Most fibrous joints are synarthrotic and most cartilaginous joints amphiarthrotic; both occur mainly in the axial skeleton."
+      },
+      {
+       "p": "5. All limb joints are synovial: articular cartilage, a fibrous capsule lined with synovial membrane, a joint cavity with lubricating synovial fluid. All synovial joints are diarthroses."
+      },
+      {
+       "p": "6. Arthritis is the most common joint problem. Osteoarthritis results from wear and tear in the aged; rheumatoid arthritis, an autoimmune disease, occurs in young and older adults; gouty arthritis (uric acid crystals) typically affects a single joint."
+      },
+      {
+       "h": "Developmental Aspects of the Skeleton (pp. 199–203)"
+      },
+      {
+       "p": "1. Fontanels allow brain growth and ease birth passage. Cranial growth after birth follows brain growth; facial skeleton growth follows tooth development and enlargement of the respiratory passages."
+      },
+      {
+       "p": "2. Long bones grow in length until late adolescence. By age 10 the head and trunk are about as tall as the lower limbs."
+      },
+      {
+       "p": "3. Fractures are the most common bone problem in the elderly. Osteoporosis, bone wasting resulting mainly from hormone deficit or inactivity, is also common."
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Bone / structure ↔ role (summary)",
+     "pairs": [
+      [
+       "Epiphyseal plate",
+       "Lengthwise growth of long bones"
+      ],
+      [
+       "Osteoclast",
+       "Breaks down bone matrix"
+      ],
+      [
+       "Osteoblast",
+       "Builds bone matrix"
+      ],
+      [
+       "PTH",
+       "Raises blood calcium"
+      ],
+      [
+       "Canaliculi",
+       "Carry nutrients to bone cells"
+      ],
+      [
+       "Intervertebral disc",
+       "Cushions and absorbs shock"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "title": "Joint class ↔ example (summary)",
+     "pairs": [
+      [
+       "Suture",
+       "Skull joints"
+      ],
+      [
+       "Synchondrosis",
+       "Epiphyseal plate"
+      ],
+      [
+       "Symphysis",
+       "Pubic symphysis"
+      ],
+      [
+       "Ball-and-socket",
+       "Shoulder"
+      ],
+      [
+       "Hinge",
+       "Elbow"
+      ],
+      [
+       "Saddle",
+       "Thumb carpometacarpal joint"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5_l21",
+   "title": "Review Questions",
+   "icon": "✅",
+   "sub": "pp. 205–206",
+   "steps": [
+    {
+     "t": "multi",
+     "q": "Q1. Which of the following are correctly matched?",
+     "opts": [
+      "Short bone—wrist",
+      "Long bone—leg",
+      "Irregular bone—sternum",
+      "Flat bone—cranium"
+     ],
+     "cs": [
+      0,
+      1,
+      3
+     ],
+     "tip": "a, b, d. The sternum is a flat bone."
+    },
+    {
+     "t": "mcq",
+     "q": "Q2. A passageway connecting neighboring osteocytes in an osteon is a",
+     "opts": [
+      "central canal.",
+      "lamella.",
+      "lacuna.",
+      "canaliculus.",
+      "perforating canal."
+     ],
+     "c": 3,
+     "tip": "Canaliculus."
+    },
+    {
+     "t": "multi",
+     "q": "Q3. Which of the following are elements of an osteon?",
+     "opts": [
+      "Haversian canals",
+      "Sharpey’s fibers",
+      "Lacunae",
+      "Periostea"
+     ],
+     "cs": [
+      0,
+      2
+     ],
+     "tip": "Haversian (central) canals and lacunae are parts of an osteon; Sharpey’s fibers and the periosteum are not. (The printed answer key lists “a, d”, which does not fit these options; check with your instructor.)"
+    },
+    {
+     "t": "mcq",
+     "q": "Q4. Bone pain behind the external acoustic meatus probably involves the",
+     "opts": [
+      "maxilla.",
+      "ethmoid bone.",
+      "sphenoid bone.",
+      "temporal bone.",
+      "lacrimal bone."
+     ],
+     "c": 3,
+     "tip": "Temporal bone."
+    },
+    {
+     "t": "multi",
+     "q": "Q5. Bones that articulate with the sphenoid include which of the following?",
+     "opts": [
+      "Parietal",
+      "Frontal",
+      "Occipital",
+      "Zygomatic",
+      "Ethmoid"
+     ],
+     "cs": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "tip": "All of them: a, b, c, d, e."
+    },
+    {
+     "t": "multi",
+     "q": "Q6. The clavicle articulates with the",
+     "opts": [
+      "sternal manubrium.",
+      "sternal body.",
+      "acromion.",
+      "coracoid process.",
+      "head of humerus."
+     ],
+     "cs": [
+      0,
+      2
+     ],
+     "tip": "a, c."
+    },
+    {
+     "t": "mcq",
+     "q": "Q7. Every cervical vertebra has",
+     "opts": [
+      "a body.",
+      "a dens.",
+      "costal facets.",
+      "transverse processes with foramina for the vertebral arteries.",
+      "a short spinous process divided into two branches."
+     ],
+     "c": 3,
+     "tip": "Transverse processes with foramina."
+    },
+    {
+     "t": "multi",
+     "q": "Q8. Which of the following bones are found in the feet?",
+     "opts": [
+      "Lunate",
+      "Talus",
+      "Metacarpal",
+      "Metatarsal",
+      "Calcaneus"
+     ],
+     "cs": [
+      1,
+      3,
+      4
+     ],
+     "tip": "b, d, e."
+    },
+    {
+     "t": "mcq",
+     "q": "Q9. The shoulder joint is an example of a",
+     "opts": [
+      "plane joint.",
+      "condylar joint.",
+      "ball-and-socket joint.",
+      "pivot joint.",
+      "hinge joint."
+     ],
+     "c": 2,
+     "tip": "Ball-and-socket joint."
+    },
+    {
+     "t": "mcq",
+     "q": "Q10. At what stage of life do the lower limbs attain the same height as the head and trunk?",
+     "opts": [
+      "At birth",
+      "By 10 years of age",
+      "At puberty",
+      "When the epiphyseal plates fuse",
+      "Never"
+     ],
+     "c": 1,
+     "tip": "By 10 years of age."
+    },
+    {
+     "t": "open",
+     "q": "Q11. Match the types of joints (a. fibrous, b. cartilaginous, c. synovial) to the descriptions: 1 have no joint cavity; 2 types are sutures and syndesmoses; 3 dense connective tissue fills the space between the bones; 4 almost all joints of the skull; 5 types are synchondroses and symphyses; 6 all are diarthroses; 7 the most common type of joint in the body; 8 nearly all are synarthrotic; 9 shoulder, hip, knee and elbow joints.",
+     "a": "1 – a, b; 2 – a; 3 – a; 4 – a; 5 – b; 6 – c; 7 – c; 8 – a; 9 – c.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Q12. Match the bone markings (a trochanter, b condyle, c foramen, d process, e facet, f tuberosity) with their function: 1 attachment site for muscle or ligament; 2 forms a joint surface; 3 passageway for vessels or nerves.",
+     "a": "1 – a, d, f; 2 – b, e; 3 – c.",
+     "src": "book"
+    },
+    {
+     "t": "open",
+     "q": "Q13. Name three functions of the skeletal system.",
+     "a": "Support, protection of soft organs, and movement (bones act as levers). Other functions: storage of minerals and fat, and blood cell formation.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q14. What is yellow marrow? How do spongy and compact bone look different?",
+     "a": "Yellow marrow is the fat-storing marrow in the medullary cavity of adult long bones. Compact bone looks dense, smooth and homogeneous; spongy bone looks open and spiky like a sponge, made of trabeculae with marrow-filled spaces.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q15. Why do bone injuries heal much more rapidly than injuries to cartilage?",
+     "a": "Bone has a rich blood supply and a canaliculi network that nourishes its cells, whereas cartilage is avascular and receives nutrients only by slow diffusion.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q16. Compare and contrast the role of PTH and mechanical forces acting on the skeleton in bone remodeling.",
+     "a": "PTH decides when bone is broken down or formed, according to the blood calcium level (low calcium → osteoclasts release calcium). Mechanical forces (muscle pull and gravity) decide where bone is added or removed, keeping the skeleton strong. Both mechanisms work together.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q17. What type of tissue are epiphyseal plates composed of, and what is their role in growing children?",
+     "a": "Hyaline cartilage. They provide lengthwise growth of long bones: new cartilage forms on the side facing the bone end and old cartilage is replaced by bone, until the plates ossify at the end of adolescence.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q18. Identify the four phases of fracture repair.",
+     "a": "(1) Hematoma formation, (2) fibrocartilage callus formation, (3) bony callus formation, (4) bone remodeling.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q19. Name the skull bones that harbor paranasal sinuses.",
+     "a": "The frontal, ethmoid, sphenoid and maxillary bones.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q20. What facial bone forms the chin? The cheekbone? The upper jaw? The bony eyebrow ridges?",
+     "a": "Chin: mandible. Cheekbone: zygomatic bone. Upper jaw: maxillae. Bony eyebrow ridges: frontal bone.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q21. Where is the jugular foramen located, and which structure passes through it?",
+     "a": "At the junction of the occipital and temporal bones; the jugular vein, which drains blood from the brain, passes through it.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q22. What is a human tailbone?",
+     "a": "The coccyx, formed by the fusion of three to five tiny vertebrae; a remnant of the tail of other vertebrates.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q23. Diagram the normal spinal curvatures and then the curvatures seen in scoliosis and lordosis.",
+     "a": "Normal (side view): cervical curve (convex anteriorly), thoracic curve (concave anteriorly), lumbar curve (convex anteriorly), sacral curve (concave anteriorly), forming an S shape. Scoliosis: abnormal sideways (lateral) curvature. Lordosis: exaggerated lumbar curvature (swayback).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q24. What is the function of the intervertebral discs? What is a herniated (slipped) disc?",
+     "a": "The discs, made of fibrocartilage, cushion the vertebrae, absorb shock and allow the spine to flex. A herniated disc protrudes out of position; if it presses on the spinal cord or spinal nerves it causes numbness and severe pain.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q25. What is the function of intercostal muscles?",
+     "a": "They fill the spaces between the ribs and move the rib cage during breathing.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q26. What are bursae? Where are they commonly found?",
+     "a": "Flattened fibrous sacs lined with synovial membrane and containing a thin film of synovial fluid; they reduce friction where ligaments, muscles, skin, tendons or bones rub together.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q27. Name the bones that constitute the tarsus.",
+     "a": "Calcaneus, talus, cuboid, navicular, and the medial, intermediate and lateral cuneiforms (seven bones).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q28. Name all the bones with which the tibia articulates.",
+     "a": "The femur (at the knee), the fibula (proximally and distally) and the talus (at the ankle).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q29. What bones make up each hip bone? Which is the largest? Which has tuberosities that we sit on? Which is the most anterior?",
+     "a": "Ilium, ischium and pubis. The ilium is the largest, the ischium has the tuberosities we sit on, and the pubis is the most anterior.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q30. Name the long bones of the upper limb from superior to inferior.",
+     "a": "Humerus, then radius and ulna (side by side), then the metacarpals and phalanges.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q31. Compare the amount of movement possible in synarthrotic, amphiarthrotic and diarthrotic joints. Relate these terms to fibrous, cartilaginous and synovial joints.",
+     "a": "Synarthroses are immovable, amphiarthroses slightly movable, diarthroses freely movable. Fibrous joints are mostly synarthrotic, cartilaginous joints mostly amphiarthrotic, and all synovial joints are diarthrotic.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q32. Describe the structure of a synovial joint. Use this description to briefly explain what occurs in a joint with osteoarthritis.",
+     "a": "A synovial joint has articular cartilage on the bone ends, a fibrous articular capsule lined with synovial membrane, a joint cavity filled with synovial fluid, and reinforcing ligaments. In osteoarthritis the articular cartilage softens, frays and breaks down, the bone thickens and bone spurs form, causing stiffness, crepitus and restricted movement.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q33. Professor Rogers pointed to the foramen magnum and said, “The food passes through this hole when you swallow.” What do you think?",
+     "a": "He was wrong. The foramen magnum is the large opening in the occipital bone through which the spinal cord connects to the brain; food passes through the mouth and pharynx, not through the skull.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q34. Yolanda sees concentric layers surrounding a central canal under the microscope. Is this section from the diaphysis or the epiphyseal plate?",
+     "a": "The diaphysis. The concentric lamellae around a central canal are osteons of compact bone; the epiphyseal plate is hyaline cartilage.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q35. List two factors that keep bones healthy and two that can cause bones to become soft or to atrophy.",
+     "a": "Healthy: physical stress (weight-bearing exercise, muscle pull and gravity) and adequate calcium and vitamin D. Soft or atrophied: inactivity or bed rest and lack of vitamin D or calcium (also estrogen deficiency).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q36. Contrast the location and characteristics of the foramen magnum and the obturator foramen.",
+     "a": "The foramen magnum is a large opening in the base of the occipital bone for the spinal cord. The obturator foramen is the opening in each hip bone enclosed by the pubis and ischium rami, through which vessels and nerves pass to the anterior thigh.",
+     "src": "ai"
+    }
+   ]
+  },
+  {
+   "id": "c5_l22",
+   "title": "Critical Thinking & Clinical Application",
+   "icon": "🩺",
+   "sub": "p. 206",
+   "steps": [
+    {
+     "t": "read",
+     "title": "Critical Thinking and Clinical Application Questions",
+     "blocks": [
+      {
+       "p": "Answer each case, then reveal the sample answer. (Sample answers are AI-drafted from the chapter text; verify with your instructor.)"
+      }
+     ]
+    },
+    {
+     "t": "open",
+     "q": "Q37. A 75-year-old woman and her 9-year-old granddaughter were in a car accident and both sustained chest trauma while seated side by side. X-rays showed the grandmother had several fractured ribs, but the granddaughter had none. Explain these different findings.",
+     "a": "The older woman’s bones are thinner, more brittle and often osteoporotic, so they break; the child’s bones are more flexible (more organic matrix and cartilage), so they bend and absorb the force without breaking.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q38. A newborn has cleft palate: the palatine processes of the maxilla have not fused. The normal palate fuses from anterior to posterior. Have his palatine bones fused normally?",
+     "a": "Probably not. Fusion proceeds from front to back, so a failure at the anterior maxillary processes suggests the process did not reach the more posterior palatine bones either; this should be confirmed by examination.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q39. After a severe cold with nasal congestion, Nicole has a frontal headache and an aching right side of her face. What bony structures probably became infected?",
+     "a": "The paranasal sinuses, probably the frontal sinus and the right maxillary sinus (sinusitis). Their mucosa is continuous with that of the nose, so the infection spread into them.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q40. Deborah, 75, stumbled slightly and felt terrible pain in her left hip; X-rays showed a broken hip and very thin compact and spongy bone throughout her spine. What was her probable condition?",
+     "a": "Osteoporosis, with a pathologic fracture of the hip (neck of the femur).",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q41. A box fell on Ella’s acromial region. The physician felt the head of her humerus had moved into the axilla. What happened?",
+     "a": "A dislocated shoulder: the head of the humerus was forced out of the shallow glenoid cavity. The shoulder joint is easily dislocated because the cavity is shallow and the joint is poorly reinforced by ligaments.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q42. An X-ray of an accident victim’s arm shows a faint line curving around and down the shaft. What kind of fracture might this indicate?",
+     "a": "A spiral fracture, caused by excessive twisting forces.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q43. Bone X-rays are sometimes used to determine whether a person has reached final height. What are clinicians checking?",
+     "a": "Whether the epiphyseal plates have completely ossified (only epiphyseal lines remain); if so, long-bone growth has ended.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q44. A patient has jaw pain radiating down the neck and grinds his teeth under stress. What joint is causing the pain?",
+     "a": "The temporomandibular joint (TMJ) between the mandible and the temporal bone.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q45. Alice, 73, has developed an abnormal spinal curvature that has progressed into a hump. What could have led to this?",
+     "a": "Osteoporosis with collapse (compression fractures) of vertebrae, producing kyphosis (dowager’s hump). Contributing factors include estrogen deficiency after menopause, a diet poor in calcium and vitamin D, and lack of weight-bearing exercise.",
+     "src": "ai"
+    },
+    {
+     "t": "open",
+     "q": "Q46. Mary, 70, has severe pain, swelling and stiffness in her hip; tests reveal osteoarthritis. Which treatment can help her?",
+     "a": "Mild analgesics such as aspirin, moderate activity to maintain mobility and rest when pain is severe; in severe cases, total hip replacement.",
+     "src": "ai"
+    }
+   ]
+  }
+ ]
+}
