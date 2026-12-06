@@ -1,0 +1,2491 @@
+{
+  "chapter": {
+    "number": 4,
+    "title": "Skin and Body Membranes",
+    "km": "Skin and Body Membranes",
+    "objectives": [
+      "Classify cutaneous, mucous, serous, and synovial membranes by tissue composition, location, and function.",
+      "Explain the protective, thermoregulatory, excretory, sensory, immune-related, and vitamin D functions of the integumentary system.",
+      "Describe the epidermis, its cells, five strata, keratinization, renewal, and melanin protection.",
+      "Describe the papillary and reticular layers of the dermis, sensory receptors, connective-tissue fibers, blood supply, and hypodermis.",
+      "Explain the pigments and clinical color changes described in the chapter.",
+      "Identify sebaceous and sweat glands and compare eccrine and apocrine secretions.",
+      "Describe hair, hair follicles, arrector pili muscles, and nail structures and growth.",
+      "Recognize the skin disorders, burns, and skin cancers covered in the reference chapter.",
+      "Explain fetal, newborn, adolescent, and aging changes of skin and hair and the integumentary system's relationships with other body systems."
+    ],
+    "source": "Marieb & Keller, Essentials of Human Anatomy & Physiology, 12th ed. (Global Edition), Chapter 4, pp. 135–159",
+    "source_policy": "All lesson explanations and chapter facts are based only on the supplied reference-book source for Chapter 4. French and Khmer entries in the terminology lists are translations of the textbook terms.",
+    "coverage": "Detailed coverage of the complete supplied Chapter 4 reference text, pp. 135–159: body membranes; integumentary functions; skin structure; epidermis; dermis; skin color; cutaneous glands; hair and follicles; nails; Homeostatic Imbalances 4.1–4.5; A Closer Look feature; Focus on Careers feature; Systems in Sync feature; infections and allergies; burns; skin cancers; development and aging; Did You Get It? checkpoints; Review Questions 1–23; and Clinical Application Questions 24–33."
+  },
+  "lessons": [
+    {
+      "id": "c4_l1",
+      "title": "Classification of Body Membranes",
+      "icon": "🫧",
+      "sub": "pp. 135–138",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Chapter 4 preview: What, Why & How",
+          "blocks": [
+            {
+              "h": "What"
+            },
+            {
+              "p": "Body membranes cover body surfaces, line body cavities, and form protective or lubricating sheets around organs. The chapter classifies them into epithelial membranes—cutaneous, mucous, and serous—and connective tissue membranes, represented by synovial membranes."
+            },
+            {
+              "h": "Why"
+            },
+            {
+              "p": "The type of membrane and its tissue composition are related to where it is found and what it does. The cutaneous membrane forms the external protective covering; other membranes line cavities or reduce friction around moving structures."
+            },
+            {
+              "h": "How"
+            },
+            {
+              "p": "Identify each membrane by its tissue components, location, and whether it is exposed to the outside, lines a cavity, or lines a joint."
+            }
+          ]
+        },
+        {
+          "t": "read",
+          "title": "Epithelial membranes: shared organization",
+          "blocks": [
+            {
+              "h": "Epithelial membranes are simple organs"
+            },
+            {
+              "p": "The cutaneous, mucous, and serous membranes are called epithelial membranes because each contains an epithelial layer. However, each also has an underlying connective-tissue layer; together, these tissues form a simple organ."
+            },
+            {
+              "h": "Cutaneous membrane (skin)"
+            },
+            {
+              "p": "The cutaneous membrane has a superficial epidermis made of stratified squamous epithelium and an underlying dermis made mostly of dense fibrous connective tissue. Unlike the other epithelial membranes, it is exposed to air and is dry."
+            },
+            {
+              "h": "Mucous membrane (mucosa)"
+            },
+            {
+              "p": "A mucous membrane consists of an epithelium resting on a loose connective-tissue layer called the lamina propria. The epithelial type varies with location. Mucosae line body cavities that open to the exterior, including the respiratory, digestive, urinary, and reproductive tracts. They are moist and are bathed in secretions or, in the urinary tract, urine."
+            },
+            {
+              "p": "Mucosae may be adapted for absorption or secretion. Many produce protective, lubricating mucus, especially in the respiratory and digestive tracts, but not every mucosa secretes mucus; urinary mucosa does not."
+            },
+            {
+              "h": "Serous membrane (serosa)"
+            },
+            {
+              "p": "A serous membrane consists of simple squamous epithelium resting on a thin layer of areolar connective tissue. It lines body cavities closed to the exterior, except the dorsal body cavity and joint cavities."
+            },
+            {
+              "p": "Serous membranes occur in pairs. The parietal layer lines the wall of a ventral body cavity; it folds back to become the visceral layer, which covers the external surface of the organ in that cavity."
+            },
+            {
+              "p": "A small amount of thin, clear serous fluid separates the two layers. Both layers secrete this fluid. It lubricates the surfaces so organs can slide against cavity walls and one another with minimal friction during movement, such as the beating of the heart and expansion of the lungs."
+            },
+            {
+              "h": "Names of serous membranes by location"
+            },
+            {
+              "li": [
+                "Peritoneum: serous membrane lining the abdominal cavity and covering its organs.",
+                "Pleurae: serous membranes surrounding the lungs.",
+                "Pericardia: serous membranes surrounding the heart."
+              ]
+            },
+            {
+              "h": "Connective-tissue membrane: synovial membrane"
+            },
+            {
+              "p": "Synovial membranes are made of loose areolar connective tissue and contain no epithelial cells. They line the fibrous capsules surrounding joints, where they provide a smooth surface and secrete lubricating synovial fluid. They also line bursae and tendon sheaths, which cushion structures that move against one another."
+            },
+            {
+              "cap": "Figure 4.1 compares the cutaneous, mucous, and serous membranes and shows the parietal and visceral serous layers. Figure 4.2 shows a typical synovial joint and its joint cavity containing synovial fluid."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Body membrane",
+              "fr": "Membrane corporelle",
+              "km": "ភ្នាសរាងកាយ"
+            },
+            {
+              "en": "Epithelial membrane",
+              "fr": "Membrane épithéliale",
+              "km": "ភ្នាសអេពីធែល"
+            },
+            {
+              "en": "Cutaneous membrane",
+              "fr": "Membrane cutanée",
+              "km": "ភ្នាសស្បែក"
+            },
+            {
+              "en": "Mucous membrane / mucosa",
+              "fr": "Membrane muqueuse / muqueuse",
+              "km": "ភ្នាសស្លេស្ម"
+            },
+            {
+              "en": "Lamina propria",
+              "fr": "Lamina propria",
+              "km": "ស្រទាប់ជាលិកាភ្ជាប់ lamina propria"
+            },
+            {
+              "en": "Serous membrane / serosa",
+              "fr": "Membrane séreuse / séreuse",
+              "km": "ភ្នាសសេរ៉ូស"
+            },
+            {
+              "en": "Parietal layer",
+              "fr": "Feuillet pariétal",
+              "km": "ស្រទាប់ប៉ារីអេតាល់"
+            },
+            {
+              "en": "Visceral layer",
+              "fr": "Feuillet viscéral",
+              "km": "ស្រទាប់វីសេរ៉ាល់"
+            },
+            {
+              "en": "Serous fluid",
+              "fr": "Liquide séreux",
+              "km": "ទឹកសេរ៉ូស"
+            },
+            {
+              "en": "Peritoneum",
+              "fr": "Péritoine",
+              "km": "ភ្នាសពោះ"
+            },
+            {
+              "en": "Pleura",
+              "fr": "Plèvre",
+              "km": "ភ្នាសសួត"
+            },
+            {
+              "en": "Pericardium",
+              "fr": "Péricarde",
+              "km": "ភ្នាសបេះដូង"
+            },
+            {
+              "en": "Synovial membrane",
+              "fr": "Membrane synoviale",
+              "km": "ភ្នាសស៊ីណូវៀល"
+            },
+            {
+              "en": "Bursa",
+              "fr": "Bourse séreuse",
+              "km": "ថង់ប៊ឺសា"
+            },
+            {
+              "en": "Tendon sheath",
+              "fr": "Gaine tendineuse",
+              "km": "ស្រោមសរសៃពួរ"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which membrane lines body cavities that open to the exterior?",
+          "opts": [
+            "Serous membrane",
+            "Mucous membrane",
+            "Synovial membrane",
+            "Cutaneous membrane"
+          ],
+          "c": 1,
+          "tip": "Mucosae line the respiratory, digestive, urinary, and reproductive tracts."
+        },
+        {
+          "t": "mcq",
+          "q": "Which statement about mucous membranes is correct?",
+          "opts": [
+            "All mucosae secrete mucus",
+            "Their epithelium is identical at every site",
+            "They contain epithelium and a lamina propria",
+            "They line closed ventral cavities"
+          ],
+          "c": 2,
+          "tip": "The epithelium varies by location, and urinary mucosa does not secrete mucus."
+        },
+        {
+          "t": "open",
+          "q": "Distinguish the parietal and visceral layers of a serous membrane.",
+          "a": "The parietal layer lines the wall of a ventral body cavity. It folds back to form the visceral layer, which covers the external surface of the organ.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Where are synovial membranes found, and what do they do?",
+          "a": "They line joint capsules, bursae, and tendon sheaths. They produce lubricating synovial fluid and provide smooth, cushioning surfaces for structures that move against one another.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l2",
+      "title": "The Integumentary System and Its Functions",
+      "icon": "🛡️",
+      "sub": "pp. 138–139",
+      "steps": [
+        {
+          "t": "read",
+          "title": "The integumentary system",
+          "blocks": [
+            {
+              "h": "Skin and its appendages"
+            },
+            {
+              "p": "The skin is the cutaneous membrane. Together with its appendages—sweat glands, oil glands, hair, and nails—it forms the integumentary system, also called the integument or covering."
+            },
+            {
+              "p": "The skin is essential because it helps keep water and other important molecules inside the body while limiting the entry of excess water and external substances. Its structure is flexible but tough. Without this barrier, the body would be vulnerable to microbial invasion and loss of water and heat."
+            },
+            {
+              "h": "Protection of deeper tissues"
+            },
+            {
+              "li": [
+                "Mechanical damage: keratin toughens the surface; fat cushions blows; pressure and pain receptors alert the nervous system to possible damage.",
+                "Chemical damage: relatively impermeable keratinized cells form a barrier, while pain receptors signal possible injury.",
+                "Microbial damage: an unbroken surface and acidic skin secretions (the acid mantle) inhibit microbes; phagocytes ingest foreign substances and pathogens.",
+                "Ultraviolet radiation: melanin produced by melanocytes helps protect against UV damage.",
+                "Thermal damage: heat, cold, and pain receptors detect potentially harmful conditions.",
+                "Desiccation: keratin and a water-resistant glycolipid help limit drying."
+              ]
+            },
+            {
+              "h": "Thermoregulation"
+            },
+            {
+              "p": "The nervous system controls skin blood flow and sweat-gland activity. Heat loss is increased when sweat glands are activated and blood flows into skin capillary beds, allowing heat to radiate from the surface. Heat is retained when blood flow through the skin capillary beds is reduced."
+            },
+            {
+              "h": "Excretion and synthesis"
+            },
+            {
+              "p": "Sweat carries water, salts, urea, and uric acid out of the body. The skin also manufactures proteins important to immunity and synthesizes vitamin D: modified cholesterol molecules in the skin are converted to vitamin D in the presence of sunlight."
+            },
+            {
+              "h": "The acid mantle"
+            },
+            {
+              "p": "Skin secretions are acidic. This acidic surface layer, called the acid mantle, helps protect against bacterial invasion."
+            },
+            {
+              "h": "Table 4.1: function-to-structure relationships"
+            },
+            {
+              "li": [
+                "Protection is accomplished by keratinized cells, fat, sensory receptors, the unbroken surface, acidic secretions, phagocytes, and melanin.",
+                "Heat loss is aided by sweating and increased blood flow through skin capillary beds; heat retention is aided by limiting that blood flow.",
+                "Excretion occurs when sweat carries water, salts, urea, and uric acid.",
+                "Vitamin D synthesis begins when sunlight acts on modified cholesterol molecules in the skin."
+              ]
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Integumentary system",
+              "fr": "Système tégumentaire",
+              "km": "ប្រព័ន្ធស្បែក"
+            },
+            {
+              "en": "Keratin",
+              "fr": "Kératine",
+              "km": "កេរ៉ាទីន"
+            },
+            {
+              "en": "Acid mantle",
+              "fr": "Manteau acide",
+              "km": "ស្រទាប់អាស៊ីតការពារស្បែក"
+            },
+            {
+              "en": "Phagocyte",
+              "fr": "Phagocyte",
+              "km": "កោសិកាហ្វាហ្គូស៊ីត"
+            },
+            {
+              "en": "Desiccation",
+              "fr": "Dessiccation",
+              "km": "ការបាត់បង់ទឹក/ស្ងួត"
+            },
+            {
+              "en": "Thermoregulation",
+              "fr": "Thermorégulation",
+              "km": "ការគ្រប់គ្រងសីតុណ្ហភាព"
+            },
+            {
+              "en": "Perspiration",
+              "fr": "Transpiration",
+              "km": "ញើស"
+            },
+            {
+              "en": "Vitamin D",
+              "fr": "Vitamine D",
+              "km": "វីតាមីន D"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which skin process directly helps remove urea and uric acid?",
+          "opts": [
+            "Keratinization",
+            "Perspiration",
+            "Melanin production",
+            "Hair growth"
+          ],
+          "c": 1,
+          "tip": "The textbook lists urea and uric acid among substances carried in sweat."
+        },
+        {
+          "t": "open",
+          "q": "Describe how the skin contributes to heat loss and heat retention.",
+          "a": "For heat loss, sweat glands are activated and blood flows into skin capillary beds so heat can radiate from the surface. For heat retention, blood flow into those capillary beds is reduced.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "List the protective functions of the integumentary system described in Table 4.1.",
+          "a": "It protects against mechanical, chemical, microbial, ultraviolet, and thermal damage and against desiccation. It also cushions deeper tissues.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l3",
+      "title": "Structure of the Skin and the Hypodermis",
+      "icon": "🧩",
+      "sub": "pp. 139–140",
+      "steps": [
+        {
+          "t": "read",
+          "title": "The two layers of the skin",
+          "blocks": [
+            {
+              "h": "Epidermis"
+            },
+            {
+              "p": "The epidermis is the outer layer of the skin. It is made of stratified squamous epithelium that can become hard and tough."
+            },
+            {
+              "h": "Dermis"
+            },
+            {
+              "p": "The dermis lies beneath the epidermis and is made mostly of dense connective tissue. The epidermis and dermis are firmly connected, and the dermis resists tearing."
+            },
+            {
+              "h": "Blister formation"
+            },
+            {
+              "p": "A burn or friction, such as rubbing from a poorly fitting shoe, may separate the epidermis from the dermis. Interstitial fluid can collect in the space between them, producing a blister."
+            },
+            {
+              "h": "Hypodermis / subcutaneous tissue"
+            },
+            {
+              "p": "Deep to the dermis is the subcutaneous tissue, or hypodermis. It consists essentially of adipose tissue and is not considered part of the skin itself."
+            },
+            {
+              "h": "Functions of the hypodermis"
+            },
+            {
+              "li": [
+                "Anchors the skin to underlying organs.",
+                "Provides a site for nutrient storage.",
+                "Acts as a shock absorber.",
+                "Insulates deeper tissues from extreme external temperature changes."
+              ]
+            },
+            {
+              "cap": "Figure 4.3 identifies the epidermis, dermis (papillary and reticular layers), hypodermis, dermal papillae, cutaneous vascular plexus, adipose tissue, sensory nerve structures, hair follicles, sebaceous glands, eccrine sweat glands, and arrector pili muscles."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Epidermis",
+              "fr": "Épiderme",
+              "km": "អេពីឌែម"
+            },
+            {
+              "en": "Dermis",
+              "fr": "Derme",
+              "km": "ស្រទាប់ស្បែកខាងក្នុង"
+            },
+            {
+              "en": "Hypodermis",
+              "fr": "Hypoderme",
+              "km": "ស្រទាប់ក្រោមស្បែក"
+            },
+            {
+              "en": "Subcutaneous tissue",
+              "fr": "Tissu sous-cutané",
+              "km": "ជាលិកាក្រោមស្បែក"
+            },
+            {
+              "en": "Adipose tissue",
+              "fr": "Tissu adipeux",
+              "km": "ជាលិកាខ្លាញ់"
+            },
+            {
+              "en": "Interstitial fluid",
+              "fr": "Liquide interstitiel",
+              "km": "ទឹករវាងកោសិកា"
+            },
+            {
+              "en": "Blister",
+              "fr": "Ampoule / phlyctène",
+              "km": "ពងបែក"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which structure is not considered part of the skin itself?",
+          "opts": [
+            "Epidermis",
+            "Dermis",
+            "Hypodermis",
+            "Both epidermis and dermis"
+          ],
+          "c": 2,
+          "tip": "The hypodermis lies deep to the dermis but is not considered part of the skin."
+        },
+        {
+          "t": "open",
+          "q": "Explain how a blister forms according to the chapter.",
+          "a": "A burn or friction can separate the epidermis from the dermis. Interstitial fluid then accumulates in the cavity between the layers, forming a blister.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l4",
+      "title": "The Epidermis: Cells, Layers and Keratinization",
+      "icon": "🧫",
+      "sub": "pp. 140–142",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Epidermal tissue and its cells",
+          "blocks": [
+            {
+              "h": "Keratinocytes and keratinization"
+            },
+            {
+              "p": "Most epidermal cells are keratinocytes. They produce keratin, a fibrous protein that makes the epidermis a tough protective layer. The process of producing and accumulating keratin is called keratinization. Keratinocytes are connected by desmosomes throughout the epidermis."
+            },
+            {
+              "h": "Avascular epidermis"
+            },
+            {
+              "p": "The epidermis has no blood supply of its own; it is avascular. Nutrients reach its cells by diffusion from the underlying dermis."
+            },
+            {
+              "h": "The five epidermal strata"
+            },
+            {
+              "p": "From deep to superficial, the layers are stratum basale, stratum spinosum, stratum granulosum, stratum lucidum, and stratum corneum. The stratum lucidum is present only in thick skin, such as the palms and soles."
+            },
+            {
+              "h": "Stratum basale (stratum germinativum)"
+            },
+            {
+              "p": "The deepest epidermal layer lies next to the dermis. It contains the best-nourished epidermal cells because nutrients diffuse from the dermis to this layer first. Stem cells divide continually, producing new cells; this is why it is also called the germinating layer. Some daughter cells remain as stem cells, while others are pushed toward the surface."
+            },
+            {
+              "h": "Stratum spinosum"
+            },
+            {
+              "p": "As newly formed cells move away from the basal layer, they enter the stratum spinosum. The cells become flatter and increasingly keratinized; this layer contains thick bundles of intermediate filaments made of pre-keratin."
+            },
+            {
+              "h": "Stratum granulosum"
+            },
+            {
+              "p": "In the stratum granulosum, the cells become flatter, their organelles deteriorate, and their cytoplasm contains granules. As cells leave this layer, they die."
+            },
+            {
+              "h": "Stratum lucidum"
+            },
+            {
+              "p": "This clear layer occurs only in hairless, extra-thick skin on the palms of the hands and soles of the feet. It lies between the stratum granulosum and stratum corneum."
+            },
+            {
+              "h": "Stratum corneum"
+            },
+            {
+              "p": "The outermost layer is about 20–30 cell layers thick and accounts for roughly three-quarters of epidermal thickness. It consists of flat, dead cell remnants filled with keratin. Glycolipids in the extracellular spaces make the skin water-resistant. This tough outer layer protects deeper cells and is continually shed and replaced by cells from the stratum basale."
+            },
+            {
+              "h": "Epidermal renewal"
+            },
+            {
+              "p": "The stratum corneum flakes off continuously. Cells produced by division in the stratum basale replace the lost surface cells; the textbook states that the epidermis is renewed about every 25–45 days."
+            },
+            {
+              "cap": "Figure 4.4 shows keratinocytes joined by desmosomes, melanin granules, melanocytes, epidermal dendritic cells, Merkel cells, sensory nerve endings, and the epidermal strata."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Keratinocyte",
+              "fr": "Kératinocyte",
+              "km": "កេរ៉ាទីណូស៊ីត"
+            },
+            {
+              "en": "Keratinization",
+              "fr": "Kératinisation",
+              "km": "ដំណើរការបង្កើតកេរ៉ាទីន"
+            },
+            {
+              "en": "Avascular",
+              "fr": "Avasculaire",
+              "km": "គ្មានសរសៃឈាម"
+            },
+            {
+              "en": "Stratum basale",
+              "fr": "Couche basale",
+              "km": "ស្រទាប់បាសាល"
+            },
+            {
+              "en": "Stratum germinativum",
+              "fr": "Couche germinative",
+              "km": "ស្រទាប់បង្កើតកោសិកា"
+            },
+            {
+              "en": "Stratum spinosum",
+              "fr": "Couche épineuse",
+              "km": "ស្រទាប់ស្ពៃណូសាំ"
+            },
+            {
+              "en": "Stratum granulosum",
+              "fr": "Couche granuleuse",
+              "km": "ស្រទាប់ក្រានុឡូសាំ"
+            },
+            {
+              "en": "Stratum lucidum",
+              "fr": "Couche claire",
+              "km": "ស្រទាប់ថ្លា"
+            },
+            {
+              "en": "Stratum corneum",
+              "fr": "Couche cornée",
+              "km": "ស្រទាប់កូណេអាំ"
+            },
+            {
+              "en": "Desmosome",
+              "fr": "Desmosome",
+              "km": "ដេសម៉ូសូម"
+            },
+            {
+              "en": "Melanocyte",
+              "fr": "Mélanocyte",
+              "km": "មេឡាណូស៊ីត"
+            },
+            {
+              "en": "Epidermal dendritic cell",
+              "fr": "Cellule dendritique épidermique",
+              "km": "កោសិកាដេនឌ្រីទិចអេពីឌែម"
+            },
+            {
+              "en": "Merkel cell",
+              "fr": "Cellule de Merkel",
+              "km": "កោសិកាម៉ឺកែល"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which epidermal layer is found only in thick skin?",
+          "opts": [
+            "Stratum basale",
+            "Stratum spinosum",
+            "Stratum lucidum",
+            "Stratum granulosum"
+          ],
+          "c": 2,
+          "tip": "It occurs in hairless, extra-thick skin on the palms and soles."
+        },
+        {
+          "t": "mcq",
+          "q": "Which epidermal layer continually produces new epidermal cells?",
+          "opts": [
+            "Stratum corneum",
+            "Stratum basale",
+            "Stratum lucidum",
+            "Stratum granulosum"
+          ],
+          "c": 1,
+          "tip": "The basal layer contains dividing stem cells."
+        },
+        {
+          "t": "open",
+          "q": "List the five epidermal layers from deep to superficial.",
+          "a": "Stratum basale, stratum spinosum, stratum granulosum, stratum lucidum (in thick skin only), and stratum corneum.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Why is the epidermis avascular, and how are its cells nourished?",
+          "a": "The epidermis has no blood vessels. Its cells receive nutrients by diffusion from blood vessels in the underlying dermis.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l5",
+      "title": "The Dermis: Papillary and Reticular Layers",
+      "icon": "🕸️",
+      "sub": "pp. 142–144",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Composition and regions of the dermis",
+          "blocks": [
+            {
+              "h": "The dermis as a supportive layer"
+            },
+            {
+              "p": "The dermis is a strong, stretchy connective-tissue layer that binds the body together. It consists of two major regions: the superficial papillary layer and the deeper reticular layer."
+            },
+            {
+              "h": "Papillary layer"
+            },
+            {
+              "p": "The papillary layer is made of areolar connective tissue. Its upper surface has peglike projections called dermal papillae that indent the epidermis. Many papillae contain capillary loops that supply nutrients to the epidermis; others contain pain receptors (free nerve endings) and touch receptors."
+            },
+            {
+              "p": "On the palms and soles, papillae form definite patterns of ridges and whorls on the epidermal surface. These ridges increase friction and improve gripping. The patterns are genetically determined. Sweat pores on the ridges leave fingerprints when they touch a surface."
+            },
+            {
+              "h": "Reticular layer"
+            },
+            {
+              "p": "The reticular layer is the deeper region of the dermis. It is made of dense irregular connective tissue and contains blood vessels, sweat and oil glands, and deep-pressure receptors called lamellar corpuscles."
+            },
+            {
+              "h": "Sensory receptors and phagocytes"
+            },
+            {
+              "p": "Cutaneous receptors detect touch, pressure, temperature, and pain and send information to the central nervous system. Phagocytes in the dermis help prevent microbes that pass through the epidermis from penetrating deeper into the body."
+            },
+            {
+              "h": "Collagen and elastic fibers"
+            },
+            {
+              "p": "Collagen fibers give the dermis toughness and bind water, helping keep skin hydrated. Elastic fibers give young skin its elasticity. The chapter explains that collagen and elastic fibers decrease with age."
+            },
+            {
+              "h": "Dermal blood supply and temperature"
+            },
+            {
+              "p": "The dermis has an abundant blood supply. When body temperature is high, dermal capillaries fill with warm blood, making the skin red and warm and allowing heat to radiate from the surface. When heat must be conserved, blood bypasses dermal capillaries temporarily."
+            },
+            {
+              "h": "Homeostatic Imbalance 4.2: decubitus ulcers"
+            },
+            {
+              "p": "Restricted blood flow to the skin can cause cell death and, if prolonged, skin ulcers. Decubitus ulcers (bedsores) may develop in bedridden patients who are not turned regularly or who are repeatedly dragged across a bed. Pressure, especially over bony projections, restricts blood supply. Persistent pressure can lead to tissue breakdown and ulceration."
+            },
+            {
+              "cap": "Figure 4.5 contrasts the superficial papillary layer of areolar connective tissue with the deeper reticular layer of dense irregular fibrous connective tissue."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Papillary layer",
+              "fr": "Couche papillaire",
+              "km": "ស្រទាប់ប៉ាពីឡែរ"
+            },
+            {
+              "en": "Dermal papillae",
+              "fr": "Papilles dermiques",
+              "km": "ប៉ាពីឡេស្បែក"
+            },
+            {
+              "en": "Reticular layer",
+              "fr": "Couche réticulaire",
+              "km": "ស្រទាប់រ៉េទីគុឡែរ"
+            },
+            {
+              "en": "Areolar connective tissue",
+              "fr": "Tissu conjonctif aréolaire",
+              "km": "ជាលិកាភ្ជាប់អារីអូឡា"
+            },
+            {
+              "en": "Dense irregular connective tissue",
+              "fr": "Tissu conjonctif dense irrégulier",
+              "km": "ជាលិកាភ្ជាប់ក្រាស់មិនទៀងទាត់"
+            },
+            {
+              "en": "Lamellar corpuscle",
+              "fr": "Corpuscule lamellaire",
+              "km": "ក័រពុសគុលឡាមែលឡែរ"
+            },
+            {
+              "en": "Collagen fiber",
+              "fr": "Fibre de collagène",
+              "km": "សរសៃកូឡាជែន"
+            },
+            {
+              "en": "Elastic fiber",
+              "fr": "Fibre élastique",
+              "km": "សរសៃអេឡាស្ទិច"
+            },
+            {
+              "en": "Decubitus ulcer",
+              "fr": "Ulcère de décubitus",
+              "km": "ដំបៅសង្កត់"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which dermal layer contains dense irregular connective tissue?",
+          "opts": [
+            "Papillary layer",
+            "Reticular layer",
+            "Epidermis",
+            "Stratum corneum"
+          ],
+          "c": 1,
+          "tip": "The reticular layer is the deeper dermal region."
+        },
+        {
+          "t": "open",
+          "q": "How are fingerprints formed, and what is their function according to the chapter?",
+          "a": "Dermal papillae form genetically determined ridges and whorls on the palms and soles. These ridges increase friction and improve gripping; sweat pores leave identifying fingerprints on objects.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Explain how prolonged pressure can produce a decubitus ulcer.",
+          "a": "Pressure over the skin, especially over bony projections, restricts blood supply. If the restriction persists, cells die and the tissue can break down and ulcerate.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l6",
+      "title": "Skin Color and Pigments",
+      "icon": "🎨",
+      "sub": "pp. 144–145",
+      "steps": [
+        {
+          "t": "read",
+          "title": "The three pigments that determine skin color",
+          "blocks": [
+            {
+              "h": "Melanin"
+            },
+            {
+              "p": "Melanin is the major pigment produced by melanocytes. Its amount and type—yellow, reddish brown, or black—contribute to skin color. Sunlight stimulates melanocytes to produce more melanin, resulting in tanning."
+            },
+            {
+              "p": "Melanin accumulates in membrane-bound granules called melanosomes. These move along the melanocyte processes and are taken up by nearby keratinocytes. In keratinocytes, melanin forms a protective umbrella over the sun-exposed side of the nucleus, shielding DNA from UV radiation."
+            },
+            {
+              "h": "Carotene"
+            },
+            {
+              "p": "Carotene is an orange-yellow pigment found in the stratum corneum and subcutaneous tissue. The textbook notes that eating large amounts of carotene-rich foods can give the skin a yellow-orange cast."
+            },
+            {
+              "h": "Hemoglobin"
+            },
+            {
+              "p": "The amount of oxygen-rich hemoglobin in dermal blood vessels also affects skin color. In light-skinned people, the crimson color of oxygen-rich blood can show through the transparent cell layers and create a rosy appearance."
+            },
+            {
+              "h": "Homeostatic Imbalance 4.3: cyanosis"
+            },
+            {
+              "p": "When hemoglobin is poorly oxygenated, the blood and the skin of light-skinned people may appear blue; this is called cyanosis. The chapter associates cyanosis with heart failure and severe breathing disorders. In dark-skinned people, melanin may mask cyanosis in the skin, but it can be seen in mucous membranes and nail beds."
+            },
+            {
+              "h": "Other color changes described in the chapter"
+            },
+            {
+              "li": [
+                "Erythema: redness, which may occur with blushing, fever, hypertension, inflammation, or allergy.",
+                "Pallor: paleness or blanching, which may occur with emotional stress, anemia, low blood pressure, or impaired local blood flow.",
+                "Jaundice: a yellow cast associated in the text with excess bile pigments accumulating in the blood and tissues in liver disorders.",
+                "Bruises: black-and-blue marks caused by blood escaping from vessels and clotting in tissue spaces; the clotted masses are hematomas."
+              ]
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Melanin",
+              "fr": "Mélanine",
+              "km": "មេឡានីន"
+            },
+            {
+              "en": "Melanocyte",
+              "fr": "Mélanocyte",
+              "km": "មេឡាណូស៊ីត"
+            },
+            {
+              "en": "Melanosome",
+              "fr": "Mélanosome",
+              "km": "មេឡាណូសូម"
+            },
+            {
+              "en": "Carotene",
+              "fr": "Carotène",
+              "km": "ការ៉ូទីន"
+            },
+            {
+              "en": "Hemoglobin",
+              "fr": "Hémoglobine",
+              "km": "អេម៉ូក្លូប៊ីន"
+            },
+            {
+              "en": "Cyanosis",
+              "fr": "Cyanose",
+              "km": "ស៊ីយ៉ាណូស៊ីស"
+            },
+            {
+              "en": "Erythema",
+              "fr": "Érythème",
+              "km": "អេរីធីម៉ា"
+            },
+            {
+              "en": "Pallor",
+              "fr": "Pâleur",
+              "km": "ភាពស្លេក"
+            },
+            {
+              "en": "Jaundice",
+              "fr": "Jaunisse",
+              "km": "ជម្ងឺខាន់លឿង"
+            },
+            {
+              "en": "Hematoma",
+              "fr": "Hématome",
+              "km": "ហេម៉ាតូម៉ា"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which three pigments contribute to skin color?",
+          "opts": [
+            "Keratin, collagen, elastin",
+            "Melanin, carotene, hemoglobin",
+            "Bilirubin, keratin, melanin",
+            "Myoglobin, melanin, sebum"
+          ],
+          "c": 1,
+          "tip": "The chapter names melanin, carotene, and hemoglobin."
+        },
+        {
+          "t": "open",
+          "q": "Explain how melanin helps protect epidermal cells from ultraviolet radiation.",
+          "a": "Melanin is packaged in melanosomes, transferred to nearby keratinocytes, and forms a pigment umbrella over the sun-exposed side of their nuclei, shielding DNA from UV damage.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "What is cyanosis, and where may it be observed in people with dark skin?",
+          "a": "Cyanosis is a blue appearance associated with poorly oxygenated hemoglobin. In dark-skinned people, melanin can mask it in the skin, but it may be visible in mucous membranes and nail beds.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l7",
+      "title": "Cutaneous Glands: Sebaceous, Eccrine and Apocrine",
+      "icon": "💧",
+      "sub": "pp. 145–146",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Skin appendages and cutaneous glands",
+          "blocks": [
+            {
+              "h": "Skin appendages"
+            },
+            {
+              "p": "Skin appendages include cutaneous glands, hair and hair follicles, and nails. They arise from the epidermis and contribute to body homeostasis. Cutaneous glands are exocrine glands; they release their secretions to the skin surface through ducts. They develop from cells of the stratum basale and lie mainly in the dermis."
+            },
+            {
+              "h": "Sebaceous (oil) glands"
+            },
+            {
+              "p": "Sebaceous glands occur over most of the skin but are absent from the palms and soles. Their ducts usually empty into hair follicles, although some open directly onto the skin surface."
+            },
+            {
+              "p": "Sebaceous glands produce sebum, a mixture of oily substances and fragmented cells. Sebum lubricates the skin, keeps it soft and moist, prevents hair from becoming brittle, and contains chemicals that kill bacteria."
+            },
+            {
+              "p": "Androgens activate sebaceous glands. During adolescence, when androgen production increases in both sexes, the skin tends to become oilier."
+            },
+            {
+              "h": "Homeostatic Imbalance 4.4: acne and seborrhea"
+            },
+            {
+              "p": "When sebaceous ducts are blocked by sebum, acne may develop. If the accumulated material oxidizes and dries, it darkens to form a blackhead; if it does not dry or darken, a whitehead forms. Acne can range from mild to severe and may cause permanent scarring."
+            },
+            {
+              "p": "Seborrhea, called cradle cap in infants, results from overactivity of sebaceous glands. The chapter describes pink, raised scalp lesions that gradually form yellow-to-brown crusts and oily scales. Careful washing to remove excess oil often helps in newborns."
+            },
+            {
+              "h": "Sweat (sudoriferous) glands"
+            },
+            {
+              "p": "Sweat glands are widely distributed; the chapter reports more than 2.5 million per person. There are two types: eccrine and apocrine."
+            },
+            {
+              "h": "Eccrine glands"
+            },
+            {
+              "p": "Eccrine glands are the more numerous type and are found throughout the body. They produce a clear secretion consisting mainly of water, with sodium chloride, vitamin C, traces of ammonia, urea, uric acid, and lactic acid. Sweat is acidic (pH 4–6), which inhibits the growth of some bacteria on the skin."
+            },
+            {
+              "p": "Eccrine sweat travels through a duct that opens at the surface as a funnel-shaped sweat pore. These glands are supplied by nerve endings and secrete when external or body temperature is too high. Evaporation of sweat removes heat from the body."
+            },
+            {
+              "h": "Apocrine glands"
+            },
+            {
+              "p": "Apocrine glands are concentrated mainly in the axillary and genital regions. They are usually larger than eccrine glands, and their ducts empty into hair follicles. Their secretion contains fatty acids and proteins as well as the substances in eccrine sweat; it may look milky or yellowish."
+            },
+            {
+              "p": "Apocrine secretion is initially odorless. Bacteria on the skin use its proteins and fats, and this can produce a musky or unpleasant odor. Apocrine glands begin functioning at puberty under androgen influence. They play only a minimal role in thermoregulation and are activated by nerve fibers during pain, stress, and sexual arousal."
+            },
+            {
+              "cap": "Figure 4.6 illustrates sebaceous and eccrine glands. The figure does not represent apocrine glands."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Cutaneous gland",
+              "fr": "Glande cutanée",
+              "km": "ក្រពេញស្បែក"
+            },
+            {
+              "en": "Exocrine gland",
+              "fr": "Glande exocrine",
+              "km": "ក្រពេញបញ្ចេញក្រៅ"
+            },
+            {
+              "en": "Sebaceous gland",
+              "fr": "Glande sébacée",
+              "km": "ក្រពេញសេបាស្យូស"
+            },
+            {
+              "en": "Sebum",
+              "fr": "Sébum",
+              "km": "សេប៊ុម"
+            },
+            {
+              "en": "Androgen",
+              "fr": "Androgène",
+              "km": "អង់ដ្រូសែន"
+            },
+            {
+              "en": "Sweat / perspiration",
+              "fr": "Sueur / transpiration",
+              "km": "ញើស"
+            },
+            {
+              "en": "Sudoriferous gland",
+              "fr": "Glande sudoripare",
+              "km": "ក្រពេញញើស"
+            },
+            {
+              "en": "Eccrine gland",
+              "fr": "Glande eccrine",
+              "km": "ក្រពេញអេគ្រីន"
+            },
+            {
+              "en": "Apocrine gland",
+              "fr": "Glande apocrine",
+              "km": "ក្រពេញអាប៉ូគ្រីន"
+            },
+            {
+              "en": "Sweat pore",
+              "fr": "Pore sudoripare",
+              "km": "រន្ធញើស"
+            },
+            {
+              "en": "Acne",
+              "fr": "Acné",
+              "km": "មុន"
+            },
+            {
+              "en": "Blackhead",
+              "fr": "Comédon ouvert",
+              "km": "មុនក្បាលខ្មៅ"
+            },
+            {
+              "en": "Whitehead",
+              "fr": "Comédon fermé",
+              "km": "មុនក្បាលស"
+            },
+            {
+              "en": "Seborrhea",
+              "fr": "Séborrhée",
+              "km": "សេបូរ៉េ"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which gland produces sebum?",
+          "opts": [
+            "Eccrine sweat gland",
+            "Apocrine gland",
+            "Sebaceous gland",
+            "Synovial membrane"
+          ],
+          "c": 2,
+          "tip": "Sebum is the oily secretion of sebaceous glands."
+        },
+        {
+          "t": "mcq",
+          "q": "Which sweat gland is most important for heat loss by evaporation?",
+          "opts": [
+            "Apocrine",
+            "Eccrine",
+            "Sebaceous",
+            "Mammary"
+          ],
+          "c": 1,
+          "tip": "Eccrine glands are widely distributed and produce sweat for thermoregulation."
+        },
+        {
+          "t": "open",
+          "q": "Compare eccrine and apocrine sweat glands.",
+          "a": "Eccrine glands are more numerous, distributed over the body, and produce watery, acidic sweat that evaporates to remove heat. Apocrine glands are concentrated mainly in axillary and genital regions, empty into hair follicles, and produce a thicker secretion containing fatty acids and proteins; bacterial action can make it odorous.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l8",
+      "title": "Hair and Hair Follicles",
+      "icon": "🪮",
+      "sub": "pp. 146–148",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Functions and distribution of hair",
+          "blocks": [
+            {
+              "h": "Distribution"
+            },
+            {
+              "p": "Hair follicles produce millions of hairs over most of the body surface. Hair is absent from the palms, soles, nipples, and lips. Humans are born with the number of hair follicles they will have throughout life, and hair is among the fastest-growing tissues in the body."
+            },
+            {
+              "h": "Functions of hair"
+            },
+            {
+              "li": [
+                "Hair provides some protection: scalp hair guards the head against bumps, eyelashes shield the eyes, and nose hairs help keep foreign particles out of the respiratory tract.",
+                "Hormones contribute to the development of hairy regions, including the scalp and, in adults, the pubic and axillary areas.",
+                "Hair also has a role in body image. The chapter notes that its insulating usefulness is now less important because people have other ways to keep warm."
+              ]
+            },
+            {
+              "h": "Hair root and shaft"
+            },
+            {
+              "p": "A hair is a flexible epithelial structure. The portion enclosed in the follicle is the root; the portion projecting above the skin is the shaft. Hair forms by division of epithelial cells in the matrix, or growth zone, of the hair bulb. As cells move away from the growing region, they become keratinized and die; most of the hair shaft is dead material made largely of protein."
+            },
+            {
+              "h": "Three layers of a hair"
+            },
+            {
+              "li": [
+                "Medulla: central core containing large cells and air spaces.",
+                "Cortex: bulky middle layer made of several layers of flattened cells.",
+                "Cuticle: outermost single layer of overlapping cells. It is the most heavily keratinized region, provides strength, and keeps inner layers compact."
+              ]
+            },
+            {
+              "p": "Abrasion can wear away the cuticle near the hair tip, allowing inner keratin fibrils to frizz outward; this is called split ends. Melanocytes in the hair bulb produce hair pigment. Different amounts and types of melanin contribute to hair colors."
+            },
+            {
+              "h": "Hair shape"
+            },
+            {
+              "p": "The shape of the hair shaft is related to hair form: an oval shaft is associated with smooth, silky, wavy hair; a flat, ribbonlike shaft with curly or kinky hair; and a round shaft with straight, often coarse hair."
+            },
+            {
+              "h": "Hair follicle"
+            },
+            {
+              "p": "The hair follicle is a compound structure. Its inner epithelial root sheath forms the hair, while its outer fibrous sheath is dermal connective tissue. This connective tissue supplies blood vessels to the epithelial portion and reinforces the follicle. The hair papilla contains blood vessels that supply the matrix in the hair bulb."
+            },
+            {
+              "h": "Arrector pili"
+            },
+            {
+              "p": "Small bands of smooth muscle called arrector pili connect each follicle to dermal tissue. When they contract, such as when a person is cold or frightened, the hair is pulled upright and the skin dimples, producing goose bumps."
+            },
+            {
+              "cap": "Figure 4.7 labels the hair shaft, root, follicle, bulb, medulla, cortex, cuticle, matrix, melanocyte, hair papilla, fibrous sheath, epithelial root sheath, and arrector pili muscle."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Hair shaft",
+              "fr": "Tige du poil",
+              "km": "ដងសក់"
+            },
+            {
+              "en": "Hair root",
+              "fr": "Racine du poil",
+              "km": "ឫសសក់"
+            },
+            {
+              "en": "Hair follicle",
+              "fr": "Follicule pileux",
+              "km": "រន្ធ/ថង់ឫសសក់"
+            },
+            {
+              "en": "Hair bulb",
+              "fr": "Bulbe pileux",
+              "km": "ប៉ូលសក់"
+            },
+            {
+              "en": "Hair matrix",
+              "fr": "Matrice du poil",
+              "km": "ម៉ាទ្រីសសក់"
+            },
+            {
+              "en": "Hair papilla",
+              "fr": "Papille du poil",
+              "km": "ប៉ាពីឡាសក់"
+            },
+            {
+              "en": "Medulla",
+              "fr": "Moelle",
+              "km": "ស្នូលកណ្ដាលសក់"
+            },
+            {
+              "en": "Cortex",
+              "fr": "Cortex",
+              "km": "ស្រទាប់ក័រតិចសក់"
+            },
+            {
+              "en": "Cuticle",
+              "fr": "Cuticule",
+              "km": "ស្រទាប់គុយទីគុលសក់"
+            },
+            {
+              "en": "Arrector pili",
+              "fr": "Muscle arrecteur du poil",
+              "km": "សាច់ដុំលើករោម"
+            },
+            {
+              "en": "Split ends",
+              "fr": "Pointes fourchues",
+              "km": "ចុងសក់បែក"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Where does hair growth occur?",
+          "opts": [
+            "In the nail matrix",
+            "In the hair matrix of the bulb",
+            "In the stratum corneum",
+            "In the sebaceous duct"
+          ],
+          "c": 1,
+          "tip": "The hair matrix is the growth zone in the hair bulb."
+        },
+        {
+          "t": "open",
+          "q": "Describe the structure of a hair from the center outward.",
+          "a": "The medulla is the central core, the cortex surrounds it, and the cuticle forms the outermost layer of overlapping, heavily keratinized cells.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "What causes goose bumps?",
+          "a": "Contraction of the arrector pili smooth muscles pulls the hairs upright and dimples the skin surface.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l9",
+      "title": "Nails",
+      "icon": "💅",
+      "sub": "p. 148–149",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Structure and growth of nails",
+          "blocks": [
+            {
+              "h": "Nails as epidermal derivatives"
+            },
+            {
+              "p": "A nail is a scalelike modification of the epidermis, corresponding to the hoof or claw of other animals. Each nail has a free edge, a visible body, and a root embedded in the skin."
+            },
+            {
+              "h": "Nail folds and cuticle"
+            },
+            {
+              "p": "Skin folds overlap the borders of the nail and are called nail folds. The edge of the thick proximal nail fold is commonly called the cuticle."
+            },
+            {
+              "h": "Nail bed and matrix"
+            },
+            {
+              "p": "The stratum basale extends beneath the nail to form the nail bed. The thickened proximal part of the nail bed is the nail matrix, which produces the cells responsible for nail growth. These cells become heavily keratinized and die, so nails, like hair, consist mostly of nonliving material."
+            },
+            {
+              "h": "Nail color and lunule"
+            },
+            {
+              "p": "Nails are transparent and nearly colorless, but they appear pink because of the rich blood supply in the underlying dermis. The white crescent over the thickened nail matrix is the lunule. When blood oxygen is low, the nail beds may take on a cyanotic blue cast."
+            },
+            {
+              "cap": "Figure 4.8 labels the lunule, lateral and proximal nail folds, free edge, body, cuticle, root, nail matrix, nail bed, and bone of the fingertip."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Nail",
+              "fr": "Ongle",
+              "km": "ក្រចក"
+            },
+            {
+              "en": "Free edge",
+              "fr": "Bord libre",
+              "km": "គែមសេរី"
+            },
+            {
+              "en": "Nail body",
+              "fr": "Corps de l’ongle",
+              "km": "តួក្រចក"
+            },
+            {
+              "en": "Nail root",
+              "fr": "Racine de l’ongle",
+              "km": "ឫសក្រចក"
+            },
+            {
+              "en": "Nail fold",
+              "fr": "Repli unguéal",
+              "km": "ផ្នត់ក្រចក"
+            },
+            {
+              "en": "Cuticle",
+              "fr": "Cuticule",
+              "km": "ស្បែកជុំវិញគល់ក្រចក"
+            },
+            {
+              "en": "Nail bed",
+              "fr": "Lit de l’ongle",
+              "km": "បាតក្រចក"
+            },
+            {
+              "en": "Nail matrix",
+              "fr": "Matrice unguéale",
+              "km": "ម៉ាទ្រីសក្រចក"
+            },
+            {
+              "en": "Lunule",
+              "fr": "Lunule",
+              "km": "អឌ្ឍចន្ទពណ៌សនៅក្រចក"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which structure is responsible for nail growth?",
+          "opts": [
+            "Nail fold",
+            "Nail matrix",
+            "Lunule",
+            "Free edge"
+          ],
+          "c": 1,
+          "tip": "The proximal nail matrix produces new nail cells."
+        },
+        {
+          "t": "open",
+          "q": "Why do nails appear pink even though they are nearly colorless?",
+          "a": "They are transparent and nearly colorless, so the rich blood supply in the underlying dermis shows through.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l10",
+      "title": "Homeostatic Imbalances of Skin: Infections and Allergies",
+      "icon": "🦠",
+      "sub": "pp. 149–150",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Common skin disorders",
+          "blocks": [
+            {
+              "h": "Overview"
+            },
+            {
+              "p": "The skin may show signs of loss of homeostasis in the body. The chapter notes that many skin disorders are infections caused by bacteria, viruses, or fungi, or allergic responses involving the immune system. Burns and skin cancers are less common but more damaging."
+            },
+            {
+              "h": "Athlete’s foot"
+            },
+            {
+              "p": "Athlete’s foot is an itchy, red, peeling condition between the toes caused by infection with the fungus Tinea pedis."
+            },
+            {
+              "h": "Boils and carbuncles"
+            },
+            {
+              "p": "Boils, also called furuncles, result from inflammation of hair follicles and surrounding tissues. Carbuncles are clusters of boils and are often caused by Staphylococcus aureus."
+            },
+            {
+              "h": "Cold sores (fever blisters)"
+            },
+            {
+              "p": "Cold sores are small, fluid-filled blisters caused by human herpesvirus 1. The virus remains dormant in a cutaneous nerve and may become active after emotional upset, fever, or UV radiation. Cold sores commonly occur around the lips and in the oral mucosa of the mouth and nose."
+            },
+            {
+              "h": "Contact dermatitis"
+            },
+            {
+              "p": "Contact dermatitis causes itching, redness, and swelling that may progress to blistering. It results when chemicals, such as those in poison ivy, provoke allergic responses in sensitive individuals."
+            },
+            {
+              "h": "Impetigo"
+            },
+            {
+              "p": "Impetigo produces pink, fluid-filled, raised lesions, commonly around the mouth and nose. They develop a yellow crust and eventually rupture. The chapter identifies contagious staphylococcus or streptococcus infections as the cause and notes that it is common in elementary school-aged children."
+            },
+            {
+              "h": "Psoriasis"
+            },
+            {
+              "p": "Psoriasis is a chronic condition with reddened epidermal lesions covered by dry, silvery scales. Lesions may itch, burn, crack, and sometimes bleed. The textbook describes it as believed to be an autoimmune disorder in which the immune system attacks the person's own tissues, leading to rapid overproduction of skin cells. Attacks may be triggered by trauma, infection, hormonal changes, or stress."
+            },
+            {
+              "cap": "Figure 4.9 shows examples of cold sores, impetigo, and psoriasis."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Athlete’s foot / Tinea pedis",
+              "fr": "Pied d’athlète / Tinea pedis",
+              "km": "ជំងឺផ្សិតចន្លោះម្រាមជើង"
+            },
+            {
+              "en": "Furuncle / boil",
+              "fr": "Furoncle",
+              "km": "ដំបៅពុះ"
+            },
+            {
+              "en": "Carbuncle",
+              "fr": "Anthrax cutané / carbuncle",
+              "km": "ដំបៅពុះជាក្រុម"
+            },
+            {
+              "en": "Cold sore",
+              "fr": "Herpès labial",
+              "km": "ពងបែកជុំវិញបបូរមាត់"
+            },
+            {
+              "en": "Human herpesvirus 1",
+              "fr": "Herpèsvirus humain 1",
+              "km": "វីរុសហឺពេសមនុស្សប្រភេទទី១"
+            },
+            {
+              "en": "Contact dermatitis",
+              "fr": "Dermatite de contact",
+              "km": "រលាកស្បែកដោយប៉ះពាល់"
+            },
+            {
+              "en": "Impetigo",
+              "fr": "Impétigo",
+              "km": "អ៊ីមផេទីហ្គោ"
+            },
+            {
+              "en": "Psoriasis",
+              "fr": "Psoriasis",
+              "km": "ជំងឺស្បែកសូរៀស៊ីស"
+            },
+            {
+              "en": "Autoimmune disorder",
+              "fr": "Maladie auto-immune",
+              "km": "ជំងឺអូតូអ៊ីម្យូន"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Athlete’s foot is caused by which type of pathogen?",
+          "opts": [
+            "Virus",
+            "Fungus",
+            "Bacterium",
+            "Protozoan"
+          ],
+          "c": 1,
+          "tip": "The textbook names the fungus Tinea pedis."
+        },
+        {
+          "t": "mcq",
+          "q": "Which disorder is described as a chronic condition with reddened lesions and dry, silvery scales?",
+          "opts": [
+            "Impetigo",
+            "Contact dermatitis",
+            "Psoriasis",
+            "Cold sores"
+          ],
+          "c": 2,
+          "tip": "The chapter describes psoriasis as a chronic, likely autoimmune condition."
+        },
+        {
+          "t": "open",
+          "q": "How do cold sores become active after remaining dormant?",
+          "a": "Human herpesvirus 1 remains dormant in a cutaneous nerve. The chapter identifies emotional upset, fever, and UV radiation as possible activating factors.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Differentiate impetigo from contact dermatitis using the chapter descriptions.",
+          "a": "Impetigo is a contagious bacterial infection that produces raised fluid-filled lesions and yellow crusts. Contact dermatitis is an allergic response to chemicals and causes itching, redness, swelling, and sometimes blistering.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l11",
+      "title": "Burns: Depth, Extent and Major Risks",
+      "icon": "🔥",
+      "sub": "pp. 150–152",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Burn injury and its consequences",
+          "blocks": [
+            {
+              "h": "Definition and causes"
+            },
+            {
+              "p": "A burn is tissue damage and cell death caused by intense heat, electricity, ultraviolet radiation, or certain chemicals. These agents denature proteins and cause cell death in affected tissues."
+            },
+            {
+              "h": "First major danger: fluid loss"
+            },
+            {
+              "p": "When the skin barrier is destroyed, fluids containing proteins and electrolytes seep from the burned surface. Dehydration and electrolyte imbalance may follow and can lead to kidney shutdown and circulatory shock. The chapter emphasizes immediate replacement of lost fluids."
+            },
+            {
+              "h": "Estimating extent: the rule of nines"
+            },
+            {
+              "p": "The rule of nines estimates the percentage of total body surface area burned. The body is divided into 11 areas, each representing 9 percent, plus the perineum, which represents 1 percent. The estimate helps assess the amount of fluid lost."
+            },
+            {
+              "h": "Second major danger: infection"
+            },
+            {
+              "p": "After the initial period, infection becomes the major threat and is described as the leading cause of death in burn victims. Burned skin is sterile for about 24 hours; after that, pathogens can invade the destroyed skin and multiply in dead tissue. The immune system becomes depressed within one to two days after severe burn injury."
+            },
+            {
+              "h": "First-degree (superficial) burns"
+            },
+            {
+              "p": "Only the superficial epidermis is damaged. The area becomes red and swollen. These burns are usually not serious and generally heal in two to three days; sunburn without blistering is an example."
+            },
+            {
+              "h": "Second-degree (superficial partial-thickness) burns"
+            },
+            {
+              "p": "The epidermis and superficial part of the dermis are injured. The skin is red, painful, and blistered. Because some epithelial cells remain, regeneration can occur; permanent scars ordinarily do not result if infection is prevented."
+            },
+            {
+              "h": "Third-degree (full-thickness) burns"
+            },
+            {
+              "p": "The epidermis and dermis are destroyed, and the injury often extends into subcutaneous tissue. The area may appear blanched (gray-white) or blackened. Nerve endings are destroyed, so the area may not be painful. Regeneration is not possible in the affected region, and skin grafting is required."
+            },
+            {
+              "h": "Fourth-degree burns"
+            },
+            {
+              "p": "These are full-thickness burns that extend into deeper tissues such as bone, muscle, or tendons. They appear dry and leathery and require surgery and grafting; severe cases may require amputation."
+            },
+            {
+              "h": "When burns are critical"
+            },
+            {
+              "li": [
+                "More than 30 percent of the body has second-degree burns.",
+                "More than 10 percent of the body has third- or fourth-degree burns.",
+                "Third- or fourth-degree burns affect the face, hands, feet, or genitals.",
+                "The airway is affected.",
+                "Circumferential burns occur around the body or a limb."
+              ]
+            },
+            {
+              "p": "Facial burns are particularly dangerous because swelling in the respiratory passageways can cause suffocation. Scar tissue after joint injuries may severely limit mobility. Circumferential burns can restrict movement and may interfere with normal breathing, depending on their location."
+            },
+            {
+              "cap": "Figure 4.10 illustrates the rule of nines and examples of burns of increasing depth."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Burn",
+              "fr": "Brûlure",
+              "km": "រលាកដោយកម្ដៅ/សារធាតុ"
+            },
+            {
+              "en": "Rule of nines",
+              "fr": "Règle des neuf",
+              "km": "ច្បាប់ប្រាំបួន"
+            },
+            {
+              "en": "First-degree burn",
+              "fr": "Brûlure du premier degré",
+              "km": "រលាកកម្រិតទី១"
+            },
+            {
+              "en": "Second-degree burn",
+              "fr": "Brûlure du deuxième degré",
+              "km": "រលាកកម្រិតទី២"
+            },
+            {
+              "en": "Third-degree burn",
+              "fr": "Brûlure du troisième degré",
+              "km": "រលាកកម្រិតទី៣"
+            },
+            {
+              "en": "Fourth-degree burn",
+              "fr": "Brûlure du quatrième degré",
+              "km": "រលាកកម្រិតទី៤"
+            },
+            {
+              "en": "Electrolyte imbalance",
+              "fr": "Déséquilibre électrolytique",
+              "km": "អតុល្យភាពអេឡិចត្រូលីត"
+            },
+            {
+              "en": "Circulatory shock",
+              "fr": "Choc circulatoire",
+              "km": "ស្ហុកប្រព័ន្ធឈាមរត់"
+            },
+            {
+              "en": "Skin graft",
+              "fr": "Greffe cutanée",
+              "km": "ការផ្សាំស្បែក"
+            },
+            {
+              "en": "Perineum",
+              "fr": "Périnée",
+              "km": "តំបន់ចន្លោះប្រដាប់បន្តពូជ និងរន្ធគូថ"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which two major life-threatening problems follow severe destruction of the skin?",
+          "opts": [
+            "Hair loss and acne",
+            "Fluid loss and infection",
+            "Jaundice and cyanosis",
+            "Dryness and itching"
+          ],
+          "c": 1,
+          "tip": "The chapter emphasizes fluid loss first and infection as a later major threat."
+        },
+        {
+          "t": "mcq",
+          "q": "Which burn destroys both epidermis and dermis and may extend into subcutaneous tissue?",
+          "opts": [
+            "First-degree",
+            "Second-degree",
+            "Third-degree",
+            "None of these"
+          ],
+          "c": 2,
+          "tip": "Third-degree burns are full-thickness burns."
+        },
+        {
+          "t": "open",
+          "q": "Compare the four burn degrees by tissue depth and appearance described in the textbook.",
+          "a": "First-degree: superficial epidermis, red and swollen. Second-degree: epidermis plus superficial dermis, red, painful, and blistered. Third-degree: epidermis and dermis destroyed, often extending into subcutaneous tissue; may be blanched or blackened and may not be painful. Fourth-degree: full-thickness injury extending into deeper tissues such as bone, muscle, or tendons.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "What is the rule of nines used for?",
+          "a": "It estimates the percentage of total body surface area burned. The body is divided into 11 areas of 9 percent each, plus the perineum at 1 percent.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l12",
+      "title": "Skin Cancer",
+      "icon": "🔬",
+      "sub": "pp. 152–153",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Skin neoplasms and UV exposure",
+          "blocks": [
+            {
+              "h": "Benign and malignant neoplasms"
+            },
+            {
+              "p": "A neoplasm is a tumor. Most skin neoplasms are benign and do not metastasize. Malignant neoplasms are cancerous and tend to invade other body areas. The chapter gives warts caused by human papillomaviruses as an example of a benign skin neoplasm."
+            },
+            {
+              "h": "Major risk factor"
+            },
+            {
+              "p": "Skin cancer is described as the most common type of cancer in humans. The most important risk factor identified in the chapter is overexposure to ultraviolet radiation from sunlight and tanning beds. Frequent skin irritation from infections, chemicals, or physical trauma is also described as a possible predisposing factor."
+            },
+            {
+              "h": "Basal cell carcinoma"
+            },
+            {
+              "p": "Basal cell carcinoma arises from cells of the stratum basale. It is the least malignant and most common skin cancer. Lesions often occur on sun-exposed areas of the face and may appear as shiny, dome-shaped nodules that develop a central ulcer with a pearly, beaded edge. It grows relatively slowly, and metastasis seldom occurs before the lesion is noticed."
+            },
+            {
+              "h": "Squamous cell carcinoma"
+            },
+            {
+              "p": "Squamous cell carcinoma arises from cells of the stratum spinosum. Lesions may appear as scaly, reddened papules that gradually form shallow ulcers with firm, raised borders. It commonly occurs on the scalp, ears, backs of the hands, and lower lip, but may occur elsewhere. It grows rapidly and may metastasize to adjacent lymph nodes if not removed."
+            },
+            {
+              "h": "Malignant melanoma"
+            },
+            {
+              "p": "Malignant melanoma is a cancer of melanocytes. It may begin wherever pigment is present; some cases develop from pigmented moles. The chapter describes it as a spreading brown-to-black patch that can metastasize rapidly to surrounding lymph and blood vessels. It is less common than the other two types but often deadly."
+            },
+            {
+              "h": "ABCDE rule for melanoma recognition"
+            },
+            {
+              "li": [
+                "A — Asymmetry: the two sides of a pigmented spot or mole do not match.",
+                "B — Border irregularity: the borders are not smooth and may have indentations.",
+                "C — Color: the spot contains different colors, such as black, brown, tan, and sometimes blue or red.",
+                "D — Diameter: the chapter identifies a lesion larger than 6 mm as a warning sign.",
+                "E — Evolution: one or more of the other characteristics is changing."
+              ]
+            },
+            {
+              "h": "Treatment described in the chapter"
+            },
+            {
+              "p": "The chapter describes surgical removal as treatment for basal cell and squamous cell carcinomas, with early removal improving the chance of cure. For malignant melanoma, it describes wide surgical excision with immunotherapy; large lesions may also require radiation or chemotherapy after surgery."
+            },
+            {
+              "cap": "Figure 4.11 presents photographs of basal cell carcinoma, squamous cell carcinoma, and malignant melanoma."
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Neoplasm",
+              "fr": "Néoplasme",
+              "km": "ដុំសាច់"
+            },
+            {
+              "en": "Benign",
+              "fr": "Bénin",
+              "km": "ស្លូត"
+            },
+            {
+              "en": "Malignant",
+              "fr": "Malin",
+              "km": "សាហាវ"
+            },
+            {
+              "en": "Metastasis",
+              "fr": "Métastase",
+              "km": "ការរាលដាលមហារីក"
+            },
+            {
+              "en": "Basal cell carcinoma",
+              "fr": "Carcinome basocellulaire",
+              "km": "មហារីកកោសិកាបាសាល"
+            },
+            {
+              "en": "Squamous cell carcinoma",
+              "fr": "Carcinome épidermoïde",
+              "km": "មហារីកកោសិកាស្ក្វាម៉ូស"
+            },
+            {
+              "en": "Malignant melanoma",
+              "fr": "Mélanome malin",
+              "km": "មេឡាណូម៉ាសាហាវ"
+            },
+            {
+              "en": "Asymmetry",
+              "fr": "Asymétrie",
+              "km": "ភាពមិនស៊ីមេទ្រី"
+            },
+            {
+              "en": "Border irregularity",
+              "fr": "Irrégularité des bords",
+              "km": "គែមមិនទៀងទាត់"
+            },
+            {
+              "en": "Evolution",
+              "fr": "Évolution",
+              "km": "ការប្រែប្រួលតាមពេល"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "Which skin cancer arises from cells of the stratum basale?",
+          "opts": [
+            "Squamous cell carcinoma",
+            "Basal cell carcinoma",
+            "Malignant melanoma",
+            "None of these"
+          ],
+          "c": 1,
+          "tip": "The name identifies the epidermal layer from which it arises."
+        },
+        {
+          "t": "mcq",
+          "q": "Which skin cancer is a cancer of melanocytes?",
+          "opts": [
+            "Basal cell carcinoma",
+            "Squamous cell carcinoma",
+            "Malignant melanoma",
+            "Benign wart"
+          ],
+          "c": 2,
+          "tip": "Melanocytes produce melanin; malignant melanoma arises from these cells."
+        },
+        {
+          "t": "open",
+          "q": "State the ABCDE features used in the textbook to recognize possible melanoma.",
+          "a": "A: asymmetry; B: irregular border; C: different colors; D: diameter larger than 6 mm; E: evolution or change in one or more features.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Compare the three common skin cancers by cell of origin and behavior.",
+          "a": "Basal cell carcinoma arises from stratum basale cells, is the most common and least malignant, and grows relatively slowly. Squamous cell carcinoma arises from stratum spinosum cells, grows rapidly, and may spread to nearby lymph nodes. Malignant melanoma arises from melanocytes and can spread rapidly through lymph and blood vessels.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l13",
+      "title": "Developmental Aspects and Aging of Skin and Hair",
+      "icon": "👶",
+      "sub": "pp. 153–156",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Fetal, newborn and adolescent skin",
+          "blocks": [
+            {
+              "h": "Lanugo"
+            },
+            {
+              "p": "During the fifth and sixth months of development, a fetus is covered with fine, downy hair called lanugo. It is usually shed by the time the infant is born."
+            },
+            {
+              "h": "Vernix caseosa"
+            },
+            {
+              "p": "At birth, the skin is covered with an oily, white, cheesy-looking coating called vernix caseosa. It is produced by sebaceous glands and protects the baby's skin while the fetus is in the fluid-filled sac."
+            },
+            {
+              "h": "Newborn skin and milia"
+            },
+            {
+              "p": "Newborn skin is very thin, so blood vessels can be seen through it. Small accumulations in sebaceous glands may appear as white spots called milia on the nose and forehead. The chapter states that these normally disappear by the third week after birth. As the baby grows, the skin thickens and more subcutaneous fat is deposited."
+            },
+            {
+              "h": "Adolescence and early adulthood"
+            },
+            {
+              "p": "During adolescence, sebaceous glands become active, making skin and hair oilier; acne may appear. The chapter notes that acne usually subsides in early adulthood and that skin reaches its optimal appearance in the twenties and thirties."
+            }
+          ]
+        },
+        {
+          "t": "read",
+          "title": "Aging skin and hair",
+          "blocks": [
+            {
+              "h": "Changes in aging skin"
+            },
+            {
+              "li": [
+                "Subcutaneous tissue decreases, contributing to cold sensitivity.",
+                "Oil production decreases, so the skin becomes drier and may become itchy.",
+                "The skin becomes thinner and more susceptible to bruising and injury.",
+                "Elasticity decreases; together with loss of subcutaneous fat, this contributes to sagging and bags under the eyes."
+              ]
+            },
+            {
+              "h": "Factors that speed skin aging"
+            },
+            {
+              "p": "The chapter identifies smoking and sunlight as factors that speed the loss of skin elasticity. It recommends avoiding smoking, shielding skin from the sun, and avoiding tanning beds. Good nutrition, plenty of fluids, and cleanliness are described as ways to help delay the process."
+            },
+            {
+              "h": "Hair changes with age"
+            },
+            {
+              "p": "Hair loses luster with age. The chapter reports that by age 50 the number of hair follicles has dropped by about one-third and continues to decline, contributing to thinning and some degree of baldness (alopecia). In male pattern baldness, follicles in affected areas produce tiny, colorless vellus hairs rather than the former terminal hairs."
+            },
+            {
+              "h": "Graying"
+            },
+            {
+              "p": "Graying is usually genetically controlled. When the relevant gene takes effect, less melanin—or no melanin—is deposited in the hair, producing gray-to-white hair."
+            },
+            {
+              "h": "Homeostatic Imbalance 4.5: premature graying and hair loss"
+            },
+            {
+              "p": "The chapter lists anxiety, protein-deficient diets, certain chemotherapy chemicals, radiation, excessive vitamin A, and some fungal diseases such as ringworm as factors that can cause graying or hair loss. When the cause is not genetic, hair loss is usually not permanent."
+            }
+          ]
+        },
+        {
+          "t": "read",
+          "title": "A Closer Look: A Wrinkle Out of Time",
+          "blocks": [
+            {
+              "h": "Collagen, elastin and wrinkles"
+            },
+            {
+              "p": "The chapter explains that collagen supports skin and helps keep it hydrated. Smoking increases production of an enzyme that destroys collagen. Excessive unprotected exposure to sunlight or tanning beds damages elastic fibers, causing them to clump and contributing to leathery skin."
+            },
+            {
+              "h": "Botulinum toxin type A (Botox) in the feature box"
+            },
+            {
+              "p": "The textbook feature describes Botox Cosmetic as a purified neurotoxin used in very small doses. It blocks acetylcholine release by nerve cells, temporarily inhibiting muscle contraction and smoothing lines caused by repeated facial expressions. The feature also notes possible risks, including drooping eyelid muscles, temporary muscle weakness, and spread to nearby tissues."
+            }
+          ]
+        },
+        {
+          "t": "read",
+          "title": "Focus on Careers: Medical Transcriptionist",
+          "blocks": [
+            {
+              "h": "Role of a medical transcriptionist"
+            },
+            {
+              "p": "The textbook describes a medical transcriptionist as a medical-language specialist who interprets and transcribes notes dictated by physicians and other health professionals. These reports cover patient assessment, diagnosis, treatment, and outcome and become part of the patient's confidential medical record."
+            },
+            {
+              "h": "Knowledge and skills"
+            },
+            {
+              "p": "The career feature emphasizes strong English grammar, spelling, and punctuation, together with knowledge of anatomy, physiology, medical terminology, and disease processes. Understanding medical language helps the transcriptionist interpret dictated material accurately."
+            },
+            {
+              "h": "Work settings and responsibility"
+            },
+            {
+              "p": "The feature lists hospitals, clinics, doctors' offices, transcription services, insurance companies, and home-healthcare agencies as possible work settings. It also emphasizes accuracy and patient confidentiality."
+            }
+          ]
+        },
+        {
+          "t": "read",
+          "title": "Systems in Sync: integumentary system and other body systems",
+          "blocks": [
+            {
+              "h": "Endocrine and lymphatic systems"
+            },
+            {
+              "li": [
+                "Endocrine: the skin protects endocrine organs; androgens activate sebaceous glands and help regulate hair growth, while estrogen helps maintain skin hydration.",
+                "Lymphatic system/immunity: the skin protects lymphoid organs and helps prevent pathogen invasion; the lymphatic system collects excess leaked fluid, and the immune system protects skin cells."
+              ]
+            },
+            {
+              "h": "Digestive and urinary systems"
+            },
+            {
+              "li": [
+                "Digestive: the skin protects digestive organs and provides vitamin D needed for calcium absorption; the digestive system supplies nutrients needed by the skin.",
+                "Urinary: the skin protects urinary organs and excretes salts and some nitrogen-containing wastes in sweat; the urinary system activates vitamin D made by keratinocytes and disposes of nitrogen-containing wastes of skin metabolism."
+              ]
+            },
+            {
+              "h": "Muscular and nervous systems"
+            },
+            {
+              "li": [
+                "Muscular: the skin protects muscles; active muscles generate heat, increasing skin blood flow and potentially activating sweat glands.",
+                "Nervous: the skin protects nervous system organs and contains cutaneous sensory receptors; the nervous system regulates skin blood-vessel diameter, activates sweat glands and arrector pili muscles, and interprets cutaneous sensation."
+              ]
+            },
+            {
+              "h": "Respiratory and cardiovascular systems"
+            },
+            {
+              "li": [
+                "Respiratory: the skin protects respiratory organs; the respiratory system supplies oxygen to skin cells and removes carbon dioxide through blood gas exchange.",
+                "Cardiovascular: the skin protects cardiovascular organs, prevents surface fluid loss, and serves as a blood reservoir; the cardiovascular system transports oxygen and nutrients to the skin and removes wastes."
+              ]
+            },
+            {
+              "h": "Reproductive and skeletal systems"
+            },
+            {
+              "li": [
+                "Reproductive: the skin protects reproductive organs; modified sweat glands (mammary glands) produce milk. During pregnancy, skin stretches and pigmentation may change.",
+                "Skeletal: the skin protects bones and synthesizes vitamin D needed for normal calcium absorption and bone mineral deposition; the skeletal system supports the skin."
+              ]
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Lanugo",
+              "fr": "Lanugo",
+              "km": "រោមទន់របស់ទារកក្នុងផ្ទៃ"
+            },
+            {
+              "en": "Vernix caseosa",
+              "fr": "Vernix caseosa",
+              "km": "សារធាតុខ្លាញ់ស្រោបស្បែកទារក"
+            },
+            {
+              "en": "Milia",
+              "fr": "Milia",
+              "km": "គ្រាប់សតូចៗលើស្បែកទារក"
+            },
+            {
+              "en": "Alopecia",
+              "fr": "Alopécie",
+              "km": "ការជ្រុះសក់"
+            },
+            {
+              "en": "Vellus hair",
+              "fr": "Poil duveteux",
+              "km": "រោមស្តើងទន់"
+            },
+            {
+              "en": "Terminal hair",
+              "fr": "Poil terminal",
+              "km": "សក់/រោមចាស់ក្រាស់"
+            },
+            {
+              "en": "Collagen",
+              "fr": "Collagène",
+              "km": "កូឡាជែន"
+            },
+            {
+              "en": "Elastin",
+              "fr": "Élastine",
+              "km": "អេឡាស្ទីន"
+            },
+            {
+              "en": "Acetylcholine",
+              "fr": "Acétylcholine",
+              "km": "អាសេទីលកូលីន"
+            },
+            {
+              "en": "Mammary gland",
+              "fr": "Glande mammaire",
+              "km": "ក្រពេញទឹកដោះ"
+            }
+          ]
+        },
+        {
+          "t": "mcq",
+          "q": "What produces vernix caseosa?",
+          "opts": [
+            "Eccrine glands",
+            "Sebaceous glands",
+            "Melanocytes",
+            "Hair matrix"
+          ],
+          "c": 1,
+          "tip": "The chapter identifies vernix caseosa as an oily coating produced by sebaceous glands."
+        },
+        {
+          "t": "mcq",
+          "q": "Which change contributes to cold sensitivity in older adults?",
+          "opts": [
+            "Increased subcutaneous tissue",
+            "Decreased subcutaneous tissue",
+            "Increased sebum production",
+            "Increased hair follicles"
+          ],
+          "c": 1,
+          "tip": "The textbook links reduced subcutaneous tissue with increased sensitivity to cold."
+        },
+        {
+          "t": "open",
+          "q": "Differentiate lanugo, vernix caseosa, and milia.",
+          "a": "Lanugo is the fine downy hair covering the fetus during the fifth and sixth months. Vernix caseosa is the oily coating produced by sebaceous glands that protects newborn skin. Milia are small white spots caused by accumulations in sebaceous glands and usually disappear by the third week after birth.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l14",
+      "title": "Chapter 4 Summary and Review",
+      "icon": "📚",
+      "sub": "pp. 156–159",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Complete chapter synthesis",
+          "blocks": [
+            {
+              "h": "1. Classification of body membranes"
+            },
+            {
+              "li": [
+                "Cutaneous: epidermis of stratified squamous epithelium plus dermis of dense connective tissue; covers the body surface.",
+                "Mucous: epithelium plus lamina propria of areolar connective tissue; lines cavities open to the exterior.",
+                "Serous: simple squamous epithelium plus a thin connective-tissue layer; lines closed ventral body cavities and covers organs in paired parietal and visceral layers.",
+                "Synovial: loose areolar connective tissue without epithelial cells; lines joint cavities, bursae, and tendon sheaths."
+              ]
+            },
+            {
+              "h": "2. Integumentary system"
+            },
+            {
+              "p": "The skin protects deeper tissues from chemicals, bacteria, physical impacts, and drying; helps regulate body temperature through radiation and sweating; excretes some wastes; synthesizes defensive proteins and vitamin D; and contains sensory receptors."
+            },
+            {
+              "h": "3. Epidermis"
+            },
+            {
+              "p": "The epidermis is avascular, keratinized stratified squamous epithelium. From superficial to deep, its layers are stratum corneum, stratum lucidum (thick skin only), stratum granulosum, stratum spinosum, and stratum basale. Cells are produced in the basal layer, move outward, accumulate keratin, die, and are shed."
+            },
+            {
+              "h": "4. Dermis"
+            },
+            {
+              "p": "The dermis is dense connective tissue containing blood vessels, nerves, and epidermal appendages. Its papillary layer forms dermal papillae and fingerprints; its deeper reticular layer contains dense irregular connective tissue."
+            },
+            {
+              "h": "5. Skin appendages"
+            },
+            {
+              "li": [
+                "Sebaceous glands produce sebum, which lubricates skin and hair and contains antibacterial chemicals.",
+                "Eccrine and apocrine sweat glands produce sweat; eccrine glands are most numerous and important for heat loss.",
+                "Hair is produced by the matrix in the hair bulb; its root is enclosed by a follicle.",
+                "Nails are epidermal derivatives composed mainly of dead, keratinized cells."
+              ]
+            },
+            {
+              "h": "6. Homeostatic imbalances"
+            },
+            {
+              "p": "Skin disorders include infections and allergic responses. Burns threaten homeostasis through fluid loss and infection; their extent is estimated by the rule of nines and their depth is classified from first- to fourth-degree. Skin cancers include basal cell carcinoma, squamous cell carcinoma, and malignant melanoma."
+            },
+            {
+              "h": "7. Development and aging"
+            },
+            {
+              "p": "The chapter describes lanugo and vernix caseosa in fetal/newborn development, oily skin and acne during adolescence, and later thinning, dryness, loss of elasticity, reduced subcutaneous tissue, hair thinning, baldness, and graying."
+            }
+          ]
+        },
+        {
+          "t": "read",
+          "title": "Did You Get It? — chapter checkpoints",
+          "blocks": [
+            {
+              "h": "Body membranes"
+            },
+            {
+              "li": [
+                "1. How do the body locations of serous and mucous membranes differ?",
+                "2. A scalpel penetrates the left lung and enters the heart. Name the six serous membrane layers the blade passes through as it moves from the body surface into the heart.",
+                "3. Where would you find a synovial membrane?"
+              ]
+            },
+            {
+              "h": "Integumentary system and epidermis"
+            },
+            {
+              "li": [
+                "4. Explain the relationships between the words skin, cutaneous membrane, integument, and integumentary system.",
+                "5. What are three important functions of the integumentary system?",
+                "6. What cell type is most abundant in the epidermis?",
+                "7. Which layer of the epidermis produces new epidermal cells?",
+                "8. What is the name of the superficial layer that sheds as dandruff?",
+                "9. In which epidermal layer do cells begin to die?"
+              ]
+            },
+            {
+              "h": "Dermis, skin color and appendages"
+            },
+            {
+              "li": [
+                "10. Which structures are responsible for fingerprints?",
+                "11. A paper cut does not bleed. Which layer(s) of the skin has/have the cut penetrated?",
+                "12. What pigments determine skin color?",
+                "13. Which cutaneous gland type can make hair limp and oily?",
+                "14. How do apocrine secretions differ from eccrine sweat?",
+                "15. If the entire nail, including the nail matrix and bed, is torn off, will the nail grow back? Why or why not?"
+              ]
+            },
+            {
+              "h": "Burns, cancer and aging"
+            },
+            {
+              "li": [
+                "16. What are the two life-threatening consequences of a severe burn?",
+                "17. What criteria classify burns as first-, second-, third-, or fourth-degree?",
+                "18. What is the name of the rule for recognizing signs of melanoma?",
+                "19. What is the single most common risk factor for skin cancer?",
+                "20. Why do no skin cancers develop from stratum corneum cells?",
+                "21. What change in aging skin accounts for wrinkles and cold intolerance in older adults?",
+                "22. What is the source of the vernix caseosa that covers a newborn baby’s skin?"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "terms",
+          "items": [
+            {
+              "en": "Cutaneous membrane",
+              "fr": "Membrane cutanée",
+              "km": "ភ្នាសស្បែក"
+            },
+            {
+              "en": "Mucosa",
+              "fr": "Muqueuse",
+              "km": "ភ្នាសស្លេស្ម"
+            },
+            {
+              "en": "Serosa",
+              "fr": "Séreuse",
+              "km": "ភ្នាសសេរ៉ូស"
+            },
+            {
+              "en": "Synovial membrane",
+              "fr": "Membrane synoviale",
+              "km": "ភ្នាសស៊ីណូវៀល"
+            },
+            {
+              "en": "Integument",
+              "fr": "Tégument",
+              "km": "ស្បែក/ស្រទាប់គ្របរាងកាយ"
+            },
+            {
+              "en": "Epidermal appendage",
+              "fr": "Annexe épidermique",
+              "km": "សរីរាង្គបន្ថែមរបស់អេពីឌែម"
+            }
+          ]
+        },
+        {
+          "t": "open",
+          "q": "Why do no skin cancers develop from stratum corneum cells?",
+          "a": "The stratum corneum consists of dead, keratin-filled cell remnants. Skin cancers arise from living cells capable of uncontrolled division; the dead cells of the stratum corneum do not divide.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "What are the two major life-threatening consequences of severe burns?",
+          "a": "Fluid loss from destruction of the skin barrier, followed by infection when pathogens invade the damaged tissue.",
+          "src": "book"
+        },
+        {
+          "t": "read",
+          "title": "Review Questions 1–23: textbook question explanations",
+          "blocks": [
+            {
+              "h": "Multiple-choice and matching review"
+            },
+            {
+              "li": [
+                "Q1–Q9 cover epithelial and synovial membranes, hair-bulb structures, causes of thinning hair, sebaceous glands, perspiration, skin appendages, and matching skin functions to structures."
+              ]
+            },
+            {
+              "h": "Short-answer review"
+            },
+            {
+              "li": [
+                "Q10–Q23 cover freckles, skin protection, tanning, jaundice, skin secretions, thermoregulation, smoking and wrinkles, arrector pili, skin cancer, graying, psoriasis, baldness, sweat-gland differences, and comedones/boils/carbuncles."
+              ]
+            }
+          ]
+        },
+        {
+          "t": "open",
+          "q": "Review Q1. Select the one false statement about mucous and serous membranes.",
+          "a": "The false statement is that mucous membranes always secrete mucus. The chapter states that urinary mucosa does not secrete mucus, although respiratory and digestive mucosae secrete protective mucus.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q2. Which statements about serous membranes are correct?",
+          "a": "Serous membranes have parietal and visceral layers and secrete lubricating serous fluid. They do not line the mouth, and their connective-tissue layer is not called the lamina propria.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q3. Which statements about synovial membranes are true?",
+          "a": "Synovial membranes are made of loose areolar connective tissue and line joint capsules, bursae, and tendon sheaths. They do not line pericardia or peritonea.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q4. Which structures can be found in the hair bulb?",
+          "a": "The hair bulb contains the hair matrix and is associated with the hair papilla, which contains blood vessels. Melanocytes in the hair bulb produce hair pigment.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q5. When investigating the cause of thinning hair, which questions should be asked?",
+          "a": "The chapter lists protein-deficient diets, anxiety or emotional stress, chemotherapy chemicals, radiation, excessive vitamin A, and fungal diseases such as ringworm as factors that may cause hair loss or graying.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q6. Which statements about sebaceous glands are correct?",
+          "a": "Sebaceous glands produce sebum and are activated by androgens. The chapter states that they are absent from the palms and soles.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q7. Which structure is not associated with the production of perspiration?",
+          "a": "The arrector pili muscle. It raises the hair and produces goose bumps when it contracts; it is not a sweat gland.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q8. Which structure is not a skin appendage?",
+          "a": "A lamellar corpuscle is a deep-pressure sensory receptor in the dermis, not a skin appendage. Skin appendages described in the chapter include glands, hair and follicles, and nails.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q9. Match each function with the correct structure: UV protection; insulation and energy storage; waterproofing; temperature regulation; excretion of water, urea and salts; fingerprint patterns.",
+          "a": "UV protection — melanocytes; insulation and energy storage — hypodermis; waterproofing and limiting water loss — stratum corneum; temperature regulation — dermal blood supply; excretion — eccrine sweat glands; fingerprint patterns — papillary layer of the dermis.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q10. What are freckles?",
+          "a": "The chapter explains that freckles and moles are seen where melanin is concentrated in one spot.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q11. From what types of damage does the skin protect the body?",
+          "a": "The chapter lists mechanical, chemical, microbial, ultraviolet, and thermal damage, as well as desiccation (drying out).",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q12. Explain why we become tanned after sitting in the sun.",
+          "a": "Sunlight stimulates melanocytes to produce more melanin. Melanin is transferred in melanosomes to nearby keratinocytes, where it forms a protective pigment umbrella over the nuclei.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q13. What is jaundice? Why does it occur?",
+          "a": "Jaundice is a yellow cast of the skin. The chapter associates it with liver disorders in which excess bile pigments accumulate in the blood, circulate through the body, and are deposited in tissues.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q14. Name two categories of skin secretions and the glands that manufacture them.",
+          "a": "Sebum, an oily secretion, is produced by sebaceous glands. Sweat is produced by sweat (sudoriferous) glands, including eccrine and apocrine glands.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q15. How does the skin help regulate body temperature?",
+          "a": "When body temperature is high, dermal capillaries fill with warm blood so heat can radiate from the skin, and eccrine sweat evaporates to remove heat. When heat must be conserved, blood flow through dermal capillaries is reduced.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q16. How does smoking contribute to skin aging and wrinkle formation?",
+          "a": "The chapter's feature explains that smoking increases production of an enzyme that destroys collagen. Collagen supports skin and helps keep it hydrated; loss of collagen contributes to wrinkles.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q17. What are arrector pili? What do they do?",
+          "a": "Arrector pili are small bands of smooth muscle attached to hair follicles. When they contract, they pull hairs upright and dimple the skin, producing goose bumps.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q18. Which skin cancer arises from the youngest epidermal cells?",
+          "a": "Basal cell carcinoma arises from cells of the stratum basale, the deepest epidermal layer.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q19. Why does hair turn gray?",
+          "a": "As described in the chapter, less melanin—or no melanin—is deposited in the hair, producing gray-to-white hair.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q20. What kind of a disorder is psoriasis? What triggers it?",
+          "a": "The chapter describes psoriasis as a chronic condition believed to be autoimmune, involving rapid overproduction of skin cells. Attacks may be triggered by trauma, infection, hormonal changes, or stress.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q21. Is a bald man really hairless? Explain.",
+          "a": "Not necessarily. The chapter explains that follicles in bald areas may still produce very tiny, colorless vellus hairs that may not emerge from the follicle.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q22. Contrast the secretions of eccrine and apocrine glands.",
+          "a": "Eccrine glands produce clear, acidic sweat made mainly of water with salts and small amounts of other substances; evaporation helps cool the body. Apocrine glands produce a thicker secretion containing fatty acids and proteins as well as substances found in eccrine sweat; bacterial action can produce odor.",
+          "src": "book"
+        },
+        {
+          "t": "open",
+          "q": "Review Q23. Explain the difference between a blackhead, whitehead, boil, and carbuncle. Which is most serious? Why?",
+          "a": "A blackhead forms when blocked sebaceous material oxidizes and dries, becoming dark; a whitehead forms when it does not dry or darken. A boil is inflammation of a hair follicle and surrounding tissue. A carbuncle is a cluster of boils, often associated with Staphylococcus aureus, and is the more extensive condition.",
+          "src": "book"
+        }
+      ]
+    },
+    {
+      "id": "c4_l15",
+      "title": "Critical Thinking and Clinical Application",
+      "icon": "🩺",
+      "sub": "pp. 158–159",
+      "steps": [
+        {
+          "t": "read",
+          "title": "Applying Chapter 4 concepts",
+          "blocks": [
+            {
+              "h": "How to approach the cases"
+            },
+            {
+              "p": "Use the structures and processes explained in Chapter 4: membrane location and tissue composition; skin barrier functions; epidermal and dermal layers; skin color; gland secretions; hair and nail growth; burns; skin cancer; and developmental changes. Answers should be traceable to these chapter concepts."
+            }
+          ]
+        },
+        {
+          "t": "open",
+          "q": "Q24. A nurse tells a doctor that a patient is cyanotic. What is cyanosis? What does its presence indicate?",
+          "a": "Cyanosis is a bluish discoloration of the skin and mucous membranes caused by increased deoxygenated hemoglobin in the blood. It can indicate inadequate blood oxygenation or impaired circulation and requires clinical assessment.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q25. Jane’s newborn baby’s scalp is covered with a brownish crust that is full of scales and dandruff. What is the likely cause?",
+          "a": "The likely condition is cradle cap (infantile seborrheic dermatitis), associated with sebaceous-gland activity and a buildup of oily scales on the scalp. The description alone cannot establish the exact cause.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q26. A 40-year-old beachboy is complaining to you that his suntan made him popular when he was young—but now his face is all wrinkled, and he has several darkly pigmented moles that are growing rapidly and are as big as large coins. He shows you the moles, and immediately you think “ABCDE.” What does that mean, and why should he be concerned?",
+          "a": "ABCDE is a warning guide for possible melanoma: A = Asymmetry; B = Border irregularity; C = Color variation; D = Diameter (especially larger than about 6 mm); E = Evolving (changing in size, shape, or color). Rapidly changing pigmented lesions need prompt medical assessment because melanoma can be serious.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q27. Fred’s new cycling shorts have got special silicone-grip strips on the inside of the material to hold the shorts in place. After a day on the saddle, Fred notices that he has got more than just a tan line. Two bright red circles appeared on his thighs a few hours after he changed out of his gear. Explain what type of skin condition Fred might be experiencing.",
+          "a": "This suggests contact dermatitis in the areas that touched the grip strips. It may be irritant or allergic contact dermatitis; the scenario does not identify the exact responsible substance.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q28. The water of a swimming pool is hypotonic to our cells. Why do we not swell and pop when we go for a swim?",
+          "a": "The epidermis forms a protective, keratinized barrier. Its dead, tightly packed surface cells and lipid-rich material limit water movement into living tissues, so the body does not behave like an unprotected cell placed directly in hypotonic fluid.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q29. Mr. Rossi, a fisherman in his late sixties, comes to the clinic because he has small ulcers on both forearms as well as on his face and ears. Although he has had them for several years, he has not had any other problems. What is the likely diagnosis, and what is the likely cause?",
+          "a": "The description is most suggestive of basal cell carcinoma, which commonly affects sun-exposed areas and may develop a central ulcer. Long-term ultraviolet exposure is the likely contributing cause. It usually grows slowly and rarely metastasizes, but still requires medical diagnosis and treatment.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q30. Mr. Grayson is receiving a drug treatment transdermally (through the skin). Explain why drugs delivered by this route are fat-soluble rather than water-soluble.",
+          "a": "A transdermal drug must cross the epidermal barrier, especially its lipid-rich outer layers. Fat-soluble molecules pass into these lipids more readily than water-soluble molecules, which cross the barrier poorly.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q31. Which type of injection would allow a drug to be absorbed more rapidly—intradermal or subcutaneous (a shallow injection just deep to the epidermis)? Why?",
+          "a": "Absorption depends on local blood flow, the drug, and its formulation. The dermis contains blood vessels, while the epidermis is avascular; however, the supplied Chapter 4 text does not directly compare intradermal and subcutaneous absorption rates. Therefore, a single route cannot be stated as universally faster from this source alone. Follow the medication-specific route and clinical guidance.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q32. Think about the types and characteristics of cell junctions (Chapter 3). How does this help to explain why sunburned skin often peels in sheets?",
+          "a": "Desmosomes mechanically hold neighboring epithelial cells together. Sunburn damages epidermal cells and their attachments; as damaged superficial cells lose cohesion and are shed, groups of cells can detach together, producing sheet-like peeling.",
+          "src": "ai"
+        },
+        {
+          "t": "open",
+          "q": "Q33. A burn victim exhibits a red and swollen arm with blistering; a hand that has been charred black, exposing bone; and a cheek that appears blanched. How serious is each burn, and is this patient critical? Explain.",
+          "a": "The red, swollen, blistering arm is consistent with a second-degree (partial-thickness) burn. The blackened hand with exposed bone indicates an extremely deep burn extending beyond the skin (often termed fourth-degree). A blanched cheek is consistent with a deep/full-thickness burn; the chapter describes third-degree burns as blanched or blackened. This is a critical emergency because of the extensive deep injury, exposed underlying tissue, and facial burn; urgent specialist assessment is required.",
+          "src": "ai"
+        }
+      ]
+    }
+  ]
+}
